@@ -17,33 +17,9 @@ Roll Call (Anoop)
 * Attendees:   Dave, Gail, Mike, Victor Lu, Chris Michael, Dima, Justin, Brian, Nat
 * Regrets:    
 
-Agenda
+Default Agenda
 
-* Events Update
 
-* * OSW - OAUTH sec Workshop - https://oauth.secworkshop.events/osw2023 
-* * IETF
-
-    July 22-28, 2023. San Francisco, USA
-    https://www.ietf.org/how/meetings/117/
-
-* Liaison/Ext Org
-* * Saudi
-* * FDX
-* * Brazil
-* * AU
- 
-* Issues
-* * 599 : FAPI Acronym - https://bitbucket.org/openid/fapi/issues/599/fapi-acronym
-* * 570 Deprecation & removal of FAPI 1 Implementer's Draft conformance certification tests/programme. OBIE getting ready to transition to FAPI1 final sometime next year. Joseph is in discussions with them regarding implications - https://bitbucket.org/openid/fapi/issues/570/deprecation-removal-of-fapi-1-implementers 
-* * 466 - Proposal for FAPI DCR/DCM (Dynamic Client Registration/Management) profile
-    Priority dropped since Australia decided not to use DCR, no other ecosystem waiting for DCR
-    Priority given to using Federation with FAPI (OPIN and Open Finance Brazil is considering using 
-Federation) - https://bitbucket.org/openid/fapi/issues/466/proposal-for-fapi-dcr-dcm-dynamic-client 
-
-* * 487 - RS must check x-fapi-interaction-id is an UUID or IP address
-    Interaction ID was removed but is mentioned in implementation advice.
-    May need to add additional clause  https://bitbucket.org/openid/fapi/issues/487/rs-must-check-x-fapi-interaction-id-is-an
 
 
 Events 
@@ -149,7 +125,7 @@ Need to update the WG charter or add explanation regarding direction taken
 PRs
 ==============================
 
-* PR#420 - Add draft to FAPI 2 SP title
+* PR #420 - Add draft to FAPI 2 SP title
 
   * editorial
 
