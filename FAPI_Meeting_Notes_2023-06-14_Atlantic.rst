@@ -85,9 +85,13 @@ Brazil
 --------------------------
 Continue to process OpenFinance certifications
 
-Elcio Calefi from Chicago Advisory Partners was at Identiverse and had discussed ongoing adoption of FAPI and certification. Normal recertification is expected.
+Elcio Calefi from Chicago Advisory Partners was at Identiverse and had discussed ongoing adoption of FAPI and certification. 
 
-OPIN - still a few phase 1 certifications trickling in.Currently, in discussion with OPIN board on recertification requirements. Anticipate updates by next week and Q3 recertifications.
+Normal recertification is expected.
+
+OPIN - still a few phase 1 certifications trickling in.Currently, in discussion with OPIN board on recertification requirements. 
+
+Anticipate updates by next week and Q3 recertifications.
 
 AU
 --------------------------
@@ -138,14 +142,14 @@ New issues can be filed at https://docs.google.com/spreadsheets/d/1xBvK2hgB7eTjL
 
 Issues are currently being resolved.
 
-Need to update the  WG charter or add explanation regarding direction taken
+Need to update the WG charter or add explanation regarding direction taken
 
 
 
 PRs
 ==============================
 
-* PR　#420 - Add draft to FAPI 2 SP title
+* PR#420 - Add draft to FAPI 2 SP title
 
   * editorial
 
@@ -196,7 +200,7 @@ Issues
 
   * my beginner question. I Found this thread about jwt parsing complexity concern. How to respond if discussion about x.509 and jwt parsing complexity security concerns come up ? https://news.ycombinator.com/item?id=16159301
   * Asked how to counter argument on why JWTs are bad
-Victor will file new issue
+  * Victor will file new issue
 
 
  
