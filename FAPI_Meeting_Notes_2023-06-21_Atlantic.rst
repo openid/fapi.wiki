@@ -17,10 +17,13 @@ Roll Call (Dave/Nat)
 * Attendees: 
 * Regrets:    
 
+Security Analysis (Tim)
+============================
+
 
 Events (Mike)
 =====================
-
+* OSW Submission Deadline == July 2. 
 
 
 Liaison/Ext Org (Mike)
