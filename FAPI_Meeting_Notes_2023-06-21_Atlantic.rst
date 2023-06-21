@@ -12,54 +12,51 @@ Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09
 
 The meeting was called to order at 14:00 UTC. 
 
-Roll Call (Dave)
+Roll Call (Dave/Nat)
 =====================
 * Attendees: 
 * Regrets:    
 
 
-Events 
+Events (Mike)
 =====================
 
 
 
-Liaison/Ext Org
+Liaison/Ext Org (Mike)
 ================================
 
 
-Internal Business
+Internal Business (Dave/Nat)
 ===============================
-Pandoc Workflow
+Pandoc Workflow (Nat)
 -------------------------
 * HTML output - https://www.sakimura.org/uploads/fapi1-part1.html
 * Single pandoc command to convert a markdown file to HTML. 
 * FAPI 1.0 Part 2 file modification is yet to be done. 
 * The corresponding bitbucket pipeline has not been installed yet. 
 
-Charter Update Discussion
-----------------------------
+Charter Update Discussion (Dave)
+-------------------------------------
 
 Need to update the WG charter or add an explanation regarding the direction taken
 
-XSS - FAPI/OpenID - query 
----------------------------
-* 
+XSS - FAPI/OpenID - query (Joseph)
+--------------------------------------
 
 
 
-PRs
+PRs (Dave)
 ==============================
 
 
 
-Issues
+Issues (Dave)
 ==============================
-
-
 
 
  
-AOB
+AOB (Dave/Nat)
 ==============================
 
 The meeting adjourned at 14:__.
