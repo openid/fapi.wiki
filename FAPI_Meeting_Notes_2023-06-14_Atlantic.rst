@@ -1,7 +1,7 @@
 ===========================================
-FAPI WG Agenda & Meeting Notes (2023-05-18) 
+FAPI WG Agenda & Meeting Notes (2023-06-14) 
 ===========================================
-Date & Time: 2023-06-16 00:00 UTC
+Date & Time: 2023-06-14 00:00 UTC
 Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
@@ -12,7 +12,7 @@ Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09
 
 The meeting was called to order at 00:00 UTC. 
 
-Roll Call (Anoop)
+Roll Call (Dave)
 =====================
 * Attendees:   Dave, Gail, Mike, Victor Lu, Chris Michael, Dima, Justin, Brian, Nat
 * Regrets:    
@@ -38,9 +38,9 @@ IETF
 
 EIC OIDF Workshop
 --------------------------
-presentation is published - https://openid.net/wp-content/uploads/2023/06/OIDF_Workshop-at-EIC_FINAL_2023-05-09.pdf
+Presentation is published - https://openid.net/wp-content/uploads/2023/06/OIDF_Workshop-at-EIC_FINAL_2023-05-09.pdf
 
-Next OIDF workshop will be prior to Fall IIW on Monday October 9, 2023 in Mountain View, California
+The next OIDF workshop will be prior to Fall IIW on Monday, October 9, 2023, in Mountain View, California.
 
 
 
@@ -52,49 +52,49 @@ Saudi
 --------------------------
 Finished phase 1certifications
 
-Will discuss phase 2 in call with them next week
+Will discuss phase 2 in a call with them next week
 
 FDX
 --------------------------
 
 Brazil
 --------------------------
-Continue to process OpenFinance certifications
+Continue to process OpenFinance certifications.
 
-Elcio Calefi from Chicago Advisory Partners was at Identiverse and had discussed ongoing adoption of FAPI and certification. 
+Elcio Calefi from Chicago Advisory Partners was at Identiverse and discussed the ongoing adoption of FAPI and certification. 
 
 Normal recertification is expected.
 
-OPIN - still a few phase 1 certifications trickling in.Currently, in discussion with OPIN board on recertification requirements. 
+OPIN - still a few phase 1 certifications trickling in.Currently, in discussion with the OPIN board on recertification requirements. 
 
 Anticipate updates by next week and Q3 recertifications.
 
 AU
 --------------------------
-ConnectID - In discussion for direct funding for ConnectID OP & RP tests and pricing bundles.Will be finalizing in the next 2 weeks.
+ConnectID - In discussion for direct funding for ConnectID OP & RP tests and pricing bundles.Will be finalizing in the next two weeks.
 
 OB Canada
 --------------------------
-Mark Hain and Gail spoke with OB lead last week. Finalizing analysis and working on writeup.
+Mark Hain and Gail spoke with the OB lead last week. Finalizing analysis and working on the write-up.
 
 Asia
 --------------------------
-Deciding on which Asian countries to visit prior to OpenID Japan meeting in Jan 19, 2024
+Deciding on which Asian countries to visit prior to the OpenID Japan meeting on Jan 19, 2024
 
-Anyone with information on prospective markets may contact Gail
+Anyone with information on prospective markets may contact Gail.
 
 Latam
 --------------------------
 Also discussing with Chicago Advisory Group and central bank regarding a roadshow
 
-University of Stuttgart & Australian Treasury
---------------------------
-Will have meeting next Monday regarding scope of work for Package 3
+The University of Stuttgart & Australian Treasury
+----------------------------------------------------------
+Will have a meeting next Monday regarding the scope of work for Package 3
 
 Gail sent via Chat
 
 
-FYI these are the components in Work Package 3.0, which would not start until after Work Package 2.0 is complete. I want to ensure we have an idea of the high level scope and approach, and identify any co-funding partners interested in this work.
+FYI these are the components in Work Package 3.0, which would not start until after Work Package 2.0 is complete. I want to ensure we have an idea of the high-level scope and approach and identify any co-funding partners interested in this work.
 
 o FAPI-Grant Management
 o Security Event Token (SET) [RFC8417]
@@ -104,7 +104,7 @@ o OpenID Connect for Identity Assurance 1.0
 
 Only Grant Management is relevant to FAPI WG
 
-Need to discuss with regulators if there are concrete plans for each of the specs (SET, CAEP, IdA), otherwise security analysis will be difficult
+Need to discuss with regulators if there are concrete plans for each of the specs (SET, CAEP, IdA), otherwise security analysis will be difficult.
 
 Need to setup a subgroup across working groups to work on strategic direction before beginning analysis
 
@@ -118,7 +118,7 @@ New issues can be filed at https://docs.google.com/spreadsheets/d/1xBvK2hgB7eTjL
 
 Issues are currently being resolved.
 
-Need to update the WG charter or add explanation regarding direction taken
+Need to update the WG charter or add an explanation regarding the direction taken
 
 
 
@@ -131,12 +131,12 @@ PRs
 
 * PR #417 -ciba refactor to support FAPI2
 
-  * Not ready yet, need to address feedbacks
+  * Not ready yet, need to address feedback
 
 * PR #411 - attempt at clarifying request-response binding
 
-  * Jusin to review feedback and approve. Message Signing removed whole section on HTTP signing and agreed to use IETF HTTP signatures spec. 
-  * Just signing request and response is insufficient for binding. Need to sign all relevant parameters.
+  * Jusin to review feedback and approve. Message Signing removed the whole section on HTTP signing and agreed to use IETF HTTP signatures spec. 
+  * Just signing the request and response is insufficient for binding. Need to sign all relevant parameters.
 
 
 Issues
@@ -155,7 +155,7 @@ Issues
   * Should allow for several minutes of clock skew. 
   * Should be general so as not to be specific to DPoP
   * It is common to reject future iat within some tolerance. Spec doesn’t have normative language so should not be done.
-  * Private Key assertions does not use iat 
+  * Private Key assertions do not use iat 
   * Adding some general guidance on reasonable clock skew is a good idea
   * Conformance suite should issue failure if clock skew is not allowed to increase interoperability
   * Iat clock skew problem is more likely to manifest than exp so that can be highlighted as an example
@@ -182,5 +182,4 @@ Issues
  
 Next Call
 ==============================
-Next call will be an Pacific Call. 
-Next Pacific call will be in two weeks (06-01-2023 @ 5pm PST) UTC - 06-02-2023 1:00 AM.
+The next call will be a Pacific Call.
