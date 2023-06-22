@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   Dave, Gail, Mike, Victor Lu, Chris Michael, Dima, Justin, Brian, Nat
+* Attendees:   Nat, Mark, Ralph, Dima. Ed and Anoop
 * Regrets:    
 
 Agenda
@@ -22,16 +22,26 @@ Agenda
 * Events Update
 
 * * OSW - OAUTH sec Workshop - https://oauth.secworkshop.events/osw2023 
-* * IETF
-
-    July 22-28, 2023. San Francisco, USA
+* * IETF - July 22-28, 2023. San Francisco, USA
     https://www.ietf.org/how/meetings/117/
+* * Open Wallet : OIX - London [Deep dive tech stuff]. Sept 27/28 2023
+* * BGIN Sydney - 20th-22nd November 2023.
+Meet up planned local AU region.
 
 * Liaison/Ext Org
 * * Saudi
+* * Oman/ other countries.
 * * FDX
+* * * Consent related in release 5.3
+
 * * Brazil
+* * * Merge FIDO with Auth. Review and provide feedback. Meeting is planned to meet Brazil team. (Mike L and John)
+Team up with FIDO and review as it might be non-standard for FIDO certification as well. There may be other ways to solve without breaking standards.
+
 * * AU
+* * * WP 2 
+* * * WP3 :  Working with Gayle - might need co-funding. AU may not be able to 100% fund it.
+* * * DCR (Mark ask - Might need a offline/deep dive followup). 
  
 * Issues
 * * 599 : FAPI Acronym - https://bitbucket.org/openid/fapi/issues/599/fapi-acronym
@@ -40,32 +50,15 @@ Agenda
     Priority dropped since Australia decided not to use DCR, no other ecosystem waiting for DCR
     Priority given to using Federation with FAPI (OPIN and Open Finance Brazil is considering using 
 Federation) - https://bitbucket.org/openid/fapi/issues/466/proposal-for-fapi-dcr-dcm-dynamic-client 
+Update ticket (Dima)
 
 * * 487 - RS must check x-fapi-interaction-id is an UUID or IP address
     Interaction ID was removed but is mentioned in implementation advice.
     May need to add additional clause  https://bitbucket.org/openid/fapi/issues/487/rs-must-check-x-fapi-interaction-id-is-an
 
+- We will have to create FAPi2 issue for x-fapi-interaction-id 
 
-Events 
-=====================
-
-
-OSW - OAUTH sec Workshop 
---------------------------
-https://oauth.secworkshop.events/osw2023
-
-
-IETF
---------------------------
- July 22-28, 2023. San Francisco, USA https://www.ietf.org/how/meetings/117/
-
-
-EIC OIDF Workshop
---------------------------
-presentation is published - https://openid.net/wp-content/uploads/2023/06/OIDF_Workshop-at-EIC_FINAL_2023-05-09.pdf
-
-Next OIDF workshop will be prior to Fall IIW on Monday October 9, 2023 in Mountain View, California
-
+ 
 
 
 
