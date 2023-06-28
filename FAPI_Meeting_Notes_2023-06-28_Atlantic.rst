@@ -14,20 +14,20 @@ The meeting was called to order at 14:00 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
-* Regrets: Dave   
+* Attendees: Nat, Brian, Craig, Justin, Kusuke, Lukasz, Peter, Takahiko, Victor, Chris, Joseph
+* Regrets: Dave, Mike   
 
 Adoption of agenda (Nat)
 ========================
 
-Events (Mike)
+Events (Nat)
 =====================
 * OSW Submission Deadline == July 2. 
+* IETF San Francisco coming up in the last week of July. 
 
 
 Liaison/Ext Org (Mike)
 ================================
-
 
 
 
@@ -39,4 +39,4 @@ Issues (Nat)
 AOB (Nat)
 ==============================
 
-The meeting adjourned at 14:__.
+The meeting adjourned at 14:55.
