@@ -17,6 +17,8 @@ Roll Call (Nat)
 * Attendees: 
 * Regrets: Dave   
 
+Adoption of agenda (Nat)
+========================
 
 Events (Mike)
 =====================
