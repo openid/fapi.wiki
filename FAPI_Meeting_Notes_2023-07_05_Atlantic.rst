@@ -14,7 +14,7 @@ The meeting was called to order at 14:00 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Justin, Nat, Mchael, Dima, Brian, Lukasz, Bjorn, Ralph, Kosuke, Joseph
+* Attendees: Justin, Nat, Michael, Dima, Brian, Lukasz, Bjorn, Ralph, Kosuke, Joseph, Mike
 * Regrets: Dave, Chris   
 
 Adoption of agenda (Nat)
@@ -32,54 +32,90 @@ Liaison/Ext Org (Mike)
 EU
 --------
 * PSD3 announced. Emphasis on interoperability. ETSI or Berlin Group? 
+* Inquire standards groups regarding interoperability compliance with PSD3.
+* But still early in process
+* Security profile needs to be solved but unknown how much of it will be left to standards bodies and how much is left to ETSI
+* Ask Dave for update next week
+
 
 Brazil
 ===========
 * Looking at federation closely. Perhaps 2024. 
-* Security WG Looking at dropping fragments and go to form post only: may be cookie problem arise? 
-* 
+* Will make decision in the next 10 weeks
+* If decided, then Federation will be required in 2024
+* Security WG Looking at dropping fragments and go to form post only: may be cookie problem arise?
+* There is a proposition paper mandating some version of FIDO into the Brazil security specs
+* Feedback should be made to banks and provider clients
+* Challenge has been on how to leverage credentials issued by TPPs and device bindings of keys
+* There’s a fundamental disconnect on what is required, but contract is required
+* If contract is required, bank should not be part of authentication journey between TPP and customer
 
 Australia
 ---------------
 * Received directed funding from ConnectID. 
-
+* Certification team is updating processes to move forward with the 50 RP certifications by end of the week
 
 Drafts Updates
 ==================
 * kindly vote for FAPI Grant Management. We need votes to quorate. https://openid.net/foundation/members/polls/319
+* There are only 56 votes, need some more to meet quorum
 
 Issues (Nat)
 ==============================
 Dealt with the following issues
 
-* #613: FAPI1A - Remove 5.2.4 and 5.2.5
-    * It should be ok to remove, though it changes the appearance. 
-* #611: Can 8.3.5 of FAPI 1 Advanced moved to 8.3.4?
-    * There is no test in 8.3.5. However, it was pointed out that someone might be pointing to the section 
-      and changing the section number may break it. 
-    * Also, it was pointed out that changing the appearance is not desirable. 
-* #612: Is there any test items in 5.1 of FAPI 1 Advanced? (Hanging paragraph in 5.1)
-    * There is none, but see #611. 
-* #614: Pandoc publishing - the internal link names have I think, changed
-    * The main links have not changed. 
-    * There were links like rfc.section.5 as well, which is not really desirable but can be added. 
-* #600: Errata to remove "Financial-grade" references from FAPI1
-    * Text changes make the appearance change, but it was agreed that it was desirable. 
-    * Callers felt changing the filename should also be ok as long as there will be a redirect link. 
-* #606: Address concerns related to JWT
-    * This kind of question comes up every now and then. 
-    * Creating a FAQ on the use of JWT may be a good idea. Perhaps Oauth.net has one?
-    * There is a recording of the “JWT or Not: Personally Insecure Reflections on Software (In)Security” session at the Identiverse conference last year by Brian as well. https://www.youtube.com/watch?v=IgKRGS6cQWw
-* #602: "Client" is misleading in the context of signed introspection responses
-    * It was agreed that it is confusing. We need a better text, but a concrete proposal is needed. 
-* #603: Require servers to allow for clock skew
-    * Text was agreed. Need a PR. 
-* #607: Create a Resource Server Profile on top of FAPI 2
-    * Changed the category from FAPI 2 to Implementation advice
-* #608: Make clear that requests and responses to resource servers don't have to be bound
-    * Waiting for a PR
-* #609: CIBA - Make clear limitation of binding message
-    * Need to come up with the actual text
+* #153 - Add level of assurance to scope
+
+  * Should close without any action 
+
+* #223 - Need of a customer unique/immutable identity as part of ID Token
+
+  * Will reach out to Anoop to confirm whether this is still needed
+
+* #293 - PKCE & Nonce Security Considerations
+
+  * PKCE is mandatory in FAPI2
+  * For FAPI1, encourage use of PKCE in deployment and implementation advice
+  * But should word it as strongly as allowable in errata
+
+* #327 - Dynamic Client Registration & Management
+
+  * To be put into implementation and Deployment advice doc
+
+* #409 - MTLS References should be updated
+
+  * Will be updated in errata
+
+* #434 - Certification Team Query: error messages shown by OPs
+
+  * The Certification team would like advice on what is acceptable for error messages for certification.
+  * Currently, messages must not be factually incorrect but may not be suitable for end users and takes time to figure out.
+  * Need concrete text for FAPI2 or Advice doc
+
+* #451 - FAPI 1 - Authors' Addresses: Edmund's name is missing
+
+  * Opened and Skipped
+
+* #458 - FAPI1 Part1: not clear as to which auth flows are supported
+
+  * Changed milestone to errata
+  * Need text proposal
+
+* #443 - Missing Discovery Metadata for login_hint types and login_hint_token type: backchannel_endpoint_login_hint_token_values_supported
+
+  * Brazil will only us id_token_hint so there is no longer need for this in Brazil
+
+* #282 - FAPI 2.0: x-fapi-* headers
+
+  * Useful to have some headers standardized
+  * Related to #487 - RS must check x-fapi-interaction-id is an UUID or IP address
+  * Put in Implementation advice
+  * Need to collect content for Implementation and Deployment Advice doc
+
+* #429 - FAPI Certification with Lodged Intent or RAR - User Consent vs Technical Process Certification.
+
+  * Could require people to upload authorization screen images to check if they’re showing Grant details but may not be practical
+
 
  
 AOB (Nat)
