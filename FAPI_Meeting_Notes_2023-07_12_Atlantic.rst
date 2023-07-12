@@ -1,8 +1,8 @@
 ===========================================
 FAPI WG Agenda & Meeting Notes (2023-07-12) 
 ===========================================
-Date & Time: 2023-07-12 14:00 UTC
-Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
+* Date & Time: 2023-07-12 14:00 UTC
+* Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
 .. sectnum:: 
