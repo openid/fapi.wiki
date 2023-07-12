@@ -32,7 +32,7 @@ EU
 * PSD3 announced. Emphasis on interoperability. ETSI or Berlin Group? 
 
 Brazil
-===========
+------------
 * Looking at federation closely. Perhaps 2024. 
 * Security WG Looking at dropping fragments and go to form post only: may be cookie problem arise? 
 * 
@@ -45,6 +45,9 @@ Australia
 Drafts Updates
 ==================
 * kindly vote for FAPI Grant Management. We need votes to quorate. https://openid.net/foundation/members/polls/319
+
+PRs (Nat)
+=================
 
 Issues (Nat)
 ==============================
