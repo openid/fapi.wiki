@@ -1,6 +1,6 @@
-===========================================
+============================================
 FAPI WG Agenda & Meeting Notes (2023-07-12) 
-===========================================
+============================================
 * Date & Time: 2023-07-12 14:00 UTC
 * Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
@@ -25,7 +25,7 @@ Events (Nat)
 =====================
 EIC Submission started
 ----------------------------
-
+* Early submission has started. 
 
 OAuth Security Workshop
 -----------------------------
@@ -69,14 +69,19 @@ ConnectID
 
 Drafts Updates
 ==================
-* kindly vote for FAPI Grant Management. We need votes to quorate. https://openid.net/foundation/members/polls/319
+FAPI Grant Management was approved as Implementer's Draft 2
+-----------------------------------------------------------------
+* Thanks all the folks supporting the work
+
+FAPI 2.0 Roadmap
+----------------------------
+* We have under ten issues, and we should be able to sort them out over the summer. 
+* We need to do a close read in parallel. 
+* Implementer's feedback is also sought. 
+* Incorporating those, we could do the WG last call in September, sort the issues out, and hopefully be able to advise the foundation to start the public review in October. Since the public review is 60 days, this means we are targeting the end of the year for the final. 
 
 PRs (Nat)
 =================
-
-Issues (Nat)
-==============================
-Dealt with the following issues
 
 * https://bitbucket.org/openid/fapi/pull-requests/422 -- looks good
 * https://bitbucket.org/openid/fapi/pull-requests/421 -- looks good
@@ -86,6 +91,12 @@ Dealt with the following issues
 * https://bitbucket.org/openid/fapi/pull-requests/426 -- looks good
 * https://bitbucket.org/openid/fapi/pull-requests/427 -- looks good
 * https://bitbucket.org/openid/fapi/pull-requests/428 -- probably need an update
+
+Issues (Nat)
+==============================
+Dealt with the following issues
+
+* #428 -- Require servers to allow for clock skew
 
  
 AOB (Nat)
