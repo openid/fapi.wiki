@@ -14,7 +14,7 @@ The meeting was called to order at 14:00 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Nat, Gail, Joseph, Dave, Kosuke, Lukasz, Peter, Victor, Craig
 * Regrets:   
 
 Adoption of agenda (Nat)
