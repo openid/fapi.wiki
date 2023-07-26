@@ -14,7 +14,7 @@ The meeting was called to order at 14:00 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Peter, nat, Arnaud, Dima, Takahiko, Kosuke, Brian, Robert, Daniel
+* Attendees: Peter, nat, Arnaud, Dima, Takahiko, Kosuke, Brian, Robert, Daniel, Lukasz, Joseph, Mark, Chris, Victor, Bjorn, Craig
 * Regrets:   
 
 Adoption of agenda (Nat)
@@ -23,10 +23,6 @@ Adoption of agenda (Nat)
 
 Events (Mike L.)
 =====================
-EIC Submission started
-----------------------------
-* Early submission has started. 
-
 OAuth Security Workshop
 -----------------------------
 * Registration is open https://onlinestore.rhul.ac.uk/product-catalogue/events-and-conferences/information-security-group/oauth-security-workshop-2023-registration/oauth-security-workshop-2023-registration
@@ -42,32 +38,6 @@ Details TBD
 Liaison/Ext Org (Mike)
 ================================
 
-Open Insurance Brazil 
---------------------------
-* Wating for feedback
-* Anticipating annual recertification similar to Open Finance Brazil
-
-Open Finance Brazil 
---------------------------
-Proposal for a new protocol for some kind of user  authentication when making payments without doing a redirect for each payment, using a FIDO authenticator and exchanging the FIDO assertion for an access token. 
-
-But FIDO assertion is not issued to the system that’s doing the access token exchange.
-
-A meeting has been arranged with John Bradley for feedback.
-
-CIBA and security specification are missing components that they desired tests for. Working with Brazil teams to put them into Brazil's specs.
-
-Open Finance Brazil has 3 main initiatives currently:
-
-#. Make it simple for  institutions to implement FAPI. Require only one profile,  private key JWT to start.
-#. Finish CIBA specification for test and certification
-#. Adopt recurring payments with FIDO for additional user security and without redirects and repeating security challenge. FIDO is used for other transactions. Researching on security, certification, implementation aspects. 
-
-   * Meeting arranged with John Bradley for Friday
-
-Australia
---------------------------
-The Certification team made some enhancements to the certification submission workflow to accommodate the ConnectID  ecosystem.
 
 
 PRs (Nat)
