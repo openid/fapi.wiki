@@ -59,9 +59,9 @@ CIBA and security specification are missing components that they desired tests f
 
 Open Finance Brazil has 3 main initiatives currently:
 
-1. Make it simple for  institutions to implement FAPI. Require only one profile,  private key JWT to start.
-1. Finish CIBA specification for test and certification
-1. Adopt recurring payments with FIDO for additional user security and without redirects and repeating security challenge. FIDO is used for other transactions. Researching on security, certification, implementation aspects. 
+#. Make it simple for  institutions to implement FAPI. Require only one profile,  private key JWT to start.
+#. Finish CIBA specification for test and certification
+#. Adopt recurring payments with FIDO for additional user security and without redirects and repeating security challenge. FIDO is used for other transactions. Researching on security, certification, implementation aspects. 
 
    * Meeting arranged with John Bradley for Friday
 
@@ -72,7 +72,7 @@ The Certification team made some enhancements to the certification submission wo
 
 PRs (Nat)
 =================
-* PR 428 - Baseline: Clause 7.4.1 Talks about security issues with authorization requests and responses but incorrectly refers to encrypting authorization 'responses' not requests.
+* PR #428 - Baseline: Clause 7.4.1 Talks about security issues with authorization requests and responses but incorrectly refers to encrypting authorization 'responses' not requests.
 
   * Accepted. 
 
