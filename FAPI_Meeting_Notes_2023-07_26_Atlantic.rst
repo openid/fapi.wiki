@@ -157,7 +157,7 @@ Issues (Nat)
   * Relaxing stringent error codes is OK for things that may not have much interoperability/security value but exceptions can get out of control
   * May depend on mission of OIDF, whether to is solely security and interoperability or also driving adoption through frictionless user experience
   * In this case, 401 is returned instead of 400, but client can only stop at this point
-  * Joseph will o put text proposal
+  * Joseph will put text proposal
 
 
 
