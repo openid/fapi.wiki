@@ -26,7 +26,9 @@ Events (Mike L.)
 OAuth Security Workshop
 -----------------------------
 * Registration is open https://onlinestore.rhul.ac.uk/product-catalogue/events-and-conferences/information-security-group/oauth-security-workshop-2023-registration/oauth-security-workshop-2023-registration
-* Certification team is using it for team building. 
+* Agenda will be released today
+* Half of workshop will be unconference style
+
 
 IIW Workshop
 -----------------------------
@@ -34,94 +36,138 @@ OIDF planning workshop prior to IIW on Oct 9.
 
 Details TBD
 
+IETF
+-----------------------------
+IETF is this week
+
 
 Liaison/Ext Org (Mike)
 ================================
+
+Brazil
+-----------------------------
+Open Finance Brazil looking into alternative flow for payments using FIDO authenticators, but without redirects. 
+
+FIDO authenticators need to be registered with accounting packages rather than  banks/AS. 
+
+John Bradley gave them update on FIDO.
+
+Discussing whether putting trust in accounting software to register a FIDO key trusted by banks is acceptable or not.
+
+Open Finance confuse by recent changes to FIDO implementations in iOS/Android and other OSes
+
+Previously, platform authenticators created keys that were bound to the device.
+
+Now keys are bound to users by iCloud, Google, etc.
+
+Keys can even be managed by third party authenticators, like One Password, LastPass
+
+Another meeting is scheduled
+
+If solutions solves some real  world problems and other ecosystems have such problems, FAPI WG should standardize it rather than Brazil doing it themselves.
+
+Trying to determine whether using a third party to link credentials and users provides enough certainty
+
+Chris suggested using redirect to setup initial trust and then delegate to the device afterwards but there is no way to do it with FIDO currently
+
+FIDO is preferred over CIBA for this use case
+
+Authentication is no just a single factor, usually involves
+
+* Device binding
+* Behavioral metrics
+* Fraud
+* Risk assessment
+* Etc.
+
+Third parties would not be able to replicate them, so can’t be delegated to RPs or TPPs
+
+Using long lived consent with step up for high risk transactions make more sense
+
+Need to find out uses cases details  and goals to customize solution
+
+Single solution might not work for all use cases
+
+More and stronger signals, gives banks flexibility in deciding to step up authentication
+
+Biggest risk is Push payments to fraudulent accounts. This is more of a KYC on recipient account problem.
+
+Need to set up a meeting with knowledgeable people regarding use case and details 
+
+Preliminary details involves scheduling payments from account software packages
+
+Using Variable Recurring Payments might  suit this use case.
+
+Can also use batch/bulk payments along with redirects to provide better assurance
+
+Will try to setup call with to better to understand use case and explore solutions
+
+
+
+SAMA
+-----------------------------
+Major version update of the standard will be published by the end of October
+
+Will include Payments initiation, API specs
+
 
 
 
 PRs (Nat)
 =================
-* PR #428 - Baseline: Clause 7.4.1 Talks about security issues with authorization requests and responses but incorrectly refers to encrypting authorization 'responses' not requests.
+* PR #430 - fixes #458 - FAPI1 Part1: not clear as to which auth flows are supported
 
-  * Accepted. 
+  * FAPI1 not clear on which flows are supported
+  * Requires the `response_type` values `code`, `code id_token`, `code token`, or `code id_token token`
+  * There is conformance test for Advanced profile to make sure “code” response_type fails
+  * Part 2 is more restrictive
+  * There is some interactions with JARM
+
+* PR #429 - fixes #527 - Create security note/consideration on B. Access Token Injection with ID Token Replay (FAPI 1.0 Advanced)
+
+  * Reads like there is a requirement for ID Token to include access token hash, but there is not such requirement
+  * Changing from “is mitigated” to “can be mitigated” might be better
+  * 8.3.5 mentions misconfigured token endpoints also, so it might be covered already. 
+  * 8.3.5 is about phishing for access tokens and 8.3.6 is on how to replay access tokens.
+  * Access tokens may be leaked by logs files which is not phishing
+  * Both sections mention access tokens and injection with  ID Token replay
+  * Added text 8.3.6 does not seem to be necessary
+  * Generally rely on server metadata to avoid misconfigured endpoint attacks.
+  * Discussed a year ago to check if all attacks are covered and concluded that they were all covered, but it was about FAPI2 and now we’re retrofitting it back to FAPI1
+  * There is no new requirement only just informing/clarifying of mitigations or informing that there are such risks remaining
+  * Added the comment that generally we rely on several metadata that avoid this kind of misconfigured endpoint attacks.
+  * Need to double check other attacks and continue discussion
+
+* PR #411 - attempt at clarifying request-response binding
+
+  * Not ready 
+
 
 
 Issues (Nat)
 ==============================
-* #610 - Ability for AS to reject requests that have suspicious state/nonce or other params
+* #618 - Certification/conformance: Strictness of checking error responses
 
-  * It’s oK for  AS to reject suspicious parameter values if As can pass conformance tests
-  * Parameter values should accept base 64 URL character set
-  * There is no guidance for state/nonce length
-  * Conformance suite OP and RP tests do not test for non-URL safe characters 
-  * Conformance suite requires 128 character state value to be accepted
-  * There is an additional test for a 384 byte state value that allows any outcome except a truncated state in the response. There was some pushback since there is no normative text for such a length.
-  * Changed the component to Deployment advice.
+  * PAR getting more usage with FAPI   in conformance tests  and the certification team is getting pushback about strictness of HTTP 400 or 401 error codes when using misconfigured clients. 
+  * Asking for WG input on whether relaxing these error codes and put in a warning instead of a failure or stick with normative text.
+  * There may be differences whether it’s a product or ecosystem.
+  * Products should follow specs to interoperate but ecosystems may not be able to support all such situations.     * * But the conformance suite will not differentiate to maintain value and differentiating is difficult..
+  * Misconfigured clients usually happen during setup time and should not happen in production
+  * WG may have some leeway on whether certain situations can be relaxed
+  * Relaxing stringent error codes is OK for things that may not have much interoperability/security value but exceptions can get out of control
+  * May depend on mission of OIDF, whether to is solely security and interoperability or also driving adoption through frictionless user experience
+  * In this case, 401 is returned instead of 400, but client can only stop at this point
+  * Joseph will o put text proposal
 
-* #249 - certification clarification request: acr_values_supported in discovery
 
-  * No change needed
-  * Closed
 
-* #475 - certification: FAPI2-Baseline - is OpenID Connect support optional? 
+Will discuss #617 - Security issue in the JWT Response for OAuth Token Introspection specification  next call 
 
-  * Conformance suite supports with and without OpenID Connect. It does not do the full OIDC test, unlike FAPI1 tests.
-  * Closed.
-
-* #490 - Request for suggestions for tests for FAPI2-Baseline RP/client testing
-    
-  * To schedule an agenda item in two weeks with Brian, Filip, Joseph, etc.   
-  * Joseph will schedule an overview of current FAPI2 tests - probably the week after next week
-
-* #495 - Certification: Requirements for alg support in RPs/OPs 
-
-  * Added Ed25519 alg to specs
-  * It would be good to have a WG consensus on it.
-  * If we do it, should it be a new column in the certification page or not?
-  * There is questionable value in listing them on certification page
-  * Do we want to encourage more support for EdDSA? 
-  * Need more discussion
-
-* #469 - Add protocol version and variant identifier
-
-  * There were discussions about putting it into DCR/DCM
-  * Originally, arised out of Australia considering DCR/DCM for ConnectID but not moved forward with Federation
-  * Keep it on the backlog
-
-* #457 - Create JSON Schema for Grant Management Specification
-
-  * Keep it on the backlog 
-
-* #433 - Track FAPI-compliant RP libraries
-
-  * Better to keep list on the website instead of issue tracker
-  * Could encourage some development with monetary incentives
-  * Certification page will make it easier to filter for SDKs
-  * Currently, most certified RPs are banks which are not useable as libraries
-  * Very short list of SDKs. Leave it open for now.
 
 
 
 AOB (Nat)
 ==============================
-Chris had questions on FAPI certification for KSA standards
-
-There are current tests for KSA open banking standard for account information but there is another design pattern called service request, which is a different type of consent , to be published in the Payments Initiation spec.
-
-Will it need an update to the certification suite?
-
-Is the FAPI profile sufficient or does the FAPI profile require changes?
-
-Brazil has different certifications for accounts and payments
-
-Conformance suite assumes that if AS has passed for a particular scope/consent that it will be able to do so for others.
-
-Conformance suite does not do exhaustive test of all possibilities
-
-As long as Banks are using same certified AS as the one for accounts, then there is no specific need to recertify for payments as long as there were no changes made to the AS
-
-The same probably holds for certified RPs
 
 
 The meeting adjourned at 14:55.
