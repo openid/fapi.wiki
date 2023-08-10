@@ -15,7 +15,7 @@ The meeting was called to order at 14:03 UTC.
 Roll Call (Nat)
 =====================
 * Attendees: 
-* Regrets:   
+* Regrets: Mike Lesczc,   
 
 Adoption of agenda (Nat)
 ========================
@@ -41,13 +41,6 @@ Details TBD
 
 Liaison/Ext Org (Mike)
 ================================
-
-Brazil
-----------
-FIDO conversation is still ongoing. 
-
-Moving towards using FIDO as an fraud signal rather than an authenticator.
-
 
 
 
