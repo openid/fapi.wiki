@@ -44,13 +44,13 @@ TAB recordings are available if you sign up to their discord.
 
 PRs (Dave)
 =================
-PR 429 fixes #527 - Create security note/consideration on B. Access Token Injection
------------------------------------------------------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/429
+* PR 429 - fixes #527 - Create security note/consideration on B. Access Token Injection
+    * https://bitbucket.org/openid/fapi/pull-requests/429
+    * Merged but opened a related ticket. 
 
-PR 431
------------
-* https://bitbucket.org/openid/fapi/pull-requests/431
+* PR 431 - Proposal to fix Issue #617
+    * https://bitbucket.org/openid/fapi/pull-requests/431
+    * Waiting for Taka's approval
 
 
 Issues (Dave)
