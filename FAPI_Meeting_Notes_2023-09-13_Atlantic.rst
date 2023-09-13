@@ -14,7 +14,7 @@ The meeting was called to order at 14:03 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Nat, Joseph, Mike, Craig, Kyle, Lukasz, Robert, Peter Stanley, Peter Wallach
 * Regrets:
 
 Adoption of agenda (Nat)
@@ -33,7 +33,13 @@ Link: https://openid.net/registration-workshop-october-9-2023/
 
 Liaison/Ext Org (Mike/Chris)
 ================================
+Brazil
+----------
+* Open Finance and Insurance -- Milestones coming week. Both OPs and RPs certifications. 
 
+Australia
+-----------
+* Minor changes to 
 
 
 PRs (Dave)
