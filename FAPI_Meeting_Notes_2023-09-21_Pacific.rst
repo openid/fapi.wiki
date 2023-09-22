@@ -14,14 +14,22 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:    
+* Attendees: Nat, Dimam Victor, Aaron
 * Regrets:
 
 Events Update
 ================= 
+IIW - OIDF planning workshop prior to IIW on Oct 9 at Cisco in Mountain View, California. Need to register 1 week before the workshop. Link: https://openid.net/registration-workshop-october-9-2023/
+
+FDX Summit - FDX Fall Seminar October 4-6
+https://www.financialdataexchange.org/FDX/FDX/Events/Event_display.aspx?EventKey=FALLSEM23
+
+Identity Trust Conference - https://openidentityexchange.org/networks/87/events.html?id=7780
+ 
+OECD - https://www.oecd.org/governance/digital-government/oecd-recommendation-on-the-governance-of-digital-identity.htm
 
 
-Liaison/Ext Org
+Liaison/Ext Org 
 ==================
  
 
