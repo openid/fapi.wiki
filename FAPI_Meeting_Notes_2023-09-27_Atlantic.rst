@@ -14,7 +14,7 @@ The meeting was called to order at 14:03 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Nat, Joseph, Mike, Craig, Kyle, Lukasz, Robert, Peter Stanley, Peter Wallach
+* Attendees: Nat, Brian, Bjorn, Kouske, Peter Stanley, Daniel, Peter Wallach, Robert, Dave, Mike L. Michael Palage, Takahiko. 
 * Regrets:
 
 Adoption of agenda (Nat)
@@ -26,25 +26,54 @@ Events (Mike L.)
 IIW Workshop
 -----------------------------
 OIDF planning workshop prior to IIW on Oct 9 at Cisco in Mountain View, California. 
-Need to register 1 week before the workshop. 
+Need to register by Oct 2 Noon PST.  
 
 Link: https://openid.net/registration-workshop-october-9-2023/
+
+FDX Summit
+-------------
+4-6 Oct. 
+Joseph and Mike will be presenting FAPI certification. 
+Lukasz will also be presenting FAPI ecosystem and profiling. 
 
 
 Liaison/Ext Org (Mike/Chris)
 ================================
-Brazil
-----------
-* Open Finance and Insurance -- Milestones coming week. Both OPs and RPs certifications. 
 
-Australia
------------
-* Minor changes to 
+OFB
+------
+Open Finance Brazil making FAPI profile updates. 
+Test suite is going to be completed in next couple of days. 
+
+OIB
+-----
+Proposed milestones for recertification - Feb to Apr. etc. 
+
+ISO/SC27/WG5
+--------------
+Time to send liaison statement. 
+Ping Nat if there is anything to be stated there. 
+
 
 
 PRs (Dave)
 =================
+432 Update http signing intro text
+---------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/432
+* Please review. 
 
+433 make clear that requests and responses can be signed independently
+----------------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/433
+* Created two clauses to address the issue. 
+* Please review. 
+
+417 ciba refactor to support FAPI2
+----------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/417
+* This PR is to make CIBA applicable to both FAPI1 and FAPI2. 
+* The PR is ready for review. It is big but much appreciated. 
 
 
 Issues (Dave)
