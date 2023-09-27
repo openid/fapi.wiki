@@ -78,6 +78,29 @@ PRs (Dave)
 
 Issues (Dave)
 ==============================
+#622 Review FAPI1 security considerations for clarity
+----------------------------------------------------------
+* #622 
+* ### 8.3.2 Client credential and authorization code phishing at token endpoint
+* ### 8.3.3 Identity provider (IdP) mix-up attack
+* ### 8.3.5 Access token phishing
+* ### 8.4.2 Authorization request parameter injection attack
+* ### 8.4.3 Authorization response parameter injection attack
+* The wording of the first one could be improved but others seem to be fine. 
+
+#603 Clock skew
+-----------------------
+* #603 - shall be at least 10 seconds and should not be more than 60 seconds. 
+
+#626 DPoP Reference
+-----------------------
+* #626 Assigned to Daniel
+
+#619 Authentication property of FAPI 2.0
+-----------------------------------------------
+* #619
+* Assigned to Daniel
+
 
 
 AOB (Nat)
