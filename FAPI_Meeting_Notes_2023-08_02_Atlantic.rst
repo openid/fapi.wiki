@@ -53,14 +53,32 @@ Moving towards using FIDO as an fraud signal rather than an authenticator.
 
 PRs (Dave)
 =================
-PR 430 - fixes #458 - FAPI1 Part1: not clear as to which auth flows are supported
-------------------------------------------------------------------------------------
+* PR #430 - fixes #458 - FAPI1 Part1: not clear as to which auth flows are supported
 
-PR 417
------------
+  * Not sure about allow front channel access tokens
+  * PKCE is required but asking for access token in front channel is still using PKCE
+  * Intent was to not allow front-channel access tokens
+  * Currently, there are not many implementations of FAPI 1 part 1
+  * PR proposal to required ‘code’ as one of the response_type values allows front -channel access tokens which is not the intent
+  * Being silent seems to allow front-channel access tokens implicitly
+  * Being explicit of the intent is more useful
+  * Certification suite does not test for FAPI1 Baseline
+  * Could put in the intent instead of explicit text regarding response_type values
+  * Did not make response_type ‘code’ and ‘code id_token’ explicit but PKCE requirement is explicit
+  * PKCE is used to protect the code and access token exchange
+  * Delivering access token in the front-channel bypasses PKCE protections
+  * Proposed to restrict response_type to ‘code’ or ‘code id_token’, but this may go beyond the scope of an errata. 
+  * PKCE is required but is not clear whether implicit flow is allowed, but PKCE is meant to protect code/access token exchange so it is not a normative change, but editorial/clarification one.
+  * Security analysis assumes code flow only
+  * Nat/Daniel added comments to PR and issue
 
-PR 431
---------------
+* PR #429 - fixes #527 - Create security note/consideration on B. Access Token Injection with ID Token Replay (FAPI 1.0 Advanced)
+
+  * Updated PR to use OIDD or RFC8414. 
+  * Change “can be mitigated” to “are  mitigated”.
+  * FAPI1 part 1 5.22. and 5.2.3 explicitly requires use of AS metadata.
+  * New section overlaps with 8.3.5
+
 
 
 
