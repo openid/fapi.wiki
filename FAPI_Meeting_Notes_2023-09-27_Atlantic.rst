@@ -130,10 +130,10 @@ Issues (Dave)
     * The wording of the first one could be improved but others seem to be fine. 
 
 
-Some preconditions requirements:
+  * Some preconditions requirements:
 
- * a powerful attacker, 
- * attacker has control of an AS that is trusted by the client to issue access tokens for the targeted resource server
+    * a powerful attacker, 
+    * attacker has control of an AS that is trusted by the client to issue access tokens for the targeted resource server
 
 
 * #603 - Clock skew
