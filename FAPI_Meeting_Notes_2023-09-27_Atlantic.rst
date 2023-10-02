@@ -75,7 +75,7 @@ PRs (Dave)
   * Clarifies that requests or responses or both can be signed
   * Please review. 
 
-# PR #433 -  make clear that requests and responses can be signed independently
+* PR #433 -  make clear that requests and responses can be signed independently
 
   * Previous text assumes that requests would always be signed
   * Created two clauses to address the issue.
@@ -101,8 +101,8 @@ Issues (Dave)
   * ### 8.3.2 Client credential and authorization code phishing at token endpoint
 
     * private keys jwt keys are not exposed but code and assertions can be replayed
-current text does not have details of attacks
-attacks are independent of client authentication method so they would apply even if using MTLS
+    * current text does not have details of attacks
+    * attacks are independent of client authentication method so they would apply even if using MTLS
 
   * ### 8.3.3 Identity provider (IdP) mix-up attack
 
