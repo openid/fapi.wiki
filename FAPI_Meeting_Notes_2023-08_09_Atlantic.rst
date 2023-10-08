@@ -14,7 +14,7 @@ The meeting was called to order at 14:03 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Dave Tonge, Joseph Heenan, Nat Sakimura, Arnaud Bruyer, Peter Stanley, Michael Palage, Peter Wallach, Craig Borysowich, Fabio Szescsik, Mark Andrus, Domingos Creado, Daniel Fett, Kosuke Koiwai
 * Regrets: Mike Lesczc,   
 
 Adoption of agenda (Nat)
@@ -29,6 +29,13 @@ OAuth Security Workshop
 * Agenda is online
 * Half of workshop will be unconference style
 
+OIX
+-----------------------------
+September 27/28
+
+Singapore Fintech Festival
+-----------------------------
+November
 
 IIW Workshop
 -----------------------------
@@ -42,6 +49,52 @@ Details TBD
 Liaison/Ext Org (Mike)
 ================================
 
+Brazil
+-----------------------------
+Continuing to discuss Payments
+
+Awaiting response
+
+
+Spec Status
+-----------------------------
+Grant Management has 2nd Implementer’s drafts but there are no published specs for them.
+
+https://openid.net/specs/fapi-grant-management-ID1.html
+
+https://openid.net/specs/oauth-v2-grant-management-ID1.html
+
+The spec file names seem to be mixed uo
+
+https://openid.net/specs/oauth-v2-grant-management-03.html was referenced in public review announcement
+
+
+The specs should clearly state draft status and version instead of relying on file name.
+
+There are discussions in OpenID Connect WG to alter older versions of specs to include links to newer versions.
+
+RFCs have links to newer versions of specs.
+
+May need a clear process on how alter older specs with new links to new versions
+
+MikeL is awaiting reply on how to handle files.
+
+The announcement for ID2 (https://openid.net/second-implementers-draft-of-grant-management-for-oauth-2-0-approved/) links to the ID1 draft.
+
+There was no final ID2 file created.
+
+https://openid.net/specs/oauth-v2-grant-management-ID1.html is latest ID2 draft but has ID1 in name.
+
+Nat will clarify with MikeL
+
+
+ISO SC27 
+
+-----------------------------
+Age assurance framework draft is now available for comment.
+
+Interested parties should contact Nat for access and review.
+
 
 
 PRs (Dave)
@@ -49,29 +102,31 @@ PRs (Dave)
 
 * PR #430 - fixes #458 - FAPI1 Part1: not clear as to which auth flows are supported
 
-  * Not sure about allow front channel access tokens
-  * PKCE is required but asking for access token in front channel is still using PKCE
-  * Intent was to not allow front-channel access tokens
-  * Currently, there are not many implementations of FAPI 1 part 1
-  * PR proposal to required ‘code’ as one of the response_type values allows front -channel access tokens which is not the intent
-  * Being silent seems to allow front-channel access tokens implicitly
-  * Being explicit of the intent is more useful
-  * Certification suite does not test for FAPI1 Baseline
-  * Could put in the intent instead of explicit text regarding response_type values
-  * Did not make response_type ‘code’ and ‘code id_token’ explicit but PKCE requirement is explicit
-  * PKCE is used to protect the code and access token exchange
-  * Delivering access token in the front-channel bypasses PKCE protections
-  * Proposed to restrict response_type to ‘code’ or ‘code id_token’, but this may go beyond the scope of an errata. 
-  * PKCE is required but is not clear whether implicit flow is allowed, but PKCE is meant to protect code/access token exchange so it is not a normative change, but editorial/clarification one.
-  * Security analysis assumes code flow only
-  * Nat/Daniel added comments to PR and issue
+  * requires response_type = code or code id_token
 
 * PR #429 - fixes #527 - Create security note/consideration on B. Access Token Injection with ID Token Replay (FAPI 1.0 Advanced)
 
-  * Updated PR to use OIDD or RFC8414. 
-  * Change “can be mitigated” to “are  mitigated”.
-  * FAPI1 part 1 5.22. and 5.2.3 explicitly requires use of AS metadata.
-  * New section overlaps with 8.3.5
+  *   * There is concern that mentioning at_hash as a possible mitigation can be misread as a requirement
+  * ID Token is not required so at_hash can be read as requiring an ID Token
+  * Joseph will review and suggest possible wording
+  * FAPI 2 only returns ID Token from token endpoint and is not relied upon for any security property
+  * OIDC allows ID Token in front-channel for UI performance
+  * Some ecosystems do not want to return PII via browser
+  * ID Tokens in FAPI 1.0  which contain PII should be encrypted. Not all PII need to stringently managed
+  * Sub in ID Token can be sensitive PII depending on it’s value / context
+
+* PR #417 - ciba refactor to support FAPI2
+
+  * Dave is working on addressing comments from Tim.
+  * Signed requests are optional
+  * Update normative references
+
+* PR #431 - Proposal to fix Issue #617
+
+  * There is confusion regarding resource server as clients and regular client in the introspection request
+  * Brian proposed some text
+  * Taka will review and Daniel will make updates to PR
+
 
 
 
@@ -100,7 +155,6 @@ Issues (Dave)
   * E.g. MTLS client authentication either succeeds or fails and clients cannot automatically recover
   * Propose to go with the more restrictive case and decide on case by case basis
 
-
 * #617 - Security issue in the JWT Response for OAuth Token Introspection specification
 
   * Could allow clients to introspect access tokens for other client applications
@@ -110,16 +164,42 @@ Issues (Dave)
   * WG can add constraints in profiles
   * AS needs to distinguish between RS and clients
   * Introspection endpoint is loose on authorization policy
-
-    * Is caller allowed to access the endpoint
-    * Is caller allowed to introspect the presented token
-
+  * Is caller allowed to access the endpoint
+  * Is caller allowed to introspect the presented token
   * Allowing clients to introspect tokens for other clients can be managed via metadata on backend
   * Daniel will try to add security considerations
 
 * #602 - "Client" is misleading in the context of signed introspection responses
 
   * Related to #617
+
+* #620 - Request for clarification on fapi1-advanced-final-par-pushed-authorization-url-as-audience-in-request-object test case
+
+  * Probable confusion as result of link to wrong spec in the conformance test.
+  * Conformance test has fixed the wrong reference
+  * Issue will be closed 
+
+* #617 - Security issue in the JWT Response for OAuth Token Introspection specification
+
+  * There is some existing text in some spec which covers this case, but it would be helpful to add additional clause by Daniel
+
+* #619 - Authentication property of FAPI 2.0
+
+  * This issue is a result of some issues/scandals in Japan regarding national identification card
+  * How does security analysis deal with the authentication property of FAPI 2.0?
+  * Does it assume correctness of user authentication?
+  * It’s borderline between security property and functional correctness
+  * Not sure whether it will be addressed by FAPI 2.0 or will be a security consideration
+  * Authentication property as currently defined is not broken by attack but maybe confused
+  * FAPI 2.0 does not require OIDC so ID Tokens are not required which may prevent such confusion
+  * Add security consideration regarding some mitigations by getting access to persistent subject identifiers
+  * UK does not use persistent identifiers
+  * Australia uses persistent PPIDs
+  * In cases where there are no persistent user identifiers, user will have to go through the consent flow 
+  * It might be a good use case for grant management but it’s the authorization service’s decision when to reauthorize
+  * Available resources can change when reauthorized
+  * Risks associated with reauthorizations should be added to security considerations
+
 
 
 AOB (Nat)
