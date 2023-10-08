@@ -64,11 +64,11 @@ PRs (Dave)
   * Update to references to final spec
   * Need update to correct title
 
-# PR #417 - ciba refactor to support FAPI2
+* # PR #417 - ciba refactor to support FAPI2
 
   * Need to address comments in security analysis
 
-# PR #4435 - Add note on identity and session management
+* # PR #4435 - Add note on identity and session management
 
   * Fix for #619 - Authentication property of FAPI 2.0
   * The 2 attacks are out of scope for FAPI 2.0
