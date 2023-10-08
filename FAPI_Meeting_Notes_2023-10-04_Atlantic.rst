@@ -68,7 +68,7 @@ PRs (Dave)
 
   * Need to address comments in security analysis
 
-* PR #4435 - Add note on identity and session management
+* PR #435 - Add note on identity and session management
 
   * Fix for #619 - Authentication property of FAPI 2.0
   * The 2 attacks are out of scope for FAPI 2.0
