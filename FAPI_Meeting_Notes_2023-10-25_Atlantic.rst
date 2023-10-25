@@ -57,17 +57,19 @@ PRs (Dave)
 
 * PR 440 Clock Skew
     * https://bitbucket.org/openid/fapi/pull-requests/440
-    * 
+    * Mark to review the language. 
 
-
+* PR 442 improve wording around which grant and response types are supported
+    * https://bitbucket.org/openid/fapi/pull-requests/442
+    * We want to allow future specifications to be used with FAPI2 so we do not want to lock down only to response_type=code. 
 
 Issues (Dave)
 ==============================
-
+n/a
 
 
 AOB (Nat)
 ==============================
-* n/a 
+* The call the week after conflicts with IETF OAuth WG F2F so we are cancelling it. 
 
 The meeting adjourned at 15:00.
