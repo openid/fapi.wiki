@@ -14,7 +14,7 @@ The meeting was called to order at 14:03 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Harsha Mogili, Nat Sakimura, Lukasz Jaroin, Joseph Heenan, Peter Stanley, Dave Tonge, Justin Richer, Kosuke Koiwai Robert Gallagar
 * Regrets:
 
 Adoption of agenda (Nat)
