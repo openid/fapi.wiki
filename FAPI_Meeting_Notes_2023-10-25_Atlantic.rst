@@ -24,6 +24,7 @@ Adoption of agenda (Nat)
 Letter of Acceptance
 =============================
 * See #628
+* Nat received the mandate from the WG to send the letter in line with what we did in phase 1 of WP2. 
 
 Events (Mike L.)
 =====================
