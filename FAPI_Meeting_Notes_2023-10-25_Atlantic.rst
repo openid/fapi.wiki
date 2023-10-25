@@ -27,7 +27,7 @@ Letter of Acceptance
 
 Events (Mike L.)
 =====================
-
+n/a
 
 Liaison/Ext Org (Mike/Chris)
 ================================
@@ -36,7 +36,9 @@ OBIE (Joseph)
 Closure to issue #570 brought up the question of whether they should move to FAPI 1.0 Final or FAPI 2. 
 Extend the lifetime of FAPI 1 ID-1. 
 
-March 2025 as EOL for FAPI 1.0 ID-1. 
+The callers agreed to extend to advise the board March 2025 as EOL for FAPI 1.0 ID-1. 
+
+Joseph is going to create the text for it. 
 
 
 
@@ -69,7 +71,15 @@ n/a
 
 
 AOB (Nat)
-==============================
+=============================
+Clock change
+----------------
+The UK and the US will go off daylight saving time next week and the week after, respectively. 
+This meeting is hinged to UTC, so it means the meeting time will shift t for them. 
+Please be aware of it. 
+
+The meeting on the IETF week
+--------------------------------
 * The call the week after conflicts with IETF OAuth WG F2F so we are cancelling it. 
 
 The meeting adjourned at 15:00.
