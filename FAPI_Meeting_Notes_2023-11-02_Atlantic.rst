@@ -20,6 +20,7 @@ Roll Call (Nat)
 Adoption of agenda (Nat)
 ========================
 * AOB: Call will be cancelled next week due to IETF. 
+* AOB: 2024 Initiatives https://docs.google.com/presentation/d/1JYpgQJDR853CzGTlLU14qmE_i88t3zHt/edit#slide=id.p29
 
 Events (Mike L.)
 =====================
