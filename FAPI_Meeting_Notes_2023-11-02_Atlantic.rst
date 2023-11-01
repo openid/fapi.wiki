@@ -14,22 +14,26 @@ The meeting was called to order at 14:03 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
-* Regrets:
+* Attendees: Domingos, Nat, Brian, Dima, Bjorn, Joseph, Victor, Kosuke, Chris
+* Regrets: Mike L. 
 
 Adoption of agenda (Nat)
 ========================
-* 
+* AOB: Call will be cancelled next week due to IETF. 
 
 Events (Mike L.)
 =====================
-n/a
+IETF Prague
+------------------
+* We are cancelling the FAPI call as it collides with OAuth WG. 
+* Joseph and Nat are going to be there. 
 
 Liaison/Ext Org (Mike/Chris)
 ================================
-CFPB Rulemaking Issued Thursday, 10/19 for Comment
------------------------------------------------------
-* https://lists.openid.net/pipermail/openid-specs-fapi/2023-October/002970.html
+Saudi
+---------
+* About to publish standard. Sticking to the same security profile for now. FAPI1 Adv + PAR. 
+* There will be associated notes for people to get ready to FAPI2? 
 
 
 PRs (Dave)
