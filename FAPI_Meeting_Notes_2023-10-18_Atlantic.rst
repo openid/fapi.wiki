@@ -102,11 +102,11 @@ If SAMA decides to migrate, the implementation mandate will be gradually rolled 
 1. Certifications for FAPI2/AU ConnectID are already available and there are certified implementations.
 2. FAPI2 is an improvement of FAPI1 but there are not additional risks, simplifies implentation and is more mature.
 
-  Has attacker model analysis to additional assurance
-  One caveat, FAPI2 does not have identity/authentication session management.
-  So adopters need to add them back in at security or data layer.
-  No normative changes are expected between now and the final draft.
-  Final review period is 60 days so expecation is that final draft will be released in Q1 2024.
+  * Has attacker model analysis to additional assurance
+  * One caveat, FAPI2 does not have identity/authentication session management.
+  * So adopters need to add them back in at security or data layer.
+  * No normative changes are expected between now and the final draft.
+  * Final review period is 60 days so expecation is that final draft will be released in Q1 2024.
 
 3. There are certified vendors on the certifications page. 
 
