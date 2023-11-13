@@ -100,10 +100,9 @@ If SAMA decides to migrate, the implementation mandate will be gradually rolled 
 
 
 1. Certifications for FAPI2/AU ConnectID are already available and there are certified implementations.
-
 2. FAPI2 is an improvement of FAPI1 but there are not additional risks, simplifies implentation and is more mature.
-Has attacker model analysis to additional assurance
 
+  Has attacker model analysis to additional assurance
   One caveat, FAPI2 does not have identity/authentication session management.
   So adopters need to add them back in at security or data layer.
   No normative changes are expected between now and the final draft.
@@ -114,7 +113,6 @@ Has attacker model analysis to additional assurance
 Will need to have some definition of the identity/authentication component to be put into FAPI 2 in order to be fully secured
 
 Since identity is decoupled from FAPI2, it is more flexible to do identity/authentication but adopter will need to do that part now.
-
 
 The approach will be to keep FAPI1 at the moment but annouce that there will be an update that will migrate to FAPI2
 
