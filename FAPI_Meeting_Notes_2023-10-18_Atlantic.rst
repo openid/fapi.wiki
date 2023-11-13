@@ -90,27 +90,26 @@ Have been discussing moving from FAPI1 to FAPI2.
 May introduce the requirement in KSA 2.0 standards for Payment Initiation next month
 
 Abduleh has some points of concern:
-1) Readiness of OIDF for certifying FAPI2 compliance
-2) Amount of changes between FAPI1 and FAPI2
-3) Adoption rate fo SPs for FAPI compliance. Banks would rely on vendors to provide compliane if mandated. Would like to gage the maturity of market.
+
+1. Readiness of OIDF for certifying FAPI2 compliance
+2. Amount of changes between FAPI1 and FAPI2
+3. Adoption rate fo SPs for FAPI compliance. Banks would rely on vendors to provide compliane if mandated. Would like to gage the maturity of market.
 
 
 If SAMA decides to migrate, the implementation mandate will be gradually rolled out and adjusted according to ecoystem feedback
 
 
-1) Certifications for FAPI2/AU ConnectID are already available and there are certified implementations.
+1. Certifications for FAPI2/AU ConnectID are already available and there are certified implementations.
 
-2) FAPI2 is an improvement of FAPI1 but there are not additional risks, simplifies implentation and is more mature.
+2. FAPI2 is an improvement of FAPI1 but there are not additional risks, simplifies implentation and is more mature.
 Has attacker model analysis to additional assurance
 
-One caveat, FAPI2 does not have identity/authentication session management.
-So adopters need to add them back in at security or data layer.
+  One caveat, FAPI2 does not have identity/authentication session management.
+  So adopters need to add them back in at security or data layer.
+  No normative changes are expected between now and the final draft.
+  Final review period is 60 days so expecation is that final draft will be released in Q1 2024.
 
-No normative changes are expected between now and the final draft.
-Final review period is 60 days so expecation is that final draft will be released in Q1 2024.
-
-3) There are certified vendors on the certifications page. 
-
+3. There are certified vendors on the certifications page. 
 
 Will need to have some definition of the identity/authentication component to be put into FAPI 2 in order to be fully secured
 
