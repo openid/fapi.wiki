@@ -150,7 +150,7 @@ PRs (Dave)
 
   * Current wording sounds like attack is prevented however when using MTLS, private key corresponding to TLS certificate is not exposed to attacker, but there is potential for phished code to be injected into an honest client flow
   * It’s not just about leakage but also what attacker can inject into the misconfigured endpoint
-Change to “potential for a phished code to be injected into a different flow involving a honest client”
+  * Change to “potential for a phished code to be injected into a different flow involving a honest client”
 
 * PR #439 - adjust scope to make clear its not just clientS
 
