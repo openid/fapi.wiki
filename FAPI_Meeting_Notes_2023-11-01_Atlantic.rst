@@ -100,8 +100,7 @@ Issues (Dave)
   * Attacks were found for redirect_uris that include extra characters in the path
   * Joseph proposed changes to detect and reject such urls
   * Similar tests have been made to Connect tests
-  * OIDC mandates exact matching so these types of attacks don’t work but OAuth has not such mandates
-redirect_uri identifies an authentic client so restrictions should be imposed
+  * OIDC mandates exact matching so these types of attacks don’t work but OAuth has not such mandates redirect_uri identifies an authentic client so restrictions should be imposed
   * Will make explicit text in FAPI2 specs
   * Formal analysis did not find such attacks but maybe controls in FAPI2 prevented them
   * WG agreed to updating conformance tests
