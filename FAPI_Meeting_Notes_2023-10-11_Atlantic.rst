@@ -71,6 +71,7 @@ Security Analysis report has been sent to the WG
 https://lists.openid.net/pipermail/openid-specs-fapi/attachments/20231009/88f6be44/attachment-0001.pdf
 
 Tim provided a summary of Security Analysis + 
+
 * FAPI 2 MS
 * DCR
 * DCM
