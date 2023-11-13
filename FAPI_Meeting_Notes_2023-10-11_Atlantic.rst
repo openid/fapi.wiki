@@ -1,5 +1,5 @@
 ============================================
-FAPI WG Agenda & Meeting Notes (2023-10-04) 
+FAPI WG Agenda & Meeting Notes (2023-10-11) 
 ============================================
 * Date & Time: 2023-10-04 14:00 UTC
 * Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
@@ -21,15 +21,19 @@ Adoption of agenda (Nat)
 ========================
 * Adopted as is. 
 
+Victorrio
+=====================
+Remembrance for Victorrio who passed away this weekend for his great contributions to the OIDF.
+
+
+
+
 Events (Mike L.)
 =====================
-IIW Workshop 
+IIW 
 -----------------------------
-OIDF planning workshop prior to IIW on Oct 9 at Cisco in Mountain View, California. 
+IIW is happening now.
 
-Need to register by Oct 2 Noon PST.  
-
-Link: https://openid.net/registration-workshop-october-9-2023/
 
 FDX Summit
 -------------
@@ -39,156 +43,138 @@ Joseph and Mike will be presenting FAPI certification.
 
 Lukasz will also be presenting FAPI ecosystem and profiling. 
 
-IIW 
+
+IETF
 ------------
-Joseph, Justin, Nat, Bjorn will be there. 
+IETF 118 Prague Nov 4 - 10
+
+https://www.ietf.org/how/meetings/118/
+
 
 ISO SC27 WG5
 ------------
-Need to send out the liaison statement. 
-
-Contact Nat if there is anything the WG should be making note of. 
-
-Otherwise, the stock template will be sent.
-
+Liaison statement has been sent.
 
 Liaison/Ext Org (Mike/Chris)
 ================================
-n/a
+
+Camara Project
+—------------------
+formal liaison agreement is in place
+
+
+
+Security Analysis
+=====================
+Security Analysis report has been sent to the WG
+
+https://lists.openid.net/pipermail/openid-specs-fapi/attachments/20231009/88f6be44/attachment-0001.pdf
+
+Tim provided a summary of Security Analysis + 
+* FAPI 2 MS
+* DCR
+* DCM
+* FAPI-CIBA
+
+Use Web Infrastructure Model (WIM) with mathematical definitions and semantics.
+
+Application FAPI 2 model is layered on top
+
+Defined mathematical security properties and proved properties.
+
+Assumptions are made and properties are proven within these models.
+
+FAPI 2.0 Security Goals from Attacker Model
+
+* Authorization - no attacker can access resources belonging to a user
+* Authentication - no attacker is able to log in at a client under the identity of a user
+* Session Integrity - no attacker is able to force a user to use resources of the attacker 
+
+  * no attacker is able to force a user to be logged in under the identity of the attacker
+
+Same goals for DCR and DCM
+
+Message Signing specifies non-repudiation requirements for
+* PAR
+* Authorization Responses
+* Introspection Responses
+* Resource Requests/Responses
+
+
+Assumptions in section 6 of report
+* FAPI-CIBA - User starts flow with their own identity
+* FAPI-CIBA Mitigation for cross device consent phishing attack
+* Assumptions on Dynamic Client Registration - no initial access tokens but clients are allowed to register 
+
+
+Analysis has 50 pages of proofs
+
+Second assumption for cross device flow references BCP  https://datatracker.ietf.org/doc/draft-ietf-oauth-cross-device-security/
+
+First assumption assumes user is human and is legitimate user
+
+Nat asked about 
+
+#619 - Authentication property of FAPI 2.0
+
+Since FAPI2 does not use OIDC, there is no ID Token. The user might gain access to previous session resources by mistake when reauthenticating but using a different account.
+
+Should be the responsibility of the client to make sure the user is the same.
+
+Should be OK because the user is the same user and not an attacker and resource belongs to the same user???
+
+WG is considering adding security considerations to add mechanisms to detect account change, by using OIDC or in conjunction with data payload account IDs if available.
+
+Analysis assumes authentication is always with an ID token.
+
+
 
 PRs (Dave)
 =================
 
-* PR #434 - Update DPoP references in FAPI 2 SP
-
-  * Update to references to final spec
-  * Need update to correct title
-
-* PR #417 - ciba refactor to support FAPI2
-
-  * Need to address comments in security analysis
-
 * PR #435 - Add note on identity and session management
 
-  * Fix for #619 - Authentication property of FAPI 2.0
-  * The 2 attacks are out of scope for FAPI 2.0
-  * PR points out the limits of the attacker model, no session management and authentication
-  * FAPI 2.0 does not deal with identity problems
-  * Brian pointed out that there are no Relying Parties in FAPI2. Daniel is going to fix the text.
-  * Will need to add the text to the security profile also
+  * Dima suggested alternative wording with doesn’t use the term RP
+  * Will discuss further
 
+* PR #436 - Add text on conformance testing
+
+  * Dima pointed out that it can be used for wider audience than those  using OIDC
+
+* PR #437 - move MTLS Protection of all endpoints to SP
+
+  * Moves clause from Message Signing to Security Profile
+  * But will do later due to review process
+
+* PR #438 - attempt to clarify code phishing attack in fapi1
+
+  * Current wording sounds like attack is prevented however when using MTLS, private key corresponding to TLS certificate is not exposed to attacker, but there is potential for phished code to be injected into an honest client flow
+  * It’s not just about leakage but also what attacker can inject into the misconfigured endpoint
+Change to “potential for a phished code to be injected into a different flow involving a honest client”
+
+* PR #439 - adjust scope to make clear its not just clientS
+
+  * added additional scopes for clarification besides those just for clients
+  * Added AS and RS security goals to scope
+  * generalize REST APIs to “access protected resources at resource servers”
+
+* PR #440 - add text about clock skew
+
+  * shall accept iat/nbf lower bound of 10 seconds and should reject upper bound of 60 seconds in the future
+  * added note regarding 10 seconds for interoperability
+
+* PR #441 - make note around audience param clearer
+
+  * clarifies audience value acceptance of token endpoint URLs for interoperability
+  * PAR has more explicit restrictions
+  * Make note of PAR requirements and recommends them for other endpoints
+  * Dave will update PR
 
 
 Issues (Dave)
 ==============================
 
-* #623: Replace reference to obsolete RFC7525 with BCP195
-
-  * Difficult to link to BCP due to lack of title, authors, publication date
-  * People commonly link to the latest document in the BCP series
-  * Some don’t mention relevant topics (ciphersuites) needed by FAPI
-  * Need wording requiring the use of the latest BCP that updates the list of allowed/disallowed ciphers. Use the latest advice regarding ciphers in the BCP series.
-  * Using the latest document is not favored
-  * Daniel will create PR
-
-* #612 - Is there any test items in 5.1 of FAPI 1 Advanced? (Hanging paragraph in 5.1)
-
-  * Assigned to Edmund
-
-* #611 - Can 8.3.5 of FAPI 1 Advanced moved to 8.3.4?
-
-  * Assigned to Edmund
-
-* #616 - Add section about errata changes
-
-  * Assigned to Edmund
-
-* #624 - " client's misconfigured token endpoint" is confusing
-
-  * Assigned to Edmund
-
-* #395: Unclear formatting in FAPI1-Baseline final client section
-
-  * Assigned to Edmund
-
-* #451 - FAPI 1 - Authors' Addresses: Edmund's name is missing
-
-  * Assigned to Edmund
-
-* #622 - Review FAPI1 security considerations for clarity
-
-  * Dave will create PR
-  * Tom has concerns with some wording
-
-* #603 - Require servers to allow for clock skew
-
-  * Discussed last week 
-
-    * shall for 10 seconds
-    * should for 60 seconds (with note that ecosystems may want to adjust)
-
-* #621 - FAPI CIBA
-
-  * Needs update
-
-* #608 - Make clear that requests and responses to resource servers don't have to be bound
-
-  * Need to be resolved
-
-* #625 - Changes to introduction of http signing section
-
-  * Need to be resolved
-
-* #604 - Please put "Draft" in the title of drafts
-
-  * Assigned to Edmund
-
-* #579- FAPI2SP: Note about client assertion audience looks misleading
-
-  * Wording has already been discussed
-
-* #577 - FAPI2SP appears to permit response_types "id_token", "id_token token" and "none"
-
-  * require response_type=code
-  * Dave will create PR
-
-* #570 -  Deprecation & removal of FAPI 1 Implementer's Draft conformance certification tests/programme
-
-  * Leave open 
-
-* #597 - Add text about conformance testing to FAPI2
-
-  * Add similar text from FAPI 1
-  * Daniel will create PR
-
-* #596 - Non Repudiation
-
-  * Dave will create PR 
-
-* #594 - Value of JARM for non-repudiation
-
-  * Waiting for PR
-
-* #575 - Issue with http sig request/response binding
-
-  * Already dealt with
-
-* #565 - Add privacy consideration
-
-  * Nat to provide PR
-
-* #557 -  [FAPI 2.0] Move "MTLS Protection of all endpoints" from [Message Signing] to [Security Profile]
-
-  * SP does not require MTLS
-  * When using TLS as a transport, AS should expect clients to call endpoints in the root of the server metadata and not those found in MTLS endpoint aliases
-  * Some ecosystems use MTLS even when using private key JWT
-  * Need update from Filip and Joseph
-
-* #562 - Scope needs clarification
-
-  * Current text seems to be for clients
-  * Turn current text into bullet points
-  * Add points for AS, RS, and attacker model
+NA
 
 
 
