@@ -20,11 +20,14 @@ Roll Call (Nat)
 Adoption of agenda (Nat)
 ========================
 * Adopted as is. 
+* OBIE Liasons
 
 Letter of Acceptance
 =============================
+* Send letter of acceptance for Security Analysis to AU government
 * See #628
 * Nat received the mandate from the WG to send the letter in line with what we did in phase 1 of WP2. 
+* Use statement from first milestone as template
 
 Events (Mike L.)
 =====================
@@ -34,37 +37,82 @@ Liaison/Ext Org (Mike/Chris)
 ================================
 OBIE (Joseph)
 -----------------
-Closure to issue #570 brought up the question of whether they should move to FAPI 1.0 Final or FAPI 2. 
-Extend the lifetime of FAPI 1 ID-1. 
+Closure to issue #570 brought up the question of whether they should move to FAPI 1.0 Final or FAPI 2. Extend the lifetime of FAPI 1 ID-1.
 
-The callers agreed to extend to advise the board March 2025 as EOL for FAPI 1.0 ID-1. 
+Banks did not plan for upgrade in 2024
 
-Joseph is going to create the text for it. 
+The callers agreed to extend to advise the board March 2025 as EOL for FAPI 1.0 ID-1.
+
+Joseph is going to create the text for it.
+
+Banks asked if they move to FAPI 1.0, will it be deprecated also?
+
+Will FAPI1 be maintained and how long? Don’t have any definite schedule but should be pretty long for deprecation (4-5 years minimum).
+
+Need more discussion on what maintenance means?
+
+Should be phases for deprecation.
+
+Shouldn’t recommend ecosystems adopt FAPI1 after 2 more years.
+
+Some ecosystems are still considering FAPI1 since they’re not fast movers, so language should not be overly negative to prevent adoption at all.
+
+FAPI 2.0 is still not final so full vendor adoption may not be 100%. 
+
+Should not discourage FAPI 1.0 in the meantime. 
+
+Peter is concerned about whether certifications will end for FAPI 1 certifications? What is the maintenance plan for FAPI1 and certification? Realistic timescale? 
+
+Looking about 5 years for the FAPI 1 specification and more for certification.
+
 
 
 
 PRs (Dave)
 =================
-* PR 441
-    * https://bitbucket.org/openid/fapi/pull-requests/441
-    * We should not hide normative text in the NOTE. Dave to do another go. 
 
-* PR 444
-    * https://bitbucket.org/openid/fapi/pull-requests/444
-    * The typo needs to be fixed. 
+* PR #441 - make note around audience param clearer
 
-* PR 438 Phished code injection
-    * https://bitbucket.org/openid/fapi/pull-requests/438
-    * Passive form was removed from the PR. Nat approved. 
-    * Joseph pointed out that something similar potentially need to be in FAPI2. Joseph will review the needs. 
+  * Reworded 
+  * Awaiting review and approval
+  * Wording suggests all endpoints are required to token endpoint URL
+  * Spec specifies only Issuer value
+  * Don’t want to override the PAR endpoint where it’s required
+  * Change to SHOULD instead and not use a Note
 
-* PR 440 Clock Skew
-    * https://bitbucket.org/openid/fapi/pull-requests/440
-    * Mark to review the language. 
+* PR #449 - fixes #624 - "client's misconfigured token endpoint" is confusing
 
-* PR 442 improve wording around which grant and response types are supported
-    * https://bitbucket.org/openid/fapi/pull-requests/442
-    * We want to allow future specifications to be used with FAPI2 so we do not want to lock down only to response_type=code. 
+  * Updated wording per comments
+
+* PR #444 - add clause around message integrity
+
+  * Need corrections for typos
+
+* PR # 438 - attempt to clarify code phishing attack in fapi1
+
+  * Improved wording about code phishing attack
+  * Spec does not mitigate this attack due to high requirement for attack
+  * Joseph will review and use similar text from FAPI2
+
+* PR #440 - add text about clock skew
+
+  * shall allow iat or nbf future values of up to 10 seconds and should reject future values > 60 seconds
+  * Notes that DPoP allows reasonable values of seconds or minutes
+  * Adds lower bound of 10 seconds for interoperability
+  * Typo in in “interopatability”
+  * What about values in the past? 
+  * There are several different types of JWTs with different requirements for exp, iat, etc. DPoP, client assertions, request objects
+  * DPoP doesn’t require exp
+  * Clock skew in the past should not be a problem
+  * Solicit feedback from Mark
+
+* PR #442 - improve wording around which grant and response types are supported
+
+  * Previously discussed to deny resource owner password only
+  * Also to make sure that tokens are not allowed in front channel
+  * Sounds like hybrid flow is allowed  as well as response_type=id_token as there is no requirement to support the authorization code flow. It is part of sentence “For the Authorization code flow”
+  * Suggest to change to “For flows that use the authorization endpoint”
+
 
 Issues (Dave)
 ==============================
