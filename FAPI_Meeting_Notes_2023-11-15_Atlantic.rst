@@ -14,28 +14,50 @@ The meeting was called to order at 14:__ UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Mike, Nat, Lukasz, Rifaat, Joseph, Takahikom Kosuke, Dave, Brian, Bjorn
 * Regrets: 
 
 Adoption of agenda (Nat)
 ========================
-* AOB: Call will be cancelled next week due to IETF. 
-* AOB: 2024 Initiatives https://docs.google.com/presentation/d/1JYpgQJDR853CzGTlLU14qmE_i88t3zHt/edit#slide=id.p29
+* CFPB Response: https://lists.openid.net/pipermail/openid-specs-fapi/2023-October/002970.html
 
 Events (Mike L.)
 =====================
-IETF Prague
-------------------
-* We are cancelling the FAPI call as it collides with OAuth WG. 
-* Joseph and Nat are going to be there. 
+Annual Board Meeting in Japan and workshop
+-------------------------------------------------
+* Board meeting on Jan 18. 
+* Workshop that afternoon. 
+* Virtual participation is possible. 
 
 Liaison/Ext Org (Mike/Chris)
 ================================
-Saudi
----------
-* About to publish standard. Sticking to the same security profile for now. FAPI1 Adv + PAR. 
-* There will be associated notes for people to get ready to FAPI2? 
+Open Finance Brasil (Mike)
+----------------------------
+* Simplified profile testing starting in Feb. 
+* New profile to be in effect in May. 
 
+SAMA
+---------
+* Call confirmed next Monday. 
+
+CFPB
+---------
+* CFPB recently published their rules – shared spreadsheet to collect feedback for CFPB: https://docs.google.com/spreadsheets/u/4/d/14x6BOqO8l5-yjk0qm1m6aaDwjqpseLgMTCIx_Rd036I/htmlview.  
+* Feedback due 12/14/23
+* Two calls scheduled: 
+    * EU & US focussed slot - 17th November – 16:30 GMT – 11:30 EST – 08:30 PT
+    * EU & Asia focussed slot – 16th November – 10:30 GMT – 19:30 JST – 21:30 Aus
+* Lukasz: Who would be the SSO recognised? 
+* Joseph: SSO probably means FDX. 
+
+IETF/OAuth
+--------------
+* Scope questions of OAuth as some of the VC related work may belong to new proposed WG that had BoF. 
+    * SPICE/WHIMSE BoF. 
+* SD-JWT, SD-JWT-VC, attestation-based client authentication, OAuth Status List. 
+* Browser based app discussion. New authors joining to help this documentation. Significantly improved. 
+* Transaction tokens and Identity chaining. 
+** Good support for adopting the document. Official call for adoption in the ML. 
 
 PRs (Dave)
 =================
