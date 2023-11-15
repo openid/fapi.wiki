@@ -14,7 +14,7 @@ The meeting was called to order at 14:__ UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Mike, Nat, Lukasz, Rifaat, Joseph, Takahikom Kosuke, Dave, Brian, Bjorn
+* Attendees: Mike, Nat, Lukasz, Rifaat, Joseph, Takahikom Kosuke, Dave, Brian, Bjorn, Dima
 * Regrets: 
 
 Adoption of agenda (Nat)
@@ -31,6 +31,11 @@ Annual Board Meeting in Japan and workshop
 
 Liaison/Ext Org (Mike/Chris)
 ================================
+Australia (Dima)
+---------------------
+* There is a consultation going on the authentication. 
+* Please get in touch with Dima within a day to get your comments in. 
+
 Open Finance Brasil (Mike)
 ----------------------------
 * Simplified profile testing starting in Feb. 
@@ -47,6 +52,7 @@ CFPB
 * Two calls scheduled: 
     * EU & US focussed slot - 17th November – 16:30 GMT – 11:30 EST – 08:30 PT
     * EU & Asia focussed slot – 16th November – 10:30 GMT – 19:30 JST – 21:30 Aus
+* Please get in touch with Mark for the call-in info. 
 * Lukasz: Who would be the SSO recognised? 
 * Joseph: SSO probably means FDX. 
 
