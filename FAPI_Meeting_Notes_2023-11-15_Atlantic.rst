@@ -10,7 +10,7 @@ FAPI WG Agenda & Meeting Notes (2023-11-15)
 
 .. contents:: Agenda
 
-The meeting was called to order at 14:__ UTC. 
+The meeting was called to order at 14:04 UTC. 
 
 Roll Call (Nat)
 =====================
