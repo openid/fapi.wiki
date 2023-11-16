@@ -35,6 +35,7 @@ Pages 10 & 11 paper
 4. Linking of resource request and resource response
 
 Mark comments/consideration: 
+
 * Reducing the chances for that cross device fishing.
 Particularly given social engineering attacks are on the rise, and I think, from a to give it
 flavor or context. 
