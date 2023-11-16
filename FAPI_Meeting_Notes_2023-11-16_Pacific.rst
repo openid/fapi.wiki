@@ -19,6 +19,7 @@ Roll Call (Anoop)
 
 Events Update
 ================= 
+
 Annual Board Meeting in Japan and workshop
 -------------------------------------------------
 * Board meeting on Jan 18. 
@@ -33,11 +34,12 @@ Saudi
 ---------
 * About to publish standard. Sticking to the same security profile for now. FAPI1 Adv + PAR. 
 
-Australia (Dima)
+Australia 
 ---------------------
 * There is a consultation going on the authentication. 
+https://bitbucket.org/openid/fapi/issues/609/ciba-make-clear-limitation-of-binding 
 
-Open Finance Brasil (Mike)
+Open Finance Brasil
 ----------------------------
 * Simplified profile testing starting in Feb. 
 * New profile to be in effect in May. 
