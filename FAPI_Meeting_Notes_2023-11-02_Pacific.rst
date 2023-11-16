@@ -35,7 +35,7 @@ Pages 10 & 11 paper
 4. Linking of resource request and resource response
 
 Mark comments/consideration: 
-* R*educing the chances for that cross device fishing.
+* Reducing the chances for that cross device fishing.
 Particularly given social engineering attacks are on the rise, and I think, from a to give it
 flavor or context. 
 * From an Australian perspective, we permit one time passcode
