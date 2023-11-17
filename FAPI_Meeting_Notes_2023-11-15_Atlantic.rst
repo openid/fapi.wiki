@@ -25,12 +25,9 @@ Events (Mike L.)
 =====================
 Annual Board Meeting in Japan and workshop
 -------------------------------------------------
-Board meeting on Jan 18. prior to OIDF Japan Summit
-
-Workshop that afternoon.
-
-Virtual participation is possible.
-
+* Board meeting on Jan 18. prior to OIDF Japan Summit
+* Workshop that afternoon.
+* Virtual participation is possible.
 
 Liaison/Ext Org (Mike/Chris)
 ================================
@@ -68,8 +65,8 @@ Many organizations have asked for extension to the comments deadline (Dec 30) bu
 * Contact Mark Haines for an invite to the meetings.
 
 
-IETF/OAuth
---------------
+IETF/OAuth (Rifaat)
+--------------------------
 * Scope questions of OAuth as some of the VC related work may belong to new proposed WG that had BoF. 
     * SPICE/WHIMSE BoF. 
 * Adopted and discussed SD-JWT, SD-JWT-VC, attestation-based client authentication, OAuth Status List. 
