@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees:  Nat, Bjorn, Victor, Ralph, Anoop, Dima, Ed
 * Regrets:
 
 Events Update
@@ -24,7 +24,7 @@ Annual Board Meeting in Japan and workshop
 -------------------------------------------------
 * Board meeting on Jan 18. 
 * Workshop that afternoon. 
-* Virtual participation is possible. 
+* Virtual participation is possible. - 
 
 
 Liaison/Ext Org
@@ -34,10 +34,15 @@ Saudi
 ---------
 * About to publish standard. Sticking to the same security profile for now. FAPI1 Adv + PAR. 
 
+Kamara Project (Linux Foundation)
+---------------------
+
+https://bitbucket.org/openid/mobile/issues/215/android-carrier-openid-api 
+
 Australia 
 ---------------------
-* There is a consultation going on the authentication. 
-https://bitbucket.org/openid/fapi/issues/609/ciba-make-clear-limitation-of-binding 
+* There is a consultation going on the authentication. - https://github.com/ConsumerDataStandardsAustralia/standards/issues/327 
+* https://bitbucket.org/openid/fapi/issues/609/ciba-make-clear-limitation-of-binding 
 
 Open Finance Brasil
 ----------------------------
@@ -47,6 +52,9 @@ Open Finance Brasil
 CFPB
 ---------
 * CFPB recently published their rules – shared spreadsheet to collect feedback for CFPB: https://docs.google.com/spreadsheets/u/4/d/14x6BOqO8l5-yjk0qm1m6aaDwjqpseLgMTCIx_Rd036I/htmlview.  
+
+https://www.consumerfinance.gov/about-us/newsroom/cfpb-proposes-rule-to-jumpstart-competition-and-accelerate-shift-to-open-banking/
+
 * Feedback due 12/14/23
 * Two calls scheduled: 
     * EU & US focussed slot - 17th November – 16:30 GMT – 11:30 EST – 08:30 PT
