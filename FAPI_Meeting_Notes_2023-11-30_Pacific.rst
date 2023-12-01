@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees:   Victor, Dima, Ed, Anoop
 * Regrets: Nat
 
 Events Update
@@ -25,6 +25,8 @@ Events Update
 
 Liaison/Ext Org
 ==================
+Planning to respond by Dec 15th 2023. 
+
 CFPB draft rules 1033:
 https://www.consumerfinance.gov/about-us/newsroom/cfpb-proposes-rule-to-jumpstart-competition-and-accelerate-shift-to-open-banking/  
 https://files.consumerfinance.gov/f/documents/cfpb-1033-nprm-reg-text-with-1001_2023-10.pdf
