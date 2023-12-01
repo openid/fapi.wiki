@@ -25,6 +25,13 @@ Events Update
 
 Liaison/Ext Org
 ==================
+CFPB draft rules 1033:
+https://www.consumerfinance.gov/about-us/newsroom/cfpb-proposes-rule-to-jumpstart-competition-and-accelerate-shift-to-open-banking/  
+https://files.consumerfinance.gov/f/documents/cfpb-1033-nprm-reg-text-with-1001_2023-10.pdf
+
+Themes of feedack listed in https://docs.google.com/spreadsheets/d/14x6BOqO8l5-yjk0qm1m6aaDwjqpseLgMTCIx_Rd036I/edit?usp=sharing
+ 
+Here is a page with the full proposed rule and link for submitting comment: https://www.federalregister.gov/documents/2023/10/31/2023-23576/required-rulemaking-on-personal-financial-data-rights
  
  
 
