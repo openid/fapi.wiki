@@ -19,6 +19,7 @@ Roll Call (Nat)
 
 Adoption of agenda (Nat)
 ========================
+* 2024 FAPI plans were added. 
 
 
 CFPB Response (Mark)
