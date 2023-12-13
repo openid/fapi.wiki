@@ -62,26 +62,26 @@ Issues & PRs (Nat)
 
 Normative:
 ------------
-1. grant type restrictions
+grant type restrictions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * issue #577 and `PR442 <https://bitbucket.org/openid/fapi/pull-requests/442>`_
 * Reviewed and it looks good except for missing back ticks. It will be merged once this is fixed. 
 
-2. clock skew
+clock skew
 ~~~~~~~~~~~~~~~~
 * issue #603 and `PR440 <https://bitbucket.org/openid/fapi/pull-requests/440>`_
 * Merged. 
 
 Editorial:
 --------------
-1. consistency of "shall only"
+consistency of "shall only"
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * issue #631 and `PR453 <https://bitbucket.org/openid/fapi/pull-requests/453>`_
 * Merged
 
 New: 
 --------
-1. one-time use of request_uri causing error
+one-time use of request_uri causing error
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 It was found in Australia that once-only for request_uri in PAR causes errors in some browser-to-app interactions. 
 
