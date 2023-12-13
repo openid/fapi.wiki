@@ -134,7 +134,7 @@ PRs (Dave)
 
 Added reference without year to reference the latest version
 
-PR #438 - attempt to clarify code phishing attack in fapi1
+* PR #438 - attempt to clarify code phishing attack in fapi1
 
   * 3 attacks require strong attacker 
   * injection of stolen access token replay
