@@ -34,8 +34,10 @@ Open Finance Brazil (Mike L.)
 
 Events
 ============
-* Workshop information including registration link: https://openid.net/registration-oidf-workshop-tokyo-2024/
-
+Japan Workshop (Mike L.)
+-----------------------------
+* Workshop information, including registration link: https://openid.net/registration-oidf-workshop-tokyo-2024/
+* Registration is REQUIRED. 
 
 Voting for Errata
 =========================
@@ -78,6 +80,8 @@ Editorial:
 
 New: 
 --------
+1. one-time use of request_uri causing error
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 It was found in Australia that once-only for request_uri in PAR causes errors in some browser-to-app interactions. 
 
 Wording from PAR: 
