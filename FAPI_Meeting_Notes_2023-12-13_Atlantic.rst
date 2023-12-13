@@ -19,18 +19,19 @@ Roll Call (Nat)
 
 Adoption of agenda (Nat)
 ========================
-* 
+* CAMARA Project report added. 
 
 Liaisons
 ==================
-Camara (Bjorn)
+CAMARA Project (Bjorn)
 --------------------------
 * Issue #??? - Reached out to Camara leadership. 
-* Proposal to do FAPI update on Dec. 20. 
+* Proposal to do FAPI update on Dec. 20 15:00 UTC. 20 minutes slot. Nat intends to attend but he will reach out to Dave as well as he would be more alert. From the certification team, Mike L. and Domingos will be there. 
 * They are interested in certification profiles as well. 
 
 Open Finance Brazil (Mike L.)
 -----------------------------------
+* (to be filled in)
 
 Events
 ============
