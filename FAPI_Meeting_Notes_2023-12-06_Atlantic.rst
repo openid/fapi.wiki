@@ -132,7 +132,7 @@ PRs (Dave)
 
 * PR #450 - Change references to RFC7525 to BCP195
 
-Added reference without year to reference the latest version
+  * Added reference without year to reference the latest version
 
 * PR #438 - attempt to clarify code phishing attack in fapi1
 
