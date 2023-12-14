@@ -25,18 +25,37 @@ Liaisons
 ==================
 CAMARA Project (Bjorn)
 --------------------------
-* Issue #??? - Reached out to Camara leadership. 
-* Proposal to do FAPI update on Dec. 20 15:00 UTC. 20 minutes slot. Nat intends to attend but he will reach out to Dave as well as he would be more alert. From the certification team, Mike L. and Domingos will be there. 
-* They are interested in certification profiles as well. 
+Issue #632 - Security profile for CAMARA
+
+Reached out to Camara leadership about doing a presentation.
+
+Proposal to do FAPI update on Dec. 20 15:00 UTC. 20 minutes slot. Nat intends to attend but he will reach out to 
+
+Dave as well as he would be more alert. From the certification team, Mike L. and Domingos will be there.
+
+They are interested in certification profiles as well.
 
 Open Finance Brazil (Mike L.)
 -----------------------------------
-* (to be filled in)
+Certification team is working on finishing the new conformance profile 
+
+Recertification will begin end of January
+
+New tests expected to be deployed by Dec 18
+
+Joseph and Mike have scheduled calls to keep up to date
+
+Gail and Mike had call with Chicago Advisory regarding both organizations’ 2024 plans
+
+Discussed some opportunities around Paris CityHub and Rio Nov 2024
+
 
 Events
 ============
 Japan Workshop (Mike L.)
 -----------------------------
+Thursday Jan 18, 2024 Hybrid Workshop 8-11 PST
+
 * Workshop information, including registration link: https://openid.net/registration-oidf-workshop-tokyo-2024/
 * Registration is REQUIRED. 
 
@@ -47,48 +66,74 @@ Voting for Errata
 CFPB Response (Mark)
 ==========================
 
-Comments being prepared on the `spreadsheet <https://docs.google.com/spreadsheets/d/14x6BOqO8l5-yjk0qm1m6aaDwjqpseLgMTCIx_Rd036I/edit#gid=0>`_. 
+Comments being prepared on the spreadsheet.
 
-Mark is still working on it. 
+Mark is still working on it.
 
-It seems it is a good idea to hinge on their use of the words "communication protocol". 
+Would like to call out that something FAPI-like is an important standard to incorporate into their rule making 
 
-Mark will create the response for review and notify the WG. 
-In the mean time, if you have additional comments, please add to the spreadsheet above. 
+It seems it is a good idea to hinge on their use of the words "communication protocol". (Page 77)
+
+There needs to be a requirement for a qualified industry standard for the communications protocol.
+
+Mark will create the response for review and notify the WG. In the meantime, if you have additional comments, please add to the spreadsheet above.
+
+Mark will continue working on responses and a supporting letter that points out the big themes and general feedback  that aren’t associated with specific questions.
+
+Don Cardinal has pointed out a use case where the US government has explicitly named OpenID Connect as a standard that should be used,
+
+Speak of the pros/cons of having/not having security requirements, lessons learned from other ecosystems,
+
+It seems CFPB is very interested in authentication and data security,
+
+Authentication of third parties and authentication of consumers need to be differentiated.
+Will notify WG when the response is ready for review.
 
 
 Issues & PRs (Nat)
 ==============================
 
-Normative:
-------------
-grant type restrictions
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-* issue #577 and `PR442 <https://bitbucket.org/openid/fapi/pull-requests/442>`_
-* Reviewed and it looks good except for missing back ticks. It will be merged once this is fixed. 
+PRs
+-----------------------------
+* PR #442 - improve wording around which grant and response types are supported
 
-clock skew
-~~~~~~~~~~~~~~~~
-* issue #603 and `PR440 <https://bitbucket.org/openid/fapi/pull-requests/440>`_
-* Merged. 
+  * Linked issue #577 - FAPI2SP appears to permit response_types "id_token", "id_token token" and "none"
+  * Reviewed and it looks good except for missing back ticks. It will be merged once this is fixed.
 
-Editorial:
---------------
-consistency of "shall only"
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-* issue #631 and `PR453 <https://bitbucket.org/openid/fapi/pull-requests/453>`_
-* Merged
 
-New: 
+* PR #440 - add text about clock skew
+
+  * Linked issue #603 - Require servers to allow for clock skew
+  * Merged
+
+* PR #453 - editorial: make shall only consistent
+
+  * Linked issue #631 - shall vs shall only
+  * Changed to “Shall only support confidential clients”
+  * Merged
+
+
+
+
+Issues: 
 --------
+
 one-time use of request_uri causing error
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-It was found in Australia that once-only for request_uri in PAR causes errors in some browser-to-app interactions. 
+It was found in Australia that one time usage for request_uri in PAR causes errors in some browser-to-app interactions. 
+
+A combination of browser and virus checker was consuming the PAR uri by the time the client got the PAR response.  
+
+May need some guidance regarding relaxing the strict one time usage of PAR uri.
 
 Wording from PAR: 
 
     Authorization servers SHOULD treat request_uri values as one-time use but MAY allow for duplicate requests due to a user reloading/refreshing their user agent.
 https://www.rfc-editor.org/rfc/rfc9126.html#section-4
+
+Relaxing one time usage may be dangerous but might be practical
+
+May write implementation advice/note that these situations may arise
 
 Dima is going to open the issue. We are going to reach out to the Stuttgart team to find if it is a show-stopper if we relax it. 
 
