@@ -32,14 +32,24 @@ OpenID Summit Tokyo 2024
 
 External Orgs & Liaisons (Mike L.)
 ======================================
-
+Open Finance Brasil
+-------------------------
+Standardising on a single profile. 
+Open for a few banks and RPs for testing purposes. 
+If it goes well, it will be open to the public. 
 
 FAPI 2.0 Issues (Dave/Nat)
 ================================
 To finish the draft off, we need to close the loose ends. 
 
+ID Token Encryption 
+-----------------------
+* #659
+* Fix the table by just saying no ID Token in the front channel. 
+
 one-time use of request_uri causing error
 ----------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/454
 
 Editorial Issues
 -------------------
