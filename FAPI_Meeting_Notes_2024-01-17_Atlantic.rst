@@ -14,7 +14,7 @@ The meeting was called to order at 14:04 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Nat Sakimura, Joseph Heenan, Brian Campbell, Daniel Fett, Filip Skokan, George Fletcher, Kosuke Koiwai, Mark Andrus, Matt Belanger, Peter Stanley, Peter Wallach, Robert Gallager, Victor Lu, Kelley Burgin, 
+* Attendees: Nat Sakimura, Joseph Heenan, Brian Campbell, Daniel Fett, Filip Skokan, George Fletcher, Kosuke Koiwai, Mark Andrus, Matt Belanger, Peter Stanley, Peter Wallach, Robert Gallager, Victor Lu, Kelley Burgin, Bjorn Hjelm, Dave Tonge, Dima Posnikov, Matt Belanger, Rifaat Shekh-Yusef
 * Regrets: 
 
 Adoption of agenda (Nat)
@@ -38,62 +38,49 @@ https://www.openid.or.jp/summit/2024/en/
 
 Friday, January 19, 2024, 10:00 - 18:00
 
+OAuth Security Workshop 2024
+---------------------------------------
+Submissions are open. 
+Deadline: Early February
 
 
-
-External Orgs & Liaisons (Mike L.)
+External Orgs & Liaisons (Joseph)
 ======================================
-Open Finance Brasil
--------------------------
-Standardizing on a single profile. 
-Open for a few banks and RPs for testing purposes. 
-If it goes well, it will be open to the public. 
+OBIE
+------------
+Ceasing FAPI 1.0 RW ID-2 Certification at the end of the next year. 
+We probably can close https://bitbucket.org/openid/fapi/issues/570/deprecation-removal-of-fapi-1-implementers
+
+Columbia
+------------
+Mandating FAPI 2 Security Profile. It came out last year. 
 
 FAPI 2.0 Issues (Dave/Nat)
 ================================
-To finish the draft off, we need to close the loose ends. 
+PR 456
+-----------
+* https://bitbucket.org/openid/fapi/pull-requests/456
+* Merged
 
-ID Token Encryption 
------------------------
-#659 - No normative statement on id_token encryption
+PR 455
+----------
+* https://bitbucket.org/openid/fapi/pull-requests/455
+* Text starting on line 335 does not seem to be explicit enough. 
+* Joseph is going to add comments
 
-Fix the table by just saying no ID Token in the front channel.
+PR 457
+----------
+* https://bitbucket.org/openid/fapi/pull-requests/457
 
-Table is intended to be informative
+Issue 670 Use of FAPI with mandatory MTLS
+--------------------------------------------
+* https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
 
-Certified implementations may not be interoperable due to differences of support for ID Token encryption
-
-Too restrictive to prohibit encryption
-
-Limits the use of FAPI as baseline for other profiles
-
-For migration from FAPI1 to FAPI2, encryption needs to be disabled 
-
-May want certification test to fail for implementations returning encrypted ID Tokens 
-
-Not prohibiting encryption would mean that certification tests will need to accept encrypted ID Tokens
-
-Add some text regarding interoperability problems if encrypted ID Tokens are returned
-
-
-TLS connections in Security Profile
-----------------------------------------------
-Reported by Axel Nenker in ML - https://lists.openid.net/pipermail/openid-specs-fapi/2024-January/003003.html
-
-Suggested 
-
-“All TLS connections between web browsers, clients, authorization servers, and resource servers shall be protected against network attackers."
-
-should read
-
-"All network connections between web browsers, clients, authorization servers, and resource servers shall be protected against network attackers."
-
-Joseph stated that suggestion would be wrong.
-
-
-
-Editorial Issues
--------------------
+Issue 659 No normative statement on id_token encryption
+----------------------------------------------------------
+* https://bitbucket.org/openid/fapi/issues/659/no-normative-statement-on-id_token
+* Discussed if ID Token encryption should just cause a warning. 
+* Filip and Brian argued that the line should be removed. 
 
 
 Other Issues & PRs (Dave/Nat)
