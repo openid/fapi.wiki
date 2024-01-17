@@ -92,10 +92,6 @@ Joseph stated that suggestion would be wrong.
 
 
 
-one-time use of request_uri causing error
-----------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/454
-
 Editorial Issues
 -------------------
 
