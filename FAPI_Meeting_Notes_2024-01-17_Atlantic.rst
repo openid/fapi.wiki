@@ -14,7 +14,7 @@ The meeting was called to order at 14:04 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Nat Sakimura, Joseph Heenan, Brian Campbell, Daniel Fett, Filip Skokan, George Fletcher, Kosuke Koiwai, Mark Andrus, Matt Belanger, Peter Stanley, Peter Wallach, Robert Gallager, Victor Lu, Kelley Burgin, 
 * Regrets: 
 
 Adoption of agenda (Nat)
