@@ -41,7 +41,10 @@ Friday, January 19, 2024, 10:00 - 18:00
 OAuth Security Workshop 2024
 ---------------------------------------
 Submissions are open. 
+
 Deadline: Early February
+
+https://oauth.secworkshop.events/osw2024
 
 
 External Orgs & Liaisons (Joseph)
@@ -49,6 +52,7 @@ External Orgs & Liaisons (Joseph)
 OBIE
 ------------
 Ceasing FAPI 1.0 RW ID-2 Certification at the end of the next year. 
+
 We probably can close https://bitbucket.org/openid/fapi/issues/570/deprecation-removal-of-fapi-1-implementers
 
 Columbia
@@ -57,26 +61,58 @@ Mandating FAPI 2 Security Profile. It came out last year.
 
 FAPI 2.0 Issues (Dave/Nat)
 ================================
-PR 456
+PR #456 - Fix the structure of the attacker model document
 -----------
 * https://bitbucket.org/openid/fapi/pull-requests/456
 * Merged
 
-PR 455
+PR #455 - Renumber attackers, fix editorial stuff
 ----------
-* https://bitbucket.org/openid/fapi/pull-requests/455
-* Text starting on line 335 does not seem to be explicit enough. 
-* Joseph is going to add comments
 
-PR 457
+https://bitbucket.org/openid/fapi/pull-requests/455
+
+May be external dependency on attacker numbering and attacker numbers are mentioned in security analysis but refers to one specific version of the spec
+
+Changes were made to attacker model in response to analysis
+
+Suggested to add note in attacker model stating that analysis was based on previous version of the attacker model
+
+Added table to point out differences in the attacker model
+
+Text starting on line 335 does not seem to be explicit enough.
+
+Joseph is going to add comments
+
+PR #457 - Various editorial fixes
 ----------
 * https://bitbucket.org/openid/fapi/pull-requests/457
 
-Issue 670 Use of FAPI with mandatory MTLS
+Issue #670 - Use of FAPI with mandatory MTLS
 --------------------------------------------
-* https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
+https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
 
-Issue 659 No normative statement on id_token encryption
+Various ecosystems are mandating use of MTLS everywhere
+
+Conformance suite has ecosystem specific tests
+
+Goal is to move away from developing ecosystem specific tests and standardize methods
+
+If a new variant is created, it will work like the current way; vendors will test to make sure it works for each ecosystem
+
+Currently, if non-plain FAPI profile is selected, MTLS is used everywhere and will pull in ecosystem specific tests
+
+May not be addressed with just creating a new variant 
+
+Goal is to make it easier for new ecosystems and not make more divergence
+
+If would be beneficial to have some note/guidance in implementation advice what to watch out for if you want to choose certain approaches/variants
+
+Expand section on MTLS everywhere and make recommendations when MTLS everywhere is selected 
+
+Filip will create PR
+
+
+Issue #659-  No normative statement on id_token encryption
 ----------------------------------------------------------
 * https://bitbucket.org/openid/fapi/issues/659/no-normative-statement-on-id_token
 * Discussed if ID Token encryption should just cause a warning. 
@@ -86,44 +122,14 @@ Issue 659 No normative statement on id_token encryption
 Other Issues & PRs (Dave/Nat)
 ==============================
 
-PRs
------------------------------
-
-* #454 - add text around enforcement of one-time use of require_uri
-
-  * #635 - one-time use of request_uri causing error
-  * https://bitbucket.org/openid/fapi/pull-requests/454
-  * Request objects and JAR has been in use for years, why did this problem surface now?
-  * But one time use of JAR was not a requirement and was not tested.
-  * PAR requirement is more stringent than JAR
-  * Problem may arise due to the link with the request_uri is being rendered somewhere
-  * Could also be some proxy that is preloading links
-  * The problem may be implementation specific that occurs on the client side which invalidates the request_uri
-  * Add note 
-  * Dave will update
 
 
 
-Issues: 
---------
-
-* #657 - Fix sentence fragments
-
-  * Attacker description contains sentence fragments
 
 
 
 AOB (Nat)
 =============================
-
-* Elections for 2024 Community Representative
-
-  * All members in good standing may vote
-
-* 2 corporate representative seats are available
-
-  * Candidate statements and election details have been sent to corporate members
-
 
 
 The meeting adjourned at 14:__.
