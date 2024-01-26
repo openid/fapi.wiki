@@ -84,7 +84,7 @@ PR 457 Various editorial fixes
 
 PR 458 attempt to clarify and improve mtls-everywhere interoperability
 -----------------------------------------------------------------------
-* PR #454
+* PR #458
 * Filip expects more feedback from ecosystems as this is a significant change. 
 * Language similar to current version but Conformance suite does not have tests yet so uncertainty remains on how new language will affect ecosystems
 * Avoids problem by having clients sidestep the problem
