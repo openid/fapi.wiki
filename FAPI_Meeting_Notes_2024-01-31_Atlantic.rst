@@ -10,11 +10,11 @@ FAPI WG Agenda & Meeting Notes (2024-01-31)
 
 .. contents:: Agenda
 
-The meeting was called to order at 14:04 UTC. 
+The meeting was called to order at 14:05 UTC. 
 
 Roll Call (Nat)
 =====================
-* Attendees: Mike Leszcz, Nat Sakimura, Filip Skokan, Joseph Heenan, Peter Wallach, Brian Campbell, Dima Postnikov, Victor Lu, Kosuke Koiwai, Daniel Fett, Bjorn Hjelm, Dave Tonge
+* Attendees: Mike Leszcz, Nat Sakimura, Filip Skokan, Joseph Heenan, Peter Wallach, Brian Campbell, Dima Postnikov, Victor Lu, Kosuke Koiwai, Daniel Fett, Bjorn Hjelm, Dave Tonge, Michael Palage, Takahiko Kawasaki
 * Regrets: 
 
 Adoption of agenda (Nat)
@@ -55,7 +55,16 @@ The Certs team is deeply involved in the next round of certification.
 
 FAPI 2.0 PRs &Issues (Dave)
 ================================
+PR 458 attempt to clarify and improve mtls-everywhere interoperability
+-----------------------------------------------------------------------
+* PR 458 https://bitbucket.org/openid/fapi/pull-requests/458
+* Related to Issue #670
+* Lengthy discussion. It seems there are mTLS everywhere issue and other issues in #670. 
+* Separate 
 
+PR 468 Add Joseph to the FAPI2 SP & MS authors list
+-----------------------------------------------------------------------
+* Approved. To be merged. 
 
 PR 454 add text around enforcement of one-time use of require_uri
 ----------------------------------------------------------------------
@@ -71,58 +80,12 @@ PR 457 Various editorial fixes
 * PR #457
 * Accepted
 
-PR 458 attempt to clarify and improve mtls-everywhere interoperability
------------------------------------------------------------------------
-* PR #458
-* Filip expects more feedback from ecosystems as this is a significant change. 
-* Language similar to current version but Conformance suite does not have tests yet so uncertainty remains on how new language will affect ecosystems
-* Avoids problem by having clients sidestep the problem
-* Filip created an issue for the Conformance suite
-* Not aware of any ecosystems relying on current behavior
-* Doesn’t affect UK, Need to check with Brazil (Ralph) and AU (Dima)
-
-
-PR 459 Fixes #645 - Author name of Normative reference ISODIR2 is wrong
------------------------------------------------------------------------------
-* PR #459
-* Accepted
-
-PR 460 Fixes #643 - Subclause 5.3 has a hanging paragraph
-------------------------------------------------------------------------
-* PR #460
-* Some subclauses with be renumbered
-* ISO does not allow hanging paragraphs
-* Accepted
-
-PR 461 Fixes #648 - The first paragraph of the Normative reference shall be as provided in ISODIR2
--------------------------------------------------------------------------------------------------------
-* PR #461
-* Replaced with standard ISO text
-* Accepted
-
-PR 462 Fixes #649 - ISO29100 and ISO29134 is not in the reference
----------------------------------------------------------------------
-* PR #462
-* Accepted
-
 PR 463 Fixes #653 - Update abbreviated terms
 -------------------------------------------------
 * PR #463
 * Some of the abbreviations like "AS" has been removed from the main text so it should also be removed from the abbreviations. 
 * Similarly, we should avoid "OP", “RS”.
 * New issue will be created for removing those abbreviations
-
-
-PR 464 Issue 661 add GM ref
---------------------------------------
-* PR #464
-* Accepted
-
-PR 465 Addresses #647 - Following documents are not normatively required
-----------------------------------------------------------------------------
-* PR #465
-* Accepted
-* Need merge with other Daniel’s PR changing RAR to RFC
 
 PR 466 Addresses #672 - inconsistent capitalization
 --------------------------------------------------------
@@ -131,18 +94,24 @@ PR 466 Addresses #672 - inconsistent capitalization
 * ISO only allows capitalization at the start of sentences and proper names.
 * Capitalization of keywords does not translate well to languages without capitalization (e.g. Japanese)
 
-PR 467 fixes #636 - remove unnecessary normative references
----------------------------------------------------------------
-* PR #467
-* Accepted
+Issue 658
+-----------------------
+* Issue #658
+* Filip to propose a language to account for it
 
+Issue 666 Requiring PAR for authorization code flow
+----------------------------------------------------------
+* #666
+* Noop
+
+Issue 659 No normative statement on id_token encryption
+------------------------------------------------------------
+* #659
+* Joseph will propose the change in the text in the table. 
 
 Other Issues & PRs (Dave/Nat)
 ==============================
-Issue 673 - Additional author(s) for FAPI2
-------------
-* #673
-* Callers agreed to add Joseph to the list of authors in FAPI2. 
+n/a
 
 
 
