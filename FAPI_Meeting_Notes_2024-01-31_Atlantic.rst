@@ -14,7 +14,7 @@ The meeting was called to order at 14:04 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: 
+* Attendees: Mike Leszcz, Nat Sakimura, Filip Skokan, Joseph Heenan, Peter Wallach, Brian Campbell, Dima Postnikov, Victor Lu, Kosuke Koiwai, Daniel Fett, Bjorn Hjelm, Dave Tonge
 * Regrets: 
 
 Adoption of agenda (Nat)
@@ -31,16 +31,26 @@ Deadline: 11th February for early submissions.
 
 https://oauth.secworkshop.events/osw2024
 
-Next deadline is March 10 for submissions
+The next deadline is March 10 for submissions.
 
 
 EIC (Joseph)
 ---------------
 The call for presentation closes on Jan 31. 
 
+Joseph and Daniel have made submissions for FAPI2. 
 
-External Orgs & Liaisons (Joseph)
+OpenID Foundation Workshop (Mike)
+-------------------------------------
+April 15 @ Google. 
+Details to be published next week. 
+
+
+External Orgs & Liaisons (Mike L.)
 ======================================
+Brazil (Mike)
+----------------
+The Certs team is deeply involved in the next round of certification. 
 
 
 FAPI 2.0 PRs &Issues (Dave)
