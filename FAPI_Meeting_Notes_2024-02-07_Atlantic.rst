@@ -92,7 +92,7 @@ Joseph and Mike will have a call tomorrow regarding update on OIDF FAPI2 status 
 
 
 Security Analysis (Marcus)
-—---------------------------------
+---------------------------------
 Next phase of security analysis
 
 Shared Signals and Grant Management
