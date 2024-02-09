@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:    , Anoop
+* Attendees:    Nat, Mark, Ralph, Dima, Anoop
 * Regrets:
 
 Events Update
@@ -27,7 +27,14 @@ Liaison/Ext Org
 
 Issues 
 =========== 
+
+https://bitbucket.org/openid/fapi/pull-requests/458/attempt-to-clarify-and-improve-mtls 
+
+https://bitbucket.org/openid/fapi/issues/665/reference-par-in-5311-12
+
+
  
+
 
 Misc 
 ===========
