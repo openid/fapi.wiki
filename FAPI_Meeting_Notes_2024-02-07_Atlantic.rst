@@ -12,12 +12,12 @@ FAPI WG Agenda & Meeting Notes (2024-02-07)
 
 The meeting was called to order at 14:05 UTC. 
 
-Roll Call (Nat)
+Roll Call (Dave)
 =====================
 * Attendees: Filip Skokan, Joseph Heenan, Rifaat Shekh-Yusef,  Anoop, Brian Campbell, Dima Postnikov, Dave Tonge, Marcus Almgren, Takahiko Kawasaki, Bjorn Hjelm, Kosuke Koiwai
 * Regrets: 
 
-Adoption of agenda (Nat)
+Adoption of agenda (Dave)
 ========================
 * Adopted as is. 
 
@@ -202,7 +202,7 @@ Issue 639 FAPI 2.0 Title Change - Add Part 1, Part 2, etc...
 
 
 
-Other Issues & PRs (Dave/Nat)
+Other Issues & PRs (Dave)
 ==============================
 
 Gail would like feedback from Ander’s email re: EY View of Open Banking
@@ -211,7 +211,7 @@ https://lists.openid.net/pipermail/openid-specs-fapi/2024-February/003054.html
 
 
 
-AOB (Nat)
+AOB (Dave)
 =============================
 n/a
 
