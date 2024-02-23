@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:    
+* Attendees: Mark, Ed, Aaron, Anoop   
 * Regrets:
 
 Events Update
@@ -42,10 +42,13 @@ Liaison/Ext Org
 Issues 
 ===========   
 
+Issue# 665 - https://bitbucket.org/openid/fapi/issues/665/reference-par-in-5311-12 
+Mark will update the comment on the ticket. 
+
 
 Misc 
 ===========
- 
+ Ended call early as no open item to review and attendance was less
  
 Next Call
 ==============================
