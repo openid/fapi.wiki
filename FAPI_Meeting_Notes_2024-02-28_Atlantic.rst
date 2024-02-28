@@ -81,14 +81,26 @@ Issues
 * There is no sensible way to express a security scheme in OpenAPI right now. 
 * This ticket is suggesting to create a document so that it can be proposed to them. 
 * This does not impact the spec so the spec can proceed independently. 
-* Peter Stanley supported it mentioning that OpenID Connect is a scheme there. 
+* Peter Stanley supported it, mentioning that OpenID Connect is a scheme there. 
 
 #674 length of nonce tested in OP conformance tests
 -----------------------------------------------------------
 * #674
-* Supports for minimum values for AS on nonce and state. 
-* 
+* In FAPI2, it is not the web server limit but the internal processing e.g. DB. 
+* Supports for minimum values for AS on nonce (64) and state (512). 
+* Some discussion on the corresponding client values. 
+* We should discuss it over a PR. 
 
+#651 Avoid "should be" and "shall be" where possible
+-----------------------------------------------------------
+* #651
+* Make authorisation server and/or clients etc. as the subject of the sentence. 
+* Dave is going to make a PR
+
+#642 Continuation of #619 -- Add some text to make the readers aware of the caveats.
+--------------------------------------------------------------------------------------
+* #642
+* Probably will be dealt by #638
 
 AOB (Dave)
 =============================
