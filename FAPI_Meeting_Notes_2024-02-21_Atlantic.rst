@@ -14,7 +14,7 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Dave)
 =====================
-* Attendees: 
+* Attendees: Nat, Mike, Rifaat, Dima, Joseph, Bjorn, Lucas, Michael, Kosuke
 * Regrets: 
 
 Adoption of agenda (Dave)
@@ -26,24 +26,36 @@ Events (Mike L.)
 ======================
 OAuth Security Workshop 2024 (Daniel)
 ---------------------------------------
-April 9 - 10, Rome. 
+April 10 - 12, Rome. 
 
-Submissions are open. 
-
-Deadline: 10th March for final submissions. 
+Final call for speakers is open until March 10th. All details here: 
 
 https://oauth.secworkshop.events/osw2024
 
-The next deadline is March 10 for submissions.
+OIDF Shared Signals Interop at Gartner IAM 
+---------------------------------------------
+March 4th & 5th: https://openid.net/call-for-participation-demonstrate-interoperability-of-your-caep-implementations/
 
 
 OpenID Foundation Workshop (Mike)
 -------------------------------------
 April 15, 12:30 - 16:00 @ Google. 
 
-Working to confirm logistics with Google. 
+Monday, April 15th in Sunnyvale – registration now open
 
-Will publish and promote announcement and registration as soon as all details are sorted.
+https://openid.net/registration-oidf-workshop-monday-april-15-2024/
+
+
+The OpenID Foundation DCP WG meeting
+-------------------------------------
+DCP Working group is hosting a hybrid meeting on Friday, April 19, 2024 after IIW Spring 2024. 
+
+The meeting will allow for in-person and virtual participation and will be hosted at Google in Sunnyvale, CA (address and meeting room to be confirmed). Note that registration is only required if you are attending in-person: 
+
+https://www.eventbrite.com/e/openid-foundation-dcp-working-group-hybrid-meeting-tickets-841453930357?aff=oddtdtcreator. 
+
+Please register if you are planning to participate in-person so we can plan accordingly.
+
 
 Authenticate 2024
 -------------------------------------
@@ -51,48 +63,43 @@ Call for speakers is open from now until March 4, 2024
 
 https://authenticatecon.com/authenticate-2024-call-for-speakers/
 
-Tokyo Workshop 2024 recording available
---------------------------------------------
-* https://openid.net/presentations-media/
-
-Shared Signal Interop
+Identiverse
 ------------------------
-Seven companies to participate. 
+May 28 - 30 Las Vegas
 
-DCP Meeting
--------------------
-Friday April 19. after IIW 
-Probably at Google. 
-Details to be published. 
+OIDF may host working group meetings if there is interest
+
+Mike will reach out to WG chairs
+
+
+
 
 IETF 119
 -------------------------------------
 https://www.ietf.org/how/meetings/119/
 March 16-22, 2024. Brisbane, Australia - Brisbane Convention Centre
-Topics:
-
-* SD-JWT,
-* VC
-* Transaction Tokens
-* Attestation documents
-* CEDAR profile for RAR
-* ...
-
+https://datatracker.ietf.org/meeting/119/agenda
 
 
 External Orgs & Liaisons (Mike L.)
 ======================================
-SIDI Hub
+Berlin Group
 --------------
-ID4Africa is week of May 21-24. In Cape Town. We plan to have a SIDI hub Summit the day before May 20 in Cape Town.
+Anders sent updates regarding openFinance - Workplan 2024
+
+https://lists.openid.net/pipermail/openid-specs-fapi/2024-February/003062.html
+
 
 Brazil (Mike)
 ----------------
 Certification team is processing high volume of recertification requests.
 
+Open Insurance recertifications are starting
+
+
 SAMA
 ----------------
-Joseph and Mike will had a call regarding update on OIDF FAPI2 status including conformance and SAMA will comeback with transition plans to FAPI2. 
+
 
 
 Security Analysis (Gail)
@@ -111,27 +118,169 @@ This is separate from KYC Group.
 FAPI 2.0 PRs &Issues (Dave)
 ================================
 
-PR 466 Addresses #672 - inconsistent capitalization
+PR #438 - attempt to clarify code phishing attack in fapi1
 --------------------------------------------------------
-* PR #466
-* It should be merged. 
+PR #438
 
-PR 463 Fixes #653 - Update abbreviated terms
+Joseph will compare with wording from FAPI2
+
+PR #472 - remove keyword can from note
 --------------------------------------------------------
-* PR 463 https://bitbucket.org/openid/fapi/pull-requests/463
+PR #472
 
-PR 471 Make clearer why we don't need encrypted id tokens
--------------------------------------------------------------
-* PR 471 https://bitbucket.org/openid/fapi/pull-requests/471
-* Accepted
+Will merge after approvals
 
-PR 458 attempt to clarify and improve mtls-everywhere interoperability
-------------------------------------------------------------------------
-* PR 458 https://bitbucket.org/openid/fapi/pull-requests/458
-* Related to #670 https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
-* Dima expressed concern about the breaking change that it may imply. 
-* Filip clarified that the current proposed wording is not trying to change the current behaviour. However, it was not read like that, so the wording probably needs rework. 
-* Ralph pointed out the original text is ambiguous and we need to be careful not to break ecosystems. 
+PR #463 - Fixes #653 - Update abbreviated terms
+--------------------------------------------------------
+PR #463
+
+All comments resolved
+
+Will merge
+
+
+#675 - update refs for HTTP Message Signatures & Digest Fields
+--------------------------------------------------------
+#675
+
+HTTP Message Signatures and Digest Fields are now RFC 9421 and RFC 9530
+
+Need to update references to the RFCs
+
+Assigned to Dave
+
+
+#632 - Security profile for CAMARA
+--------------------------------------------------------
+#632
+
+Camara Identity Consent Management is considering to follow FAPI 2 (Camara issue #121) approach or Mobile Connect (Camara issue #113)  as the basis for the Camara OIDC profile
+
+Some Camara members want to copy chunks of OIDC and other specs into their spec instead of specifying which parts of the specs to use or not use. It’s simple right now, but when PKCE and DPoP and others get added, it will get complex
+
+Original presentation to Camara was the OIDF will be responsibility for the profile rather than they develop one.
+Joseph and Bjorn added their comments to the issue 121
+Other WG members should weigh in
+
+
+
+#646 - NOTE in 5.2.1 has "can"
+--------------------------------------------------------
+#646
+
+fixed by PR #472
+
+#652 - CIBA is not in bibliography nor abbreviations
+--------------------------------------------------------
+#652
+
+fixed by PR #463
+
+#653 - Add MTLS and DPoP etc. to 4. Abbreviations
+--------------------------------------------------------
+#653
+
+fixed by PR #463
+
+#670 - Use of FAPI with mandatory MTLS
+--------------------------------------------------------
+#670
+
+Waiting for feedback from Dima and Ralph
+
+Previous PR canceled
+
+Will need new text
+
+
+#674 - length of nonce tested in OP conformance tests
+--------------------------------------------------------
+#674
+
+Conformance tests are using arbitrary length for nonce (10 character)
+
+Some implementations use longer values
+
+Filip suggested 64 for nonce 
+
+Current certified servers may not pass new tests
+
+Recommend specific length instead
+
+Other tests also issue warnings where spec is not clear
+
+Preference is to be explicit in specs if warnings are issued
+
+#570 - Deprecation & removal of FAPI 1 Implementer's Draft conformance certification tests/programme
+--------------------------------------------------------
+#570 
+
+OBIE has agreed with deprecating ID2 by the end of the year and will move to FAPI1 Final
+
+Will mark ID2 conformance tests as deprecated in the front-end and will delete at the end of the year
+
+Issue closed
+
+
+#660 - Define requirements for OpenAPI FAPI securityScheme type
+--------------------------------------------------------
+#660
+
+Ask Lucas what action to take in regards to OAI
+
+Camara project defines their spec in OAI standards so it may be easier for Camara to adopt FAPI
+
+
+#630 - Android Carrier OpenID API
+--------------------------------------------------------
+#630
+
+Replica of MODRNA WG issue #215
+
+Will leave open and wait to see if it’s still relevant
+
+Bjorn will reach out to Axel
+
+#638 - Add some more text to Introduction
+--------------------------------------------------------
+#638
+
+Introduce FAPI 2.0 as comprising the Attacker Model, Message Signing and Security Profile 
+
+Second part of PR might be addressed by the Attacker Model
+
+Nat will confirm
+
+Brian is opposed to “supposed to be used in conjunction with OIDC” - not helpful
+
+Which Session management spec to use is unknown
+
+Purpose is to list assumption of security analysis to make realistic expectations
+
+Maybe copy text from Attacker Model
+
+Dima suggested changing wording to “end-user authentication session management are out of scope”
+
+Nat will create revise wording
+
+Dima suggested also mentioning FAPI2 Trust Framework
+
+Brian suggested add wording that end-user authentication/session management is assumed to be done correctly
+
+Listing documents in FAPI 2.0 is problematic because they are changing and some have not progressed
+
+Should list them in a living document instead of the specification
+
+
+#565 - Add privacy consideration
+--------------------------------------------------------
+#565
+
+Nat will review PR #406
+
+
+
+
 
 
 AOB (Dave)
