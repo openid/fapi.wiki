@@ -1,7 +1,7 @@
 ============================================
-FAPI WG Agenda & Meeting Notes (2024-02-14) 
+FAPI WG Agenda & Meeting Notes (2024-02-28) 
 ============================================
-* Date & Time: 2024-02-14 14:00 UTC
+* Date & Time: 2024-02-28 14:00 UTC
 * Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
