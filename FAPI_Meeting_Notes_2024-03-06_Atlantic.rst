@@ -67,7 +67,7 @@ Certification team is doing an excellent job in managing the increased volume.
 
 OPIN – starting to see next phase of FAPI re-certifications
 
- EAU - (United Emirates)
+EAU - (United Emirates)
 ---------------------------------------------
 Joseph, Mike, Gail will have follow up call tomorrow regarding FAPI2 implementation plans and milestones
 
