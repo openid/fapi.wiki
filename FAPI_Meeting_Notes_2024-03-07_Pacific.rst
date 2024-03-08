@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees: 
+* Attendees: Nat, Dima, Anoop, Ed
 * Regrets:
 
 Events Update
@@ -88,7 +88,10 @@ Jason (FDX) mentioned that Canada regulators are mandating uniform API specifica
 Issues 
 ===========   
 
- 
+https://bitbucket.org/openid/fapi/issues/674/length-of-nonce-tested-in-op-conformance
+
+https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
+
 Misc 
 ===========
  
