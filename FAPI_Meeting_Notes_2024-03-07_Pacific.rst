@@ -19,7 +19,9 @@ Roll Call (Anoop)
 
 Events Update
 ================= 
- 
+IETF
+--------------------------
+
 IETF 119 coming up on Mar 16 - 22. Brisbane
 
 https://datatracker.ietf.org/meeting/119/agenda
@@ -54,6 +56,34 @@ Any working groups wanting to hold a F2F meeting should contact Mike Lescz to co
 Liaison/Ext Org
 ==================
  
+Brazil
+---------------------------------------------
+OFBR – continued high volume of FAPI re-certification requests to meet central bank mandates/milestones. 
+
+Certification team is doing an excellent job in managing the increased volume.
+
+OPIN – starting to see next phase of FAPI re-certifications
+
+EAU - (United Emirates)
+---------------------------------------------
+Joseph, Mike, Gail will have follow up call tomorrow regarding FAPI2 implementation plans and milestones
+
+FDX
+---------------------------------------------
+Joseph and Mike will be presenting
+
+Will also meet with FDX leadership and Ernst and Young representatives
+
+Awaiting for draft rules to be published
+
+Fintech Summit Tokyo
+---------------------------------------------
+Nat held an open banking panel
+
+10,000 people attending
+
+Jason (FDX) mentioned that Canada regulators are mandating uniform API specifications and certifications
+
 
 Issues 
 ===========   
