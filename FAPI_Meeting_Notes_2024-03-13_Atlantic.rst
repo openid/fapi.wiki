@@ -14,7 +14,7 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Dave)
 =====================
-* Attendees: 
+* Attendees: Daniel Fett, Nat Sakimura, Peter Wallach, Filip Skokan, Robert Gallagher, Brian Campbell, Dima Posnikov, Dave Tonge, Jacob Ideskog, Kosuke Koiwai, Bjorn Hjelm
 * Regrets: 
 
 Adoption of agenda (Dave)
@@ -58,44 +58,24 @@ Issue #682 Clarify allowed use of `state` and required CSRF protection in FAPI 2
 * Text is to be created. 
 * How would it be tested? 
     * A basic test to catch it can be built by sending different state from the AS. 
+* regarding binding state, see https://datatracker.ietf.org/doc/html/draft-ietf-oauth-security-topics#section-4.7.1 second bullet point
+* Assigned to Dave. 
 
 PRs & Issues (Dave)
 ================================
 
-PR 474 - Fixing #638 - Add some more text to Introduction
---------------------------------------------------------
-* PR #474, #638
-* Add information regarding FAPI2 specifications in the series and mentions Attacker Model for reference
-* There are 2 introduction clauses in the document due to ISO document requirements
-* Need to make them more consistent
+PR 474 - Fixing #638 - Add some more text to the Introduction
+------------------------------------------------------------------
+* PR 474 https://bitbucket.org/openid/fapi/pull-requests/474
+* The attacker model applies only to this document and not the entire set of the FAPI, so it should state this by first introducing the document set and then stating that the attacker model applies to this document. 
+* Various grammar errors to be fixed. 
 * Nat will update
-
-
-PR 463 Fixes #653 - Update abbreviated terms
---------------------------------------------------------
-* PR #463 - https://bitbucket.org/openid/fapi/pull-requests/463
-* To be merged
 
 PR 475 First draft for MTLS ecosystems
 --------------------------------------------------------------------------------------------
-* PR #475 - https://bitbucket.org/openid/fapi/pull-requests/475
-* First draft text was provided by Dima. 
+* PR 475 - https://bitbucket.org/openid/fapi/pull-requests/475
+* 
 
-  * Objectives
-  
-    * Note on how current ecosystems use MTLS differently
-    * Discovery of endpoints and aliases that may have MTLS and non-MTLS endpoints
-
-* Feedback from Filip and Joseph. 
-
-  * Require client metadata registration in IANA section to be configured to look for MTLS aliases
-  * Update sections regarding MTLS for clients referencing the new metadata information
-  * Conference suite does not use DCR so may need to add a configuration option
-  * May have to add a conformance profile with MTLS protections that can be applied to multiple ecosystem profiles to simplify conformance testing/configuration
-  * Server metadata for ecosystems that require MTLS doesn’t make sense. Such ecosystems should use root endpoint metadata
-
-* There is also a comment from Tom on the issue #670. Dima will touch base with him. 
-* Dima will amend the text. 
 
 PR 476 -  add wording for state and nonce
 --------------------------------------------------------------------------------------------
