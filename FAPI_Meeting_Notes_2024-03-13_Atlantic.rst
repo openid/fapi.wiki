@@ -77,51 +77,6 @@ PR 475 First draft for MTLS ecosystems
 * 
 
 
-PR 476 -  add wording for state and nonce
---------------------------------------------------------------------------------------------
-* PR #476 - https://bitbucket.org/openid/fapi/pull-requests/476
-* Support min of 512 for state
-* Support min of 64 for nonce if using OIDC
-* State is opaque to the AS  but only allows printable ASCII in RFC6749
-* Conformance tests do not test for non-ASIII characters due to various issues requiring diagnosing
-* Add “For interoperability” and “up to XXX length” 
-* Conformance test will change to test acceptance of 512 characters for state and 64 for nonce
-* Add wording for clients “states less than 512”
-* Dave will update
- 
-
-Issues
-========
-
-#660 Define requirements for OpenAPI FAPI securityScheme type
-----------------------------------------------------------------
-* #660
-* There is no sensible way to express a security scheme in OpenAPI right now. 
-* This ticket is suggesting to create a document so that it can be proposed to them. 
-* This does not impact the spec so the spec can proceed independently. 
-* Peter Stanley supported it, mentioning that OpenID Connect is a scheme there. 
-* Assigned to “Others” component
-
-#651 Avoid "should be" and "shall be" where possible
------------------------------------------------------------
-* #651
-* Make authorisation server and/or clients etc. as the subject of the sentence. 
-* Dave is going to make a PR for the call next week. 
-
-#642 Continuation of #619 -- Add some text to make the readers aware of the caveats.
---------------------------------------------------------------------------------------
-* #642
-* Issue linked to #638
-
-#656 - Create terms and definition as well as the abbreviations for the attacker model document
------------------------------------------------------------
-* #656
-* Nat will respond to Daniel’s proposal in comment
-* Attacker Model has clause titles with General (Review title) needs review/updating
-* Nat will create a new issue to address clause titles
-
-
-(to be continued)
 
 AOB (Nat)
 =============================
