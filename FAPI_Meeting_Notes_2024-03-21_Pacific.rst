@@ -59,8 +59,14 @@ Liaison/Ext Org
 Brazil
 ---------------------------------------------
  
-Issues 
+Issues & PRs
 ===========   
+
+Issue #682 Clarify allowed use of `state` and required CSRF protection in FAPI 2.0 SP
+------------------------------------------------------------------------------------------
+
+https://bitbucket.org/openid/fapi/issues/682/clarify-allowed-use-of-state-and-required
+
 
  
 Misc 
