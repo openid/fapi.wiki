@@ -52,8 +52,10 @@ May 28-31, Las Vegas
 OIDF has a meeting room available for use for the duration of the event
 
 Any working groups wanting to hold a F2F meeting should contact Mike Lescz to coordinate.
+
+
+Liaison/Ext Org
 ==================
- 
 Brazil
 ---------------------------------------------
  
