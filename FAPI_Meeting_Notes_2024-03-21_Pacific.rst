@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:  Dima, 
+* Attendees:  Dima, Michael, Mark, Brian, Adam Bradley, Ralph, Anoop
 * Regrets:
 
 Events Update
@@ -67,8 +67,25 @@ Issue #682 Clarify allowed use of `state` and required CSRF protection in FAPI 2
 
 https://bitbucket.org/openid/fapi/issues/682/clarify-allowed-use-of-state-and-required
 
+Text is to be created.
 
+    Proposed “The PKCE challenge shall be transaction-specific and securely bound to the client and the user agent in which the transaction was started.”
+    From BCP 2.1.1
+    Proposed changing “transaction” to “flow”
+    “Transaction” needs to be defined if used
+
+minimum-length-for-ec-keys
+---------------------------
+https://bitbucket.org/openid/fapi/issues/683/minimum-length-for-ec-keys
+
+Need more broader discussion. Not closed on 224 for EC. 
  
+use-of-fapi-with-mandatory-mtls
+-------------------------------
+https://bitbucket.org/openid/fapi/issues/670/use-of-fapi-with-mandatory-mtls
+https://bitbucket.org/openid/fapi/pull-requests/475
+
+
 Misc 
 ===========
  
