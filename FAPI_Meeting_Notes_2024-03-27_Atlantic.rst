@@ -86,7 +86,8 @@ it would be good to add the app to app recommendation in the Implementation Guid
 
 PRs (Dave)
 ================================
-
+* https://bitbucket.org/openid/fapi/pull-requests/481
+* https://bitbucket.org/openid/fapi/pull-requests/474
 
 
 Issues (Dave)
