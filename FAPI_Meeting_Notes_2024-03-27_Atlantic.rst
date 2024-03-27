@@ -72,30 +72,7 @@ OIDF calendar on website is current: https://openid.net/calendar/
 External Orgs & Liaisons (Mike L.)
 ======================================
 
-Chile
---------------
-* Coordinating the call with regulators
-* Had a call with a bank with Mark Haine. They are still wondering whether to go to 2.0. 
-* May go live in 2025
 
-DCP WG
-----------
-* VC issuance vote going on. 
-* https://openid.net/foundation/members/polls/328
-
-Brazil
----------------------------------------------
-OFBR + OPIN – continue to process FAPI re-certification requests. 
-
-Certification Team
----------------------------------------------
-The certification team has posted a Java developer opportunity and is actively recruiting: 
-
-https://openid.net/certification-program-recruiting-java-developer/
-
-UAE - (United Emirates)
----------------------------------------------
-* The first draft should come out tomorrow. FAPI2 w/private key JWT client authentication, MTLS sender constrained access tokens, RAR, signed request objects 
 
 ISO/IEC JTC 1/SC 27/WG 5
 ---------------------------------------------
@@ -105,140 +82,25 @@ ISO/IEC JTC 1/SC 27/WG 5
 
 CIBA and Decompled Flow (Jacob)
 ------------------------------------
+it would be good to add the app to app recommendation in the Implementation Guidelines doc
 
 PRs (Dave)
 ================================
 
-475 - First draft for MTLS ecosystems
----------------------------------------------
-PR #475 
-
-Dima updated but Ralph request other updates
-
-Will coordinate meeting with Ralph, Brian, Mark from DSP in Brisbane
-
-
-480 - fapi-2_0-security-profile.md edited online with Bitbucket
------------------------------------------------------------------
-PR #480
-
-editorial edits 
-
-Will merge
-
-
-474 - Fixing #638 - Add some more text to Introduction
----------------------------------------------------------
-PR #474
-
-Awaiting PR
-
-479 - change this specification to this document - for ISO
------------------------------------------------------------
-PR #479
-
-Editorial text change from “specification” to “document”
-
-May conflict with OIDF IPR notice text
-
-IPR text to remain unchanged
-
-478 - make security considerations top level
----------------------------------------------
-PR #478
-
-Changes will affect clause numbering
-
-Note regarding refresh token rotation refers to clause 10, should be 5.3.2.1-10
-
-
-476 - add wording for state and nonce
----------------------------------------------
-PR #476
-
-Explicit support for state values up to 512 and nonce values up to 64
-
-Will merge
-
-477 - improve wording to remove shall be
----------------------------------------------
-PR #477
-
-Looks fine
-
-Need to fix typo
-
-Joseph questioned whether we need “shall only” for serving JWK since supporting both HTTP and HTTPS is still compliant
-
-Change to “shall only serve the jwks_uri over TLS”
 
 
 Issues (Dave)
 ================================
+nonce discussion (Peter)
+-----------------------------
+* https://bitbucket.org/openid/fapi/issues/674/length-of-nonce-tested-in-op-conformance
 
-684 - typ in request objects
----------------------------------------------
-#684 
-
-Conformance suite does not validate typ values
-
-Some Brazil banks rejected objects with typ values
-
-Specs are not clear, only JAR mentions it but there is no normative text
-
-Proposed putting some validation for typ values in OP and RP tests
-
-Proposes testing for JWT, oauth-authz-req+jwt, and absent value
-
-Brian suggested to drop JWT value since it’s meaningless. Should not disallow it but also not encourage its usage.
-
-There are various uses for JWTS but typ value may help mitigate type confusion according to BCP
-
-Makes sense to be as strict as possible
-
-JAR recommends requiring explicit typ values for new OAuth deployment profiles where compatibility is not a consideration
-
-Will affect Message Signing, PAR with JAR
-
-WG agrees to make requirement for clients to use  “oauth-authz-req+jwt” and AS to reject if not present
+https://bitbucket.org/openid/fapi/pull-requests/481
+https://bitbucket.org/openid/fapi/pull-requests/474
+https://bitbucket.org/openid/fapi/pull-requests/476
+Above is merged PR for State and Nonce values length
 
 
-Need resolution for FAPI1 conformance tests
-
-=> Check OP accepts recommended value and RP not sending unacceptable values
-for interoperability, AS should also accept “JWT”
-
-Will discuss further 
-
-
-683 - minimum length for EC keys?
----------------------------------------------
-#683
-
-FAPI2 SP requires 160 minimum bits but ES256 and EdDSA (Ed25519) uses 256
-
-FAPI1 requires 160 minimum
-
-Text seems to be about key length for JWTS instead of TLS
-
-TLS BCP requires 224
-
-Suggested requiring 3072 for RSA and 256 for EC
-
-Conformance suite does not test TLS keys size 
-
-Agree to require 224 for EC 
-
-Need more input regarding move to 3072/256
-
-
-642 - Continuation of #619 -- Add some text to make the readers aware of the caveats.
----------------------------------------------
-#642 
-
-Addressed in Attacker Model
-
-Nat will confirm
 
 
 AOB (Nat)
