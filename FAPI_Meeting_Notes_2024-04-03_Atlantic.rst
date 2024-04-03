@@ -1,7 +1,7 @@
 ============================================
-FAPI WG Agenda & Meeting Notes (2024-03-27) 
+FAPI WG Agenda & Meeting Notes (2024-04-03) 
 ============================================
-* Date & Time: 2024-03-27 14:00 UTC
+* Date & Time: 2024-04-03 14:00 UTC
 * Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
@@ -14,13 +14,12 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Dave)
 =====================
-* Attendees: Mike Leszcz, Nat Sakimura, Peter Wallach, Robert Gallagher, Filip Skokan, Marko Milich, Peter Stanley, Daniel Fett, Jacob Ideskog, Kosuke Koiwai, Takahiko Kawasaki, Dave Tonge, Dima Postnikov, Gail Hodges, Bjorn Hjelm
+* Attendees: 
 * Regrets: 
 
 Adoption of agenda (Dave)
 =========================
-* nonce
-* CIBA and Decompled Flow
+
 
 
 Events (Mike L.)
