@@ -55,8 +55,19 @@ Brazil
  
 Issues & PRs
 ===========   
+Nonce discussion (Length of nonce tested in OP conformance)
+--------------------------------------------------------
 
- 
+https://bitbucket.org/openid/fapi/issues/674/length-of-nonce-tested-in-op-conformance
+
+Remove normative text regarding state length
+
+Add note that state is not used for CSRF but may be used by clients for application state. State may be JWTs which may be large.  
+
+686 - CIBA response parameters in PSD2 TPP use-cases
+----------------------------------------------------------
+Some ecosystems use CIBA to implement proprietary authorization APIs
+There is a new parameter required to initiate the CIBA flow. The authorization server needs to pass an parameter to the client application.
 
 Misc 
 ===========
