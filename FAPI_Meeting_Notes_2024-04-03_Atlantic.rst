@@ -74,6 +74,9 @@ June 4 - 7, 2024
 
 https://www.kuppingercole.com/events/eic2024
 
+OIDF will host a brief workshop on Tuesday morning prior to EIC.
+
+Agenda to be finalized.
 
 
 OIDF Calendar
@@ -81,9 +84,15 @@ OIDF Calendar
 OIDF calendar on website is current: https://openid.net/calendar/
 
 
-Authorization “sync” 
+Authorization “sync” (George)
 ------------------------
 Thurs (4/18) after IIW ends. I haven’t found an explicit signup page as yet.
+
+Will focus on authorization.
+
+Contact George for details/signup.
+
+
 
 External Orgs & Liaisons (Mike L.)
 ======================================
@@ -103,6 +112,11 @@ Will provide update on April 15 board meeting at Google
 
 UIDAI
 ------------
+Unique Identification Authority of India interested in OIDF and FAPI standards
+
+In process of coordinating call 
+
+
 
 EU Large Scale Pilot
 ---------------------------------------------
@@ -115,10 +129,6 @@ Details available at https://lists.openid.net/pipermail/openid-specs-digital-cre
 
 Certification Program
 ---------------------------------------------
-There is no DPOP certification available for FAPI 2.0 to date
-
-Will provide update on mailing list
-
 
 Certification team is looking for a Java developer to join team
 
@@ -143,7 +153,7 @@ https://bitbucket.org/openid/fapi/pull-requests/482
 
 To be merged. 
 
-478 - change this specification to this document - for ISO
+479 - change this specification to this document - for ISO
 --------------------------------------------------------------------
 https://bitbucket.org/openid/fapi/pull-requests/479
 
@@ -169,16 +179,75 @@ https://bitbucket.org/openid/fapi/pull-requests/475
 
 Dima reviewed feedback 
 
-Need to check with Joseph to standardize response to Ralph
+Ralph asked if whether we need to standardized error messages but this can be addressed separately
+
+Need review for IANA registry - Justin
+
+Need some editorial changes
+
 
 
 Issues (Dave)
 ================================
+
 686 - CIBA response parameters in PSD2 TPP use-cases
 ----------------------------------------------------------
-#686. 
+#686 
+
+Some ecosystems use CIBA to implement proprietary authorization APIs mainly in Nordics/Sweden
+
+There is a new parameter required to initiate the CIBA flow. The authorization server needs to pass an parameter to the client application.
+
+Some banks are already using non-standardized ways to pass the parameter 
+
+Need a standard way to pass the value to the client if possible
+
+CIBA is not intended for same device flow
+
+Sweden banks only allow fully decoupled flow when on the phone with the service provider
+
+Should this method be reviewed by Security Analysis? It would take great effort to prove.
+
+Need to propose a concrete attack to them.
+
+CIBA is final but this can be put into FAPI-CIBA with note regarding to use core FAPI when on same device or redirect flow.
+
+CIBA allows other parameters to be sent to the AS but AS does not send anything back to the client due to out of band assumption
+
+Is there benefit to standardizing a method to send parameters back to the client?
+
+Should center discussion around coupling vs decoupling and note that CIBA is not for coupling flow
+
+Maybe put guidance in Deployment Advice regarding app2app flows
+
+Main reason for using CIBA is to avoid redirecting users from app to app
+
+Bank apps never use redirect flow and CIBA is used in decoupled flow
+
+Main objective is to avoid bad UX caused by redirects 
+
+Find a redirect flow that would work better in this case
+
+More discussion needed
 
 
+674 - length of nonce tested in OP conformance tests
+----------------------------------------------------------
+#674 
+
+Remove normative text regarding state length
+
+Add note that state is not used for CSRF but may be used by clients for application state. State may be JWTs which may be large. 
+
+AS should handle large state values (at least 512) and not reject them without good reason.
+
+A use cases for JWT state - can be used by network edge components to direct request traffic
+
+Not specifying length makes conformance testing difficult
+
+There is pushback regarding testing of long state values
+
+Different ecosystems may have different length requirements, perhaps allow some customization of length?
 
 
 
