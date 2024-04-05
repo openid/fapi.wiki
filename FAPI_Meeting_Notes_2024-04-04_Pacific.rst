@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees: Mark, Dima, Anoop, Ralph  
 * Regrets: Nat
 
 Events Update
@@ -55,6 +55,13 @@ Brazil
  
 Issues & PRs
 ===========   
+
+PR - 475 (MTLS)
+-------------------
+https://bitbucket.org/openid/fapi/pull-requests/475 
+(Approved)
+  
+
 Nonce discussion (Length of nonce tested in OP conformance)
 --------------------------------------------------------
 
@@ -64,10 +71,25 @@ Remove normative text regarding state length
 
 Add note that state is not used for CSRF but may be used by clients for application state. State may be JWTs which may be large.  
 
+New PR will be created. (remove prescription). 
+
 686 - CIBA response parameters in PSD2 TPP use-cases
 ----------------------------------------------------------
 Some ecosystems use CIBA to implement proprietary authorization APIs
 There is a new parameter required to initiate the CIBA flow. The authorization server needs to pass an parameter to the client application.
+
+More discussion needed 
+
+
+685 - Use of TLS 1.2 Ciphers
+---------------------------
+The issue is description change from FAPI 1.0 and FAPI 2.0
+Mark will update comment on the ticket
+ 
+
+https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
+
+
 
 Misc 
 ===========
