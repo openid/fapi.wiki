@@ -141,10 +141,12 @@ PRs (Nat)
 484 - Redirect vs decoupled recommendation for the same device use cases - first attempt.
 ---------------------------------------------------------------------------------------------------------
 * https://bitbucket.org/openid/fapi/pull-requests/484
+* Dave has provided some comments already. Please provide further comments. 
 
 483 - reworking the text around length of the state parameter
 ---------------------------------------------------------------------------------------------------------
 * https://bitbucket.org/openid/fapi/pull-requests/483
+* Please review, especially > Joseph
 
 
 Issues (Nat)
