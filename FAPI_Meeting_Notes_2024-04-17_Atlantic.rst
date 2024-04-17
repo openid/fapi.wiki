@@ -14,8 +14,8 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Dave)
 =====================
-* Attendees: 
-* Regrets: 
+* Attendees: Daniel Fett, Nat Sakimura, Robert Gallagher, Peter Wallach, Peter Stanley Mike Leszcz, Takahiko Kawasaki, Kousuke koiwai, Mark Andrus. 
+* Regrets: Dave Tonge, Joseph Heenan
 
 Adoption of agenda (Dave)
 =========================
