@@ -38,7 +38,10 @@ Provided FAPI WG updates.
 
 Slides from the WS available at: https://docs.google.com/presentation/d/1Z-g-e6TMUGDYW3PI2yF6rcphjb8SlgrO/edit#slide=id.p41
 
+Workshop slides and recording will be posted hopefully today. 
 
+IIW 2024 Spring
+-----------------------
 
 The OpenID Foundation DCP working group
 ---------------------------------------------
@@ -48,38 +51,29 @@ Note that registration is only required if you are attending in-person:
 
 https://www.eventbrite.com/e/openid-foundation-dcp-working-group-hybrid-meeting-tickets-841453930357?aff=oddtdtcreator. 
 
-Please register if you are planning to participate in-person so we can plan accordingly.
+If you want to late register, get in touch with Mike Leszcz. 
 
 
 Identiverse
 ---------------------------------------------
-May 28-31, Las Vegas
+* May 28-31, Las Vegas
+* OIDF has a meeting room available for use for the duration of the event
+* Mike Lesczc will send a reminder to the list about the FAPI WG F2F
 
-OIDF has a meeting room available for use for the duration of the event
-
-Any working groups wanting to hold a F2F meeting should contact Mike Lescz to coordinate.
-
-FAPI WG will hold F2F
-
-Identiverse agenda has been announced on the website
 
 
 EIC
 ---------------------------------------------
-Berlin, bcc Berlin Congress Center
-
-June 4 - 7, 2024
-
-https://www.kuppingercole.com/events/eic2024
-
-OIDF will host a brief workshop on Tuesday morning prior to EIC.
-
-Agenda to be finalized.
+* Berlin, bcc Berlin Congress Center
+* June 4 - 7, 2024
+* https://www.kuppingercole.com/events/eic2024
+* OIDF will host a brief workshop on Tuesday morning prior to EIC.
+* Agenda to be finalized.
 
 
 OIDF Calendar
 ---------------------------------------------
-OIDF calendar on website is current: https://openid.net/calendar/
+OIDF calendar on the website is slightly behind: https://openid.net/calendar/
 
 
 Authorization “sync” (George)
@@ -90,49 +84,49 @@ Will focus on authorization.
 
 Contact George for details/signup.
 
+ISO/SC27
+----------------
+* Met last week. 
+* Introduced OpenID Connect as PAS submission. 
+* Many of the participants actually did not know OpenID Connect, so having them as PAS was a good dissemination approach. We should repeat it with FAPI as well. 
+
+ITU-T
+----------
+* Gail is in discussion with ITU-T secretariat to see which specifications are to be republished there. 
+* Currently, OIDC and CIBA is being contemplated. 
+* ITU-T SG17 is meeting in Tokyo in May so Nat could perhaps participate to provide more context to them. 
 
 
 External Orgs & Liaisons (Mike L.)
 ======================================
 OF & OPIN Brasil
 ---------------------------------------------
-Continuing to process high volume of Brazil OF and OPIN recertifications requests
+* Continuing to process high volume of Brazil OF and OPIN recertifications requests
+* OPIN is transitioning to unified Open Finance profile on May 1. 
 
 UAE
 ---------------------------------------------
-Received initial specs for security and authorization standards
+* Domingos, Joseph, Ralph are analysing their initial specs for security and authorization standards
 
-Joseph and Mike will discuss
-
-Will connect with Radiam and Ozone teams after reviewing them
-
-Will provide update on April 15 board meeting at Google
 
 UIDAI
 ------------
-Unique Identification Authority of India interested in OIDF and FAPI standards
+* Unique Identification Authority of India interested in OIDF and FAPI standards
+* There was a call between Gail and UIDAI. Mike unfortunately could not participate. 
+* Update will be provided next week. 
 
-In process of coordinating call 
 
 
-
-EU Large Scale Pilot
----------------------------------------------
-The Large Scale Pilot Potential will have an event April 3, 2024 1500 CET brief on the interop event, which OIDF DCP WG/ Cert team are supporting for OID4vp / OID4VCI
-
-Still accepting participants but will need Excel form
-
-Details available at https://lists.openid.net/pipermail/openid-specs-digital-credentials-protocols/Week-of-Mon-20240325/000231.html
+EU Large Scale Pilot - To be discussed next week
+---------------------------------------------------
+Since no one in this meeting was at the EU Large Scale Pilot meeting, this agenda item was postponed to be taken up in the next week's call. 
 
 
 Certification Program
 ---------------------------------------------
-
-Certification team is looking for a Java developer to join team
-
-https://openid.net/certification-program-recruiting-java-developer/
-
-Interested parties should contact Mike or Joseph
+* Met in person in Rome
+* Had a discussion with ConnectID on the certification in general. 
+* Had a discussion with the Italian government on the federation. 
 
 
 
@@ -160,10 +154,13 @@ Issues (Nat)
 ----------------------------------------------------------
 * https://bitbucket.org/openid/fapi/issues/689/fapi-fedcm
 
+* Nat to follow up with Gail/Mike to how liaison would work with W3C so that OIDF rep can participate in their meetings.
+
 
 
 AOB (Nat)
 =============================
-n/a
+* Next call is Pacific Call @ 5 PM 
+* Meeting link: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09
 
 The meeting adjourned at 15:04.
