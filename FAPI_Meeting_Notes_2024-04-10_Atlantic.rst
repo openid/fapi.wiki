@@ -232,7 +232,7 @@ Would like to work out ambiguous parts of HTTP signatures spec
 
 686 - CIBA response parameters in PSD2 TPP use-cases
 ----------------------------------------------------------
-#68
+#686
 
 Would like the ability to pass a startup token to TPP application in same device flow
 
