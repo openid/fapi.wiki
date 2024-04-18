@@ -14,7 +14,7 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Dave)
 =====================
-* Attendees: George Fletcher, Nat Sakimura, Kosuke Koiwai, Mike Leszcz, Takahiko Kawasaki, Brian Campbell, Marko Milich, Peter Stanley, Jacob Ideskog, Dima Postnikov, Daniel Fett, Joseph Heenan, Dave Tonge, Robert Gallagher, Bjorn Hjelm, Mark Andrus
+* Attendees: Nat Sakimura, Kosuke Koiwai, Mike Leszcz, Takahiko Kawasaki, Brian Campbell, Marko Milich, Peter Stanley,Dima Postnikov, Daniel Fett, Joseph Heenan, Dave Tonge, Robert Gallagher, Kelly Burgin, Steiner Noem, Daniel Lindau, Filip Skokan
 * Regrets: 
 
 Adoption of agenda (Dave)
@@ -41,6 +41,9 @@ May also discuss ConnectID with Dima.
 OIDF Workshop at Google 
 ----------------------------
 on Monday, April 15th in Sunnyvale – registration now open and required: https://openid.net/registration-oidf-workshop-monday-april-15-2024/
+
+Will send the link for virtual participation to all WG mail lists before end of this week.
+
 
 The OpenID Foundation DCP working group
 ---------------------------------------------
@@ -84,14 +87,6 @@ OIDF Calendar
 OIDF calendar on website is current: https://openid.net/calendar/
 
 
-Authorization “sync” (George)
-------------------------
-Thurs (4/18) after IIW ends. I haven’t found an explicit signup page as yet.
-
-Will focus on authorization.
-
-Contact George for details/signup.
-
 
 
 External Orgs & Liaisons (Mike L.)
@@ -114,17 +109,13 @@ UIDAI
 ------------
 Unique Identification Authority of India interested in OIDF and FAPI standards
 
-In process of coordinating call 
+Gail, Mark, Joseph, Mike will have a call with them this Friday
 
+Chile
+------------
+Chile is considering using FAPI but there are differences in interpretation of law which mentions FAPI and OAuth 2.
+In process of coordinating call to clarify
 
-
-EU Large Scale Pilot
----------------------------------------------
-The Large Scale Pilot Potential will have an event April 3, 2024 1500 CET brief on the interop event, which OIDF DCP WG/ Cert team are supporting for OID4vp / OID4VCI
-
-Still accepting participants but will need Excel form
-
-Details available at https://lists.openid.net/pipermail/openid-specs-digital-credentials-protocols/Week-of-Mon-20240325/000231.html
 
 
 Certification Program
@@ -141,114 +132,115 @@ Interested parties should contact Mike or Joseph
 PRs (Dave)
 ================================
 
-481 - add requirment for PKCE challenge
-------------------------------------
-https://bitbucket.org/openid/fapi/pull-requests/481
-
-To be merged. 
-
-482 - EC Keys length
----------------------------
-https://bitbucket.org/openid/fapi/pull-requests/482
-
-To be merged. 
-
-479 - change this specification to this document - for ISO
---------------------------------------------------------------------
-https://bitbucket.org/openid/fapi/pull-requests/479
-
-To be merged. 
-
-477 - improve wording to remove shall be
---------------------------------------------------------------------
-https://bitbucket.org/openid/fapi/pull-requests/477
-
-To be merged. 
-
-474 - Fixing #638 - Add some more text to Introduction
------------------------------------------------------------
-https://bitbucket.org/openid/fapi/pull-requests/474
-
-Need more approval. 
-
-Dima will review. 
 
 475 - First draft for MTLS ecosystems
 ------------------------------------
-https://bitbucket.org/openid/fapi/pull-requests/475
-
-Dima reviewed feedback 
-
-Ralph asked if whether we need to standardized error messages but this can be addressed separately
+PR #475
 
 Need review for IANA registry - Justin
 
-Need some editorial changes
+Will be merged after review
+
+483- reworking the text around length of the state parameter
+------------------------------------
+PR #483
+
+Lack of normative language for state and nonce lengths causing interoperability issues
+
+Nonce is limited to 64 characters
+
+State length is problematic due to possibility of using JWT values
+
+Add note “state parameter is not used for CSRF protection, but maybe used by the client for application state instead, in circumstances where clients encode application, state as JWTs, the length of the state parameter value could be in excess of a thousand character.”
+
+Need to base conformance tests on spec requirements but it’s better than not mentioning at all
+WG to review
 
 
 
 Issues (Dave)
 ================================
 
+
+
+685 - Use of TLS 1.2 Ciphers
+----------------------------------------------------------
+#685 
+
+There is still concern about the text
+
+Only use allowed ones in BCP195, but doesn’t restrict ciphers to ones listed in issue
+
+Joseph will check certification suite conformance
+
+Conformance suite is still not testing TLS 1.3.
+
+AS supporting only TLS 1.3 should still pass tests, but clients need to support 1.2 due to limitations of test suite architecture
+
+Need to add second host name to support TLS 1.3 when TLS mutual authentication is used 
+
+FAPI2 is not checking that clients only accept listed ciphers 
+
+Joseph will check certification suite conformance
+
+656 - Create terms and definition as well as the abbreviations for the attacker model document
+----------------------------------------------------------
+#656
+
+Daniel suggested add sentence referencing the clause where attackers are defined
+
+Nat will confirm
+
+
+688 - Simplifying the usage of FAPI-CIBA and FAPI 2 profiles together
+----------------------------------------------------------
+#688
+
+Would like to put a new subsection for a CIBA as a supported flow and reference the CIBA spec for the AS and Client requirements 
+
+There are certification tests for FAPI1 CIBA which should work with FAPI2 but only using authorization code flow
+
+There are limitations with decoupled flow that redirect flow does not have. Should they both be on the same level?
+
+Cannot use redirect with multiple devices so CIBA is a legitimate flow that needs to be supported. Security issues will be discussed within the CIBA spec.
+
+
+There is support to address this in CIBA/implementation advice rather than the security profile
+
+
+633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
+----------------------------------------------------------
+#633
+
+Track Message signing implementations
+
+Would like to test interoperability with Conformance suite
+
+There are Cavaugh implementations but none have transitioned to the standard
+
+Need some implementations to move Message Signing to final
+
+AWS uses HTTP signatures but not with FAPI
+
+Might take another 1+ years for Message Signing to final which includes signed request/responses
+
+Some ecosystems prefer to adopt final specs
+
+Either remove HTTP signatures from Message Signing or try and encourage more implementations
+
+Would like to work out ambiguous parts of HTTP signatures spec
+
 686 - CIBA response parameters in PSD2 TPP use-cases
 ----------------------------------------------------------
-#686 
+#68
 
-Some ecosystems use CIBA to implement proprietary authorization APIs mainly in Nordics/Sweden
+Would like the ability to pass a startup token to TPP application in same device flow
 
-There is a new parameter required to initiate the CIBA flow. The authorization server needs to pass an parameter to the client application.
+Should not encourage CIBA for same device flow but provide some guidance : look at security BCP and security issues
 
-Some banks are already using non-standardized ways to pass the parameter 
+Using CIBA to do direct redirects from a client app that’s federated from the AS. Useful to standardize method.
 
-Need a standard way to pass the value to the client if possible
-
-CIBA is not intended for same device flow
-
-Sweden banks only allow fully decoupled flow when on the phone with the service provider
-
-Should this method be reviewed by Security Analysis? It would take great effort to prove.
-
-Need to propose a concrete attack to them.
-
-CIBA is final but this can be put into FAPI-CIBA with note regarding to use core FAPI when on same device or redirect flow.
-
-CIBA allows other parameters to be sent to the AS but AS does not send anything back to the client due to out of band assumption
-
-Is there benefit to standardizing a method to send parameters back to the client?
-
-Should center discussion around coupling vs decoupling and note that CIBA is not for coupling flow
-
-Maybe put guidance in Deployment Advice regarding app2app flows
-
-Main reason for using CIBA is to avoid redirecting users from app to app
-
-Bank apps never use redirect flow and CIBA is used in decoupled flow
-
-Main objective is to avoid bad UX caused by redirects 
-
-Find a redirect flow that would work better in this case
-
-More discussion needed
-
-
-674 - length of nonce tested in OP conformance tests
-----------------------------------------------------------
-#674 
-
-Remove normative text regarding state length
-
-Add note that state is not used for CSRF but may be used by clients for application state. State may be JWTs which may be large. 
-
-AS should handle large state values (at least 512) and not reject them without good reason.
-
-A use cases for JWT state - can be used by network edge components to direct request traffic
-
-Not specifying length makes conformance testing difficult
-
-There is pushback regarding testing of long state values
-
-Different ecosystems may have different length requirements, perhaps allow some customization of length?
-
+Put it in implementation advice
 
 
 AOB (Nat)
