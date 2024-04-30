@@ -168,7 +168,7 @@ Issues (Nat)
 * FedCM is working on a solution that provides display of recent IDPs instead of long list of IDPs
 * OSW Slides - https://tcslides.link/OSW24-FedCM101
 * Raise awareness so FAPI WG can provide comments so that it will work with open banking use cases
-Was a W3C community group but is now a fully chartered WG
+* Was a W3C community group but is now a fully chartered WG
 * Will try to open a create a formal liaison agreement with W3C so OIDF representation can attend the meetings
 * Gail is already working on some kind of liaison agreement with W3C regarding credential related work and DCP WG but may allow overlap
 * Nat to follow up with Mike/Gail on liaison with W3C
