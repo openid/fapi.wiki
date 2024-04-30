@@ -89,6 +89,8 @@ ISO/SC27
 * Met last week. 
 * Introduced OpenID Connect as PAS submission. 
 * Many of the participants actually did not know OpenID Connect, so having them as PAS was a good dissemination approach. We should repeat it with FAPI as well. 
+* Also in touch with ITUT about submitting specs
+
 
 ITU-T
 ----------
@@ -141,11 +143,13 @@ PRs (Nat)
 484 - Redirect vs decoupled recommendation for the same device use cases - first attempt.
 ---------------------------------------------------------------------------------------------------------
 * https://bitbucket.org/openid/fapi/pull-requests/484
-* Dave has provided some comments already. Please provide further comments. 
+* Dave has provided some comments already. 
+* Please provide further comments. 
 
 483 - reworking the text around length of the state parameter
 ---------------------------------------------------------------------------------------------------------
 * https://bitbucket.org/openid/fapi/pull-requests/483
+* Removed length limitation from state and added note regarding nonce length for interoperability
 * Please review, especially > Joseph
 
 
@@ -157,7 +161,17 @@ Issues (Nat)
 * https://bitbucket.org/openid/fapi/issues/689/fapi-fedcm
 
 * Nat to follow up with Gail/Mike to how liaison would work with W3C so that OIDF rep can participate in their meetings.
-
+* Nat to follow up with Gail/Mike to how liaison would work with W3C so that OIDF rep can participate in their meetings.
+* Redirect prototocols may be impacted due to new browser trends.
+* W3C is working on a new browser API for IDPs to provide identity information
+* Browsers will break OAuth 2 flows when they disable link decoration user tracking
+* FedCM is working on a solution that provides display of recent IDPs instead of long list of IDPs
+* OSW Slides - https://tcslides.link/OSW24-FedCM101
+* Raise awareness so FAPI WG can provide comments so that it will work with open banking use cases
+Was a W3C community group but is now a fully chartered WG
+* Will try to open a create a formal liaison agreement with W3C so OIDF representation can attend the meetings
+* Gail is already working on some kind of liaison agreement with W3C regarding credential related work and DCP WG but may allow overlap
+* Nat to follow up with Mike/Gail on liaison with W3C
 
 
 AOB (Nat)
