@@ -76,12 +76,18 @@ PRs (Dave)
 ================================
 486 "Clause 9" can't be right
 ----------------------------------
+PR #486
+
 Wrong pointer. It should be "11" instead of "9". 
+
+Attempting to align document to ISO format detracts from readability.
 
 Nat asked to use "clause" instead of "section" but Brian pointed out that there are many occurrences of "section" that is put by XML2RFC tooling and he has aligned to it. Nat withdrew the objection. During the call, Joseph approved it and the PR was merged. 
 
 487 Grant Management isn't sufficiently mature nor are its future prospects certain enough to be making such a recommendation in a final OIDF specification
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
+PR #487
+
 Brian pointed out that recommending/referring to Grant Management, whose maturity level and progress activity are low, is inappropriate and suggested removing the bullet that mentions Grant Management and the reference from the Informative Reference section. 
 
 Joseph argued that giving more prominence to Grant Management will likely encourage implementations, thereby accelerating the development of the spec. 
@@ -90,12 +96,31 @@ Nat suggested adding grant management to the list of FAPI 2.0 Framework bullet p
 
 Brian argued against it, saying that mentioning grant management in the final specs would put undue pressure on vendors to implement it. He also wanted RAR to remain there. 
 
+Make it less authoritative (remove “is recommended” wording).
+
+Nat suggested to move GM to the Introduction and remove the 4 bullets and the sentence, but it would remove RAR also.
+
+Brian would like to remove references to outdated/unused drafts and move them to the implementer guidance document. FAPI 2 implementers guidance document is not available yet.
+
+Only  FAPI 1 version is available which hasn’t been updated in a long time. 
+
+https://bitbucket.org/openid/fapi/src/master/Financial_API_Implementation_And_Deployment_Advice.md
+
+Dave once suggested to begin work on Implementation guidance after the security profile is finished but Brian has doubts that this document will be finalized.
+
 Dima pointed out that just a single spec cannot build the ecosystem, but ecosystems need a collection of specs, and guidance like this is valuable. 
 
 The idea of creating a living document like “FAPI Framework Overview” and moving the paragraph there was suggested by Riffat. 
 
+The spec should only be about the spec itself and avoid concerns of the overall framework.
+
+Dima suggested quickly creating a document about the wider context that can be “softly” referenced so SP can be finalized and the other document can be worked on.
+
+
 Brian wanted this PR to be just merged and rest of the discussion to be continued but it did not achieve consensus. 
 
 Nat asked Brian if he has created an associated issue and the answer was no. It was agreed to create an issue and continue the discussion on it and on the list. 
+
+Nat will create an issue for creating “FAPI Framework Overview” document.
 
 The meeting adjourned at 15:02.
