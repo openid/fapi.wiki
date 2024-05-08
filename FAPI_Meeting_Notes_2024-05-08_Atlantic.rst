@@ -14,7 +14,7 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees:
+* Attendees: Robert Gallagher, nat Sakimura, Hide, Peter Wallach, Takahiko Kawasaki, Rifaat Shekh-Yusef, Brian Camopbell, Bjorn Hjelm, Kosuke Koiwai, Peter Stanley, Mark Andrus, Justin Richer, Joseph Heenan, Dave Tonge
 * Regrets: Mike Leszcz
 
 Adoption of agenda (Nat)
@@ -29,6 +29,8 @@ Events (Mike L.)
 * EIC June 4-7 in Berlin
 * OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW.
 * OIDF calendar on website is current: https://openid.net/calendar/
+* OAuth WG - Interim. Slides and recordings available. Next week, OAuth 2.1. 
+* FIDO Alliance will have the seminar and plenary on the week of May 20, so plenty of identity people will be around Osaka, Japan in that week.
 
 External Orgs & Liaisons (Mike L.)
 ======================================
@@ -43,9 +45,9 @@ UAE
 
 India
 ------------
-* Unique Identification Authority of India – Joseph and Kristina had a follow-up call last week to take a deeper dive into OID specs. Joseph to make an introduction to OWF.
+* Unique Identification Authority of India – Joseph and Kristina had a follow-up call last week to take a deeper dive into OpenID specs. Joseph to make an introduction to OWF.
 
-Issues
+Issues (Dave)
 =========================
 #691: General (Review title)
 ---------------------------------
@@ -56,6 +58,8 @@ Issues
 
 #690: 5.1.1. Introduction recommends Grant Management but the maturity level of the document makes it inappropriate to recommend it in the FIANL specification
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Move the 2nd and 3rd paragraph (bullet list) to a new document. 
+Dave to make a PR to 
 
 #685: Use of TLS 1.2 Ciphers (Ralph)
 --------------------------------------------
