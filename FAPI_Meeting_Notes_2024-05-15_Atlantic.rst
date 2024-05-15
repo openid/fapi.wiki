@@ -14,12 +14,12 @@ The meeting was called to order at 14:05 UTC.
 
 Roll Call (Nat)
 =====================
-* Attendees: Robert Gallagher, Nat Sakimura, Peter Wallach, Kosuke Koiwai, Lukasz Jaromin, Daniel Fett, Mike Leszcz, Riffaat Shekh-Yusef, Marko Milch, Chris Wood, Dave Tonge, Joseph Heenan, Hideki Ikeda, Bjorn Hjelm, Mark Andrus, Brian Campbel
+* Attendees: Robert Gallagher, Nat Sakimura, Peter Wallach, Kosuke Koiwai, Lukasz Jaromin, Daniel Fett, Mike Leszcz, Riffaat Shekh-Yusef, Marko Milch, Chris Wood, Dave Tonge, Joseph Heenan, Hideki Ikeda, Bjorn Hjelm, Mark Andrus, Brian Campbel, Domingos Creado< Ralph Bragg,  Marko Milich
 * Regrets:
 
 Adoption of agenda (Nat)
 =========================
-* 
+* The default agenda adopted. 
 
 
 Events (Mike L.)
@@ -27,7 +27,7 @@ Events (Mike L.)
 * Identiverse May 28-31 in Las Vegas – OIDF is planning to have breakout room if the WG is interested in meeting
 * FAPI WG is confirmed for F2F meeting on Wednesday, May 29, 2024 7-8am PT in Bluethorn 8 on the same level as the expo floor. Mike Leszcz sent a message to the FAPI mail list last week requesting those that plan to attend in person respond to that message. Mike will send a reminder this week. Virtual participants will use the standard FAPI WG Zoom session.
 * EIC June 4-7 in Berlin. OIDF Workshop on June 4. 
-* Open Banking Expo Canada: 
+* Open Banking Expo Canada: June 11th: https://www.openbankingexpo.com/canada/
 * OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW.
 * OIDF calendar on website is current: https://openid.net/calendar/
 * OAuth WG - Interim. Slides and recordings available. FedCM, OAuth 2.1 already covered. Next week: Attestation-based OAuth Client, June 4: PICA, June 11: Token revocation, Token status list, etc. 
@@ -54,33 +54,39 @@ CFPB
 
 
 
-Issues (Dave)
-=========================
-#691: General (Review title)
----------------------------------
-
-#681: See Clause 9 for normative references in Clause 2 wrong
-------------------------------------------------------------------
-
-
-#690: 5.1.1. Introduction recommends Grant Management but the maturity level of the document makes it inappropriate to recommend it in the FIANL specification
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Move the 2nd and 3rd paragraph (bullet list) to a new document. 
-Dave to make a PR to 
-
-#685: Use of TLS 1.2 Ciphers (Ralph)
---------------------------------------------
-
-#677: (Review Title) in the section headings
-----------------------------------------------------
-
-#656: Create terms and definitions as well as the abbreviations for the attacker model document
----------------------------------------------------------------------------------------------------
-
-
-
 PRs (Dave)
+=========================
+#496: remove grant management and other non final specs
+---------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/496
+
+497 - editorial: attempt to improve readability for clock skew clause
+------------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/497
+
+495 - editorial content for the MTLS ecosystem section
+------------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/495
+
+494 - issue-694 readability of refresh token rotation clause
+------------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/494
+
+493 - typ in request objects
+------------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/493
+
+
+Issues (Dave)
 ================================
+692 - CAA records
+------------------
+* https://bitbucket.org/openid/fapi/issues/692/caa-records
+* It is hard to test and so we will not make it normaitve. 
+
+685 - Use of TLS 1.2 Ciphers
+----------------------------------
+* https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
 
 
 AOB
