@@ -99,10 +99,10 @@ PRs (Dave)
 - https://bitbucket.org/openid/fapi/pull-requests/497
 - Attempts to clarify language around clock skew and when authorization servers must/should/may accept tokens in the future
 - Defines 3 scenarios: 
+
   - Must accept up to 10s in future
   - May accept between 10-60s in future
   - Should reject after 60s in future
-
 
 - Applies to both iat and nbf claims
 - Need to provide rationale for implementers or accepting 10-60s
@@ -152,7 +152,7 @@ Issues (Dave)
 - https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
 - Agreement current clause allows for a wider set of cipher suites for endpoints used by web browsers
 - Discussion around some banks supporting legacy ciphers for compliance reasons
-- Proposal to add a line to the FAPI 1 vs FAPI 2 differences table to clarify Fapi 2 is more permissive in this area
+- Proposal to add a line to the FAPI 1 vs FAPI 2 differences table to clarify FAPI 2 is more permissive in this area
 - Restriction are for non-browser endpoints
 - Text from FAPI 1
 
