@@ -157,7 +157,6 @@ Issues (Dave)
 - Text from FAPI 1
 
   - .. sourcecode:: text
-
     For the authorization_endpoint, the authorization server MAY allow additional cipher suites that 
     are permitted by the latest version of BCP195, if necessary to allow sufficient interoperability 
     with users' web browsers or are required by local regulations. NOTE: Permitted cipher suites are 
