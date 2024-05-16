@@ -27,18 +27,21 @@ Events (Mike L.)
 * Identiverse May 28-31 in Las Vegas – OIDF is planning to have breakout room if the WG is interested in meeting
 * FAPI WG is confirmed for F2F meeting on Wednesday, May 29, 2024 7-8am PT in Bluethorn 8 on the same level as the expo floor. Mike Leszcz sent a message to the FAPI mail list last week requesting those that plan to attend in person respond to that message. Mike will send a reminder this week. Virtual participants will use the standard FAPI WG Zoom session.
 * EIC June 4-7 in Berlin. OIDF Workshop on June 4. 
-* Open Banking Expo Canada: June 11th: https://www.openbankingexpo.com/canada/
-* OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW.
+* Open Banking Expo Canada: June 11th: https://www.openbankingexpo.com/canada/. OIDF doesn't currently have anyone attending but that may change
+* OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW. Location yet to be determined. 
 * OIDF calendar on website is current: https://openid.net/calendar/
-* OAuth WG - Interim. Slides and recordings available. FedCM, OAuth 2.1 already covered. Next week: Attestation-based OAuth Client, June 4: PICA, June 11: Token revocation, Token status list, etc. 
+* OAuth WG - Interim. Slides and recordings available. FedCM, OAuth 2.1 already covered. 
+  * Next week: Attestation-based OAuth Client, 
+  * June 4: PICA, 
+  * June 11: Token revocation, Token status list, etc. 
 * FIDO Alliance will have the seminar and plenary on the week of May 20, so plenty of identity people will be around Osaka, Japan in that week.
 
 External Orgs & Liaisons (Mike L.)
 ======================================
 Brazil
 ---------------------------------------------
-* OFBR -- continued high volume of FAPI re-certification requests to meet central bank mandates/milestones. Certification team is doing an excellent job in managing the increased volume.
-* OPIN – Requested to keep the old profile for next few months. Domingos leading efforts. 
+* OFBR - Continuing to process Fapi recertification requests for Open Finance Brazil ecosystem.
+* OPIN – Open Insurance Brazil requested keeping old FA profile available alongside new Fapi profile for a few months, expected to take 2-3 weeks to implement. Domingos leading efforts. 
 
 UAE
 ---------------------------------------------
@@ -46,31 +49,51 @@ UAE
 
 Chile
 ----------
-* Call with Chilean Regulators. 
+* Follow up call with Chilean regulator to address open Fapi questions including Fapi 2 final availability. 
 
 CFPB
 ----------
-* Open Banking Rule Making in the US. OIDF is creating an open letter
+* Open Banking Rule Making in the US. OIDF putting together open letter to CFPB director to clarify points made in recent remarks. 
 
+Fapi 2 Status Update
+========================
+- Still processing last call working group comments, on track for Fapi 2 to be final by end of August 
 
 
 PRs (Dave)
 =========================
 #496: remove grant management and other non final specs
 ---------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/496
+- https://bitbucket.org/openid/fapi/pull-requests/496
+- Removes specific references to some additional documents and simplifies intro
+- Adds sentence referencing Oidf publishing additional Fapi 2 framework docs that build on the profile
+- Moves some clauses to a Fapi 2 implementation advice document
+- Leaves in reference to PAR (Pushed Authorization Requests) as it's a final spec
+
 
 497 - editorial: attempt to improve readability for clock skew clause
 ------------------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/497
+- https://bitbucket.org/openid/fapi/pull-requests/497
+- Attempts to clarify language around clock skew and when authorization servers must/should/may accept tokens in the future
+- Defines 3 scenarios: 
+  - Must accept up to 10s in future
+  - May accept between 10-60s in future
+  - Should reject after 60s in future
+
 
 495 - editorial content for the MTLS ecosystem section
 ------------------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/495
+- https://bitbucket.org/openid/fapi/pull-requests/495
+- Tries to make mutual TLS ecosystems section more understandable 
+- Explicitly calls out private key JWT assertions or DPoP proofs enabling mTLS connections
+- Removes some rationale text about easing integration, security and interoperability concerns
+
 
 494 - issue-694 readability of refresh token rotation clause
 ------------------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/494
+- https://bitbucket.org/openid/fapi/pull-requests/494
+- Clarifies language around refresh token rotation and resubmission of token requests
+- Puts an example directly in the normative clause
 
 493 - typ in request objects
 ------------------------------------------------------------------------
@@ -81,15 +104,29 @@ Issues (Dave)
 ================================
 692 - CAA records
 ------------------
-* https://bitbucket.org/openid/fapi/issues/692/caa-records
-* It is hard to test and so we will not make it normaitve. 
+- https://bitbucket.org/openid/fapi/issues/692/caa-records
+- It is hard to test and so we will not make it normaitve. 
+- Consensus to leave current text as-is recommending but not requiring CAA records, as requiring them would be outside the scope of FAPI
+
 
 685 - Use of TLS 1.2 Ciphers
 ----------------------------------
-* https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
+- https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
+- Agreement current clause allows for a wider set of cipher suites for endpoints used by web browsers
+- Discussion around some banks supporting legacy ciphers for compliance reasons
+- Proposal to add a line to the Fapi 1 vs Fapi 2 differences table to clarify Fapi 2 is more permissive in this area
 
+684 Request Objects and `typ` Header (PR 493)
+-----------------------------------------------
+- #684
+- https://bitbucket.org/openid/fapi/pull-requests/493
+- Causing interoperability issues in some ecosystems 
+- Fapi language is unclear, implying `typ` header can be used but may not be accepted by existing deployments
+- PR from Philipp to clarify clients should send the header and servers need to accept it
+- Discussion around mandating this and potential for disruption if done too quickly, need to consider messaging and scheduling
 
 AOB
 ===========
+- No other business raised
 
-The meeting adjourned at 15:__.
+The meeting adjourned at 15:02.
