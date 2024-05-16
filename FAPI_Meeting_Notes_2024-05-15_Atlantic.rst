@@ -24,16 +24,32 @@ Adoption of agenda (Nat)
 
 Events (Mike L.)
 ======================
-* Identiverse May 28-31 in Las Vegas – OIDF is planning to have breakout room if the WG is interested in meeting
+Identiverse
+---------------
+* May 28-31 in Las Vegas – OIDF is planning to have breakout room if the WG is interested in meeting
 * FAPI WG is confirmed for F2F meeting on Wednesday, May 29, 2024 7-8am PT in Bluethorn 8 on the same level as the expo floor. Mike Leszcz sent a message to the FAPI mail list last week requesting those that plan to attend in person respond to that message. Mike will send a reminder this week. Virtual participants will use the standard FAPI WG Zoom session.
-* EIC June 4-7 in Berlin. OIDF Workshop on June 4. 
-* Open Banking Expo Canada: June 11th: https://www.openbankingexpo.com/canada/. OIDF doesn't currently have anyone attending but that may change
+
+EIC
+-------
+* June 4-7 in Berlin. OIDF Workshop on June 4. 
+
+Open Banking Expo Canada
+------------------------------
+* June 11th: https://www.openbankingexpo.com/canada/. OIDF doesn't currently have anyone attending but that may change
+
+OIDF Workshop Fall
+---------------------
 * OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW. Location yet to be determined. 
-* OIDF calendar on website is current: https://openid.net/calendar/
-* OAuth WG - Interim. Slides and recordings available. FedCM, OAuth 2.1 already covered. 
+
+OAuth WG Interim
+-------------------
+* Interim. Slides and recordings available. FedCM, OAuth 2.1 already covered. 
   * Next week: Attestation-based OAuth Client, 
   * June 4: PICA, 
   * June 11: Token revocation, Token status list, etc. 
+
+FIDO Alliance OSAKA
+-----------------------
 * FIDO Alliance will have the seminar and plenary on the week of May 20, so plenty of identity people will be around Osaka, Japan in that week.
 
 External Orgs & Liaisons (Mike L.)
