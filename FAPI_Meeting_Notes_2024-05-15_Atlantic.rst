@@ -56,8 +56,8 @@ External Orgs & Liaisons (Mike L.)
 ======================================
 Brazil
 ---------------------------------------------
-* OFBR - Continuing to process Fapi recertification requests for Open Finance Brazil ecosystem.
-* OPIN – Open Insurance Brazil requested keeping old FA profile available alongside new Fapi profile for a few months, expected to take 2-3 weeks to implement. Domingos leading efforts. 
+* OFBR - Continuing to process FAPI recertification requests for Open Finance Brazil ecosystem.
+* OPIN – Open Insurance Brazil requested keeping old FAPI profile available alongside new FAPI profile for a few months, expected to take 2-3 weeks to implement. Domingos leading efforts. 
 
 UAE
 ---------------------------------------------
@@ -69,7 +69,8 @@ Chile
 
 CFPB
 ----------
-* Open Banking Rule Making in the US. OIDF putting together open letter to CFPB director to clarify points made in recent remarks. 
+* Open Banking Rule Making in the US. OIDF putting together open letter to CFPB director to clarify points made in recent remarks at FDX Summit. 
+* Will share with Board of Directors for feedback before publishing the letter to the OIDF website
 
 FAPI 2 Status Update
 ========================
@@ -85,6 +86,12 @@ PRs (Dave)
 - Adds sentence referencing Oidf publishing additional FAPI 2 framework docs that build on the profile
 - Moves some clauses to a FAPI 2 implementation advice document
 - Leaves in reference to PAR (Pushed Authorization Requests) as it's a final spec
+- FAPI CIBA, and Message Signing are mentioned in notes and aren’t normative
+
+  - Update links to use openid.bitbucket.io files (Joseph will create issue)
+
+- FAPI1 security analysis is referenced but not FAPI2 analysis. Joseph will create issue.
+- OAuth security topics is close to final
 
 
 497 - editorial: attempt to improve readability for clock skew clause
@@ -97,23 +104,37 @@ PRs (Dave)
   - Should reject after 60s in future
 
 
+- Applies to both iat and nbf claims
+- Need to provide rationale for implementers or accepting 10-60s
+- Mostly for interoperability reasons
+
+
 495 - editorial content for the MTLS ecosystem section
 ------------------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/pull-requests/495
 - Tries to make mutual TLS ecosystems section more understandable 
 - Explicitly calls out private key JWT assertions or DPoP proofs enabling mTLS connections
 - Removes some rationale text about easing integration, security and interoperability concerns
+- Awaiting feedback from Ralph, Dima
+
 
 
 494 - issue-694 readability of refresh token rotation clause
 ------------------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/pull-requests/494
+- Related to #694 - Refresh token clause readability
 - Clarifies language around refresh token rotation and resubmission of token requests
 - Puts an example directly in the normative clause
 
 493 - typ in request objects
 ------------------------------------------------------------------------
 * https://bitbucket.org/openid/fapi/pull-requests/493
+* Related to #684 
+* Causing interoperability issues in some ecosystems
+* FAPI language is unclear, implying typ header can be used but may not be accepted by existing deployments
+* PR from Filip to clarify clients should send the header and servers need to accept it
+* Discussion around mandating this and potential for disruption if done too quickly, need to consider messaging and scheduling
+
 
 
 Issues (Dave)
@@ -121,6 +142,7 @@ Issues (Dave)
 692 - CAA records
 ------------------
 - https://bitbucket.org/openid/fapi/issues/692/caa-records
+- Provide hints to implementers to mitigate impersonated domain validated certificates
 - It is hard to test and so we will not make it normaitve. 
 - Consensus to leave current text as-is recommending but not requiring CAA records, as requiring them would be outside the scope of FAPI
 
@@ -131,15 +153,15 @@ Issues (Dave)
 - Agreement current clause allows for a wider set of cipher suites for endpoints used by web browsers
 - Discussion around some banks supporting legacy ciphers for compliance reasons
 - Proposal to add a line to the FAPI 1 vs FAPI 2 differences table to clarify Fapi 2 is more permissive in this area
+- Restriction are for non-browser endpoints
+- Text from FAPI 1
 
-684 Request Objects and `typ` Header (PR 493)
------------------------------------------------
-- #684
-- https://bitbucket.org/openid/fapi/pull-requests/493
-- Causing interoperability issues in some ecosystems 
-- FAPI language is unclear, implying `typ` header can be used but may not be accepted by existing deployments
-- PR from Philipp to clarify clients should send the header and servers need to accept it
-- Discussion around mandating this and potential for disruption if done too quickly, need to consider messaging and scheduling
+- 
+.. sourcecode:: text
+
+    For the authorization_endpoint, the authorization server MAY allow additional cipher suites that are permitted by the latest version of BCP195, if necessary to allow sufficient interoperability with users' web browsers or are required by local regulations. NOTE: Permitted cipher suites are those that BCP195 does not explicity say MUST NOT use.
+
+
 
 AOB
 ===========
