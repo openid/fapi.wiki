@@ -65,15 +65,15 @@ UAE
 
 Chile
 ----------
-* Follow up call with Chilean regulator to address open Fapi questions including Fapi 2 final availability. 
+* Follow up call with Chilean regulator to address open FAPI questions including FAPI 2 final availability. 
 
 CFPB
 ----------
 * Open Banking Rule Making in the US. OIDF putting together open letter to CFPB director to clarify points made in recent remarks. 
 
-Fapi 2 Status Update
+FAPI 2 Status Update
 ========================
-- Still processing last call working group comments, on track for Fapi 2 to be final by end of August 
+- Still processing last call working group comments, on track for FAPI 2 to be final by end of August 
 
 
 PRs (Dave)
@@ -82,8 +82,8 @@ PRs (Dave)
 ---------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/pull-requests/496
 - Removes specific references to some additional documents and simplifies intro
-- Adds sentence referencing Oidf publishing additional Fapi 2 framework docs that build on the profile
-- Moves some clauses to a Fapi 2 implementation advice document
+- Adds sentence referencing Oidf publishing additional FAPI 2 framework docs that build on the profile
+- Moves some clauses to a FAPI 2 implementation advice document
 - Leaves in reference to PAR (Pushed Authorization Requests) as it's a final spec
 
 
@@ -130,14 +130,14 @@ Issues (Dave)
 - https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers
 - Agreement current clause allows for a wider set of cipher suites for endpoints used by web browsers
 - Discussion around some banks supporting legacy ciphers for compliance reasons
-- Proposal to add a line to the Fapi 1 vs Fapi 2 differences table to clarify Fapi 2 is more permissive in this area
+- Proposal to add a line to the FAPI 1 vs FAPI 2 differences table to clarify Fapi 2 is more permissive in this area
 
 684 Request Objects and `typ` Header (PR 493)
 -----------------------------------------------
 - #684
 - https://bitbucket.org/openid/fapi/pull-requests/493
 - Causing interoperability issues in some ecosystems 
-- Fapi language is unclear, implying `typ` header can be used but may not be accepted by existing deployments
+- FAPI language is unclear, implying `typ` header can be used but may not be accepted by existing deployments
 - PR from Philipp to clarify clients should send the header and servers need to accept it
 - Discussion around mandating this and potential for disruption if done too quickly, need to consider messaging and scheduling
 
