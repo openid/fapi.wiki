@@ -32,6 +32,8 @@ Identiverse
 EIC
 -------
 * June 4-7 in Berlin. OIDF Workshop on June 4. 
+* https://www.kuppingercole.com/events/eic2024/agenda with SIDI HUB Workshop following.
+
 
 Open Banking Expo Canada
 ------------------------------
@@ -48,9 +50,6 @@ OAuth WG Interim
   * June 4: PICA, 
   * June 11: Token revocation, Token status list, etc. 
 
-FIDO Alliance OSAKA
------------------------
-* FIDO Alliance will have the seminar and plenary on the week of May 20, so plenty of identity people will be around Osaka, Japan in that week.
 
 External Orgs & Liaisons (Mike L.)
 ======================================
@@ -67,14 +66,6 @@ Chile
 ----------
 * Follow up call with Chilean regulator to address open FAPI questions including FAPI 2 final availability. 
 
-CFPB
-----------
-* Open Banking Rule Making in the US. OIDF putting together open letter to CFPB director to clarify points made in recent remarks at FDX Summit. 
-* Will share with Board of Directors for feedback before publishing the letter to the OIDF website
-
-FAPI 2 Status Update
-========================
-- Still processing last call working group comments, on track for FAPI 2 to be final by end of August 
 
 
 PRs (Dave)
@@ -82,16 +73,9 @@ PRs (Dave)
 #496: remove grant management and other non final specs
 ---------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/pull-requests/496
-- Removes specific references to some additional documents and simplifies intro
-- Adds sentence referencing Oidf publishing additional FAPI 2 framework docs that build on the profile
-- Moves some clauses to a FAPI 2 implementation advice document
-- Leaves in reference to PAR (Pushed Authorization Requests) as it's a final spec
-- FAPI CIBA, and Message Signing are mentioned in notes and aren’t normative
+- Clarify that it is a OAuth 2 profile and to reference the Security BCP but without saying  or implying that we implement all of it
+- Dave will update text
 
-  - Update links to use openid.bitbucket.io files (Joseph will create issue)
-
-- FAPI1 security analysis is referenced but not FAPI2 analysis. Joseph will create issue.
-- OAuth security topics is close to final
 
 
 497 - editorial: attempt to improve readability for clock skew clause
@@ -107,15 +91,24 @@ PRs (Dave)
 - Applies to both iat and nbf claims
 - Need to provide rationale for implementers or accepting 10-60s
 - Mostly for interoperability reasons
+- Make suggestion for adjusting limits based on environment/ecosystem
+- Putting into normative text is for making conformance tests to ensure interoperability
+- Some ecosystem regulations require compliance to FAPI so we need to provide certification
+- Could also remove the 10-60s text and explain in informative language rather than normative
+10s clock skew solves most interop problems but not all
+- Libraries that have higher default clock skew tolerances don’t see clock skew problems
+- WG is most comfortable with high limit of 60s
+- Dave will reword with note regarding interoperability
+- Timestamps help in non-repudiation qualities in Message Signing, DPoP proofs
+- Check with security analysis team if not having higher limit will pose security issue
 
 
 495 - editorial content for the MTLS ecosystem section
 ------------------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/pull-requests/495
-- Tries to make mutual TLS ecosystems section more understandable 
-- Explicitly calls out private key JWT assertions or DPoP proofs enabling mTLS connections
-- Removes some rationale text about easing integration, security and interoperability concerns
-- Awaiting feedback from Ralph, Dima
+- Dima made suggestions in issue
+- Dave will update
+
 
 
 
@@ -124,28 +117,12 @@ PRs (Dave)
 - https://bitbucket.org/openid/fapi/pull-requests/494
 - Related to #694 - Refresh token clause readability
 - Clarifies language around refresh token rotation and resubmission of token requests
+- Refer to note to clarify but will it will contain normative language which isn’t best practice
 - Puts an example directly in the normative clause
-
-493 - typ in request objects
-------------------------------------------------------------------------
-* https://bitbucket.org/openid/fapi/pull-requests/493
-* Related to #684 
-* Causing interoperability issues in some ecosystems
-* FAPI language is unclear, implying typ header can be used but may not be accepted by existing deployments
-* PR from Filip to clarify clients should send the header and servers need to accept it
-* Discussion around mandating this and potential for disruption if done too quickly, need to consider messaging and scheduling
-
 
 
 Issues (Dave)
 ================================
-692 - CAA records
-------------------
-- https://bitbucket.org/openid/fapi/issues/692/caa-records
-- Provide hints to implementers to mitigate impersonated domain validated certificates
-- It is hard to test and so we will not make it normaitve. 
-- Consensus to leave current text as-is recommending but not requiring CAA records, as requiring them would be outside the scope of FAPI
-
 
 685 - Use of TLS 1.2 Ciphers
 ----------------------------------
@@ -163,6 +140,15 @@ Issues (Dave)
     with users' web browsers or are required by local regulations. NOTE: Permitted cipher suites are 
     those that BCP195 does not explicity say MUST NOT use.
 
+- Latest BCP no longer recommends 2 of the suggested ciphers in FAPI2
+- Ciphers are mentioned in FAPI2 to bring attention to them as BCP is huge and mentioning them allows for conformance tests to be developed
+- Suggested to remove ciphers list and reference the BCP with specific attention to the ciphers
+- If BCP changes, we should allow grace period but not in spec itself
+- BCP also change minimum key sizes mentioned in  appendix A 
+
+  - 2048 for RSA
+
+- JWS already requires 2048
 
 
 AOB
