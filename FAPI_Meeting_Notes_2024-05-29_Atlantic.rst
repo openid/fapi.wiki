@@ -95,7 +95,7 @@ PRs (Dave)
 - Putting into normative text is for making conformance tests to ensure interoperability
 - Some ecosystem regulations require compliance to FAPI so we need to provide certification
 - Could also remove the 10-60s text and explain in informative language rather than normative
-10s clock skew solves most interop problems but not all
+- 10s clock skew solves most interop problems but not all
 - Libraries that have higher default clock skew tolerances don’t see clock skew problems
 - WG is most comfortable with high limit of 60s
 - Dave will reword with note regarding interoperability
