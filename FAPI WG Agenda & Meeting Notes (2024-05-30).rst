@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees:  Dima, Mark and Anoop 
 * Regrets:  Nat
 
 Events Update
@@ -50,17 +50,25 @@ Issues & PRs
 Issue 685 - TLS 1.2 Cipher
 ------------------------
 https://bitbucket.org/openid/fapi/issues/685/use-of-tls-12-ciphers 
+Ciphers may get un-recommended. FAPI to remove referring to cipher in general in spec.
+Mark Will review and provide feedback. 
 
 PR #496: remove grant management and other non final specs
-------------------------
+----------------------------------------------------------
  https://bitbucket.org/openid/fapi/pull-requests/496 
 
-Clarify that it is a OAuth 2 profile and to reference the Security BCP but without saying or implying that we implement all of it
-Dave will update text
+Grant Management will be taken out from security profile.
 
+PR #497 - editorial: attempt to improve readability for clock skew clause
+--------------------------------------------
+
+https://bitbucket.org/openid/fapi/pull-requests/497
+Mark will review this and assess any impact to ecosystem . 
+
+ 
 Misc 
 =========== 
-Anoop Vacation - June 6th to June 22nd
+ 
 
 ==============================
 Next call will be an Pacific Call. 
