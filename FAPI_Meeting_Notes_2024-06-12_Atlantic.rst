@@ -112,7 +112,7 @@ PRs (Dave)
 - FAPI1 will adopt sames changes as PR #500
 - Nat proposed moving FAPI1 to 1.1 but staying as an errata will allow changes to apply to FAPI 1 1.0
 
-  - WG favors FAPI1 to stay as an errata
+  - WG prefers FAPI1 to stay as an errata
 
 - Suite does not support TLS 1.3 and EC keys may not be popular
 - May only be a problem for RPs
