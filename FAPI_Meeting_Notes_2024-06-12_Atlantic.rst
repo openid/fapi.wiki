@@ -111,7 +111,9 @@ PRs (Dave)
 - FAPI endpoints are exposed externally
 - FAPI1 will adopt sames changes as PR #500
 - Nat proposed moving FAPI1 to 1.1 but staying as an errata will allow changes to apply to FAPI 1 1.0
-- Nat will consult with process documentation for feasibility
+
+  - WG favors FAPI1 to stay as an errata
+
 - Suite does not support TLS 1.3 and EC keys may not be popular
 - May only be a problem for RPs
 - Need to inform ecosystems of changes
