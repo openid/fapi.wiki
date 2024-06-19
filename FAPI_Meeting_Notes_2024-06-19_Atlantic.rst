@@ -48,80 +48,40 @@ PRs (Dave)
 * Lukasz is going to look at the diff. 
 * Dave will reach out to Ralph and Lukasz offline to try to come to an acceptable language. 
 
+502 - access token privilege restriction
+----------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/502
+* This one tries to fix one of the diffs between FAPI2 and OAuth Security Best Practices. 
 
+503 - client impersonation
+------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/503/diff
+* Just stating "influencing" is problematic from the PoV of the Federation spec. 
+* We need to add some qualifiers regarding the mix-up with the end-user subject identifier. 
 
+504 - initial attempt at CORS wording
+----------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/504/diff
+* Security BCP is only talking about the authorisation endpoint so the PR should not over-reach to other endpoints. 
 
 Issues (Dave)
 ================================
-
-698 - Vulnerability in TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
-------------------------------------------------
-# 698 
-
-BCP 195 has been updated to drop usage of 2 ciphers mentioned in FAPI 1 and 2
-
-RSA TLS keys will not work anymore because there are no approved ciphers for them
-
-Only applies to endpoint to endpoint TLS. FAPI allows exceptions for browser communications.
-
-Propose to reference BCP 195 for approved ciphers
-
-Removal of FAPI1 ID2 tests will start beginning of December
-
-Notifications have been sent in FAPI mailing list and has been made clear in the certification suite
-
-
 699 - FAPI 2 vs. Security BCP Gap Analysis
-------------------------------------------------
-Latest BCP (-29) has some discrepancies with FAPI2
+-----------------------------------------------
+* #699
 
-* Access token privilege restriction
+End-to-end TLS recommendation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* It was pointed out that it is not realistic to demand it in the current environment. 
+* It is not testable, either. 
 
-  * should be restricted to minimum required
-
-* Client ID
-
-  * Under certain conditions, RS can mistake an access token for client in a client credentials grant for one issued to an end user
-  * Ecosystems may not encounter such conditions
-
-* TLS requirements
-
-  * Recommended to use end-to-end TLS
-  * Authorization responses MUST NOT be transmitted over unencrypted network connections.
-  * Authorization servers MUST NOT allow redirect URIs that use the http scheme except for native clients that use Loopback Interface Redirection. (NOT explicitly mentioned in FAPI2)
-
-* In-Browser communication
-
-  * If the authorization response is sent with in-browser communication techniques like postMessage WHATWG.postmessage_api instead of HTTP redirects, both the initiator and receiver of the in-browser message MUST be strictly verified as described in Section 4.17.
-  * Post message not used with FAPI 2
-  * Adding this to FAPI2 will need extra text for context due to uncommon use case
-
-* Cross-Origin Resource Sharing
-
-  * List requirements for browser based clients which are out of scope for FAPI2
-
-Add text in FAPI2 for easy ones and reference BCP for others
-
-* Client ID
-
-  * Client credential grant not used by FAPI2
-
-* Browser communications
-
-  * Explicitly mention in browser communication is not used by FAPI2
-
-Clarify assumptions  for FAPI2
-
-Dave will make separate PR for each issue mentioned.
-
-BCP is living document and the intent is to keep up with the BCP where possible.
-
-Make it clear implementers should keep up with it
-
-
+In-Browser communication
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Different views expressed whether to restrict or not. 
+* Perhaps a security consideration that defers to the Security BCP? 
 
 AOB
 ===========
 - No other business raised
 
-The meeting adjourned at 15:02.
+The meeting adjourned at 15:01.
