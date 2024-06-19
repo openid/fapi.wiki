@@ -24,104 +24,29 @@ Adoption of agenda (Nat)
 
 Events (Mike L.)
 ======================
-
-IIW Workshop
------------------------
-OIDF will host workshop prior to IIW, Monday Oct 28, 2024 at Cisco
-There will be room and time availability in the morning and afternoon for WG meetings.
-
-OIDF Calendar
------------------------
-https://openid.net/calendar/
-
-
+* None
 
 External Orgs & Liaisons (Mike L.)
 ======================================
-Brazil
------------------------
-* OPIN
-  
-  * Domingoes has updated OPIN tests to reflect the simpler profiles 
-  * OPIN is moving towards adopting a single FAPI1 profile same as OpenFinance Braziil
-  * Both sets of tests are available now through September. Old profiles will sunset beginning of October.
-
-UAE
------------------------
-Received updated UAE FAPI spec
-
-Domingoes has evaluated the spec and we’re currently evaluating the effort and cost for implementation
-
-26 Banks will certify but uncertain about number of RPs
-
-Chile
------------------------
-Regulator ask for clarification regarding some FAPI questions
-
-Joseph is following up
-
-ETA to adoption is 12 - 18 months
-
-CFPB
------------------------
-OIDF published an open letter - https://openid.net/letter-cfpb-open-banking/
-
-Received some feedback 
-
-Last week per 1033 appendix A, CFPB has published a process for how to apply for recognition as a Standard setter
-
-OIDF is consulting with with others to navigate requirements as well as Linda Jeng who wrote the Dodd Frank regulation which created the CFPB
-
-Canada
------------------------
-Mark Haines has analyzed Canadian Consumer Driven Banking Security Workgroup session notes.
-
-There was no direct mention of OIDF or FAPI.
-
-Canadian Consumer Driven Banking Security Working Group session notes: https://www.canada.ca/en/department-finance/programs/financial-sector-policy/open-banking-implementation.html
-
-Attempting to schedule a meeting with banking leads
-
-
+* None
 
 PRs (Dave)
 =========================
 500 - Remove explicit reference to ciphers
 ------------------------------------------------
-- PR #500
-- Joseph proposes mentioning a timeline for compliance when BCP changes are made
-- Allow grace period in certification tests
-- Filip mentioned that compliance depends on how fast changes to certification suite are made
-- Policy is that people must comply with standards so certification suite will change ASAP
-- Certification suite has allowed 2 months grace period before breaking change tests are implemented but may be too quick for some
-- The 2 dropped ciphers are used for DOS attacks so it may not be an urgent security issue
-- 2 cases to consider
+* https://bitbucket.org/openid/fapi/pull-requests/500/diff
+* Now with separate issue to track with so this PR can be merged. 
 
-  1. Urgent
-    
-     * 2 months may be too lax
+497 - editorial: attempt to improve readability for clock skew clause
+-----------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/497
+* To be merged. 
 
-  2. Nice to haves
-
-     * Allow more leeway
-
-- Endpoint to endpoint communications most likely are used for internal infrastructure services and risk may be low based on organizations security controls
-- Could allow grace period before new controls are implemented
-- If public facing, then risk could be higher and timeline can be shorter
-- FAPI endpoints are exposed externally
-- FAPI1 will adopt sames changes as PR #500
-- Nat proposed moving FAPI1 to 1.1 but staying as an errata will allow changes to apply to FAPI 1 1.0
-
-  - WG prefers FAPI1 to stay as an errata
-
-- Suite does not support TLS 1.3 and EC keys may not be popular
-- May only be a problem for RPs
-- Need to inform ecosystems of changes
-- Timeline for compliance can be an ecosystem choice
-- Nat will create an issue for FAPI 1
-- WG members should review and provide feedback for changes in https://bitbucket.org/openid/fapi/commits/d5bab018b2a385ce1509d665453fdf8c73430ef7
-
-
+496 - issue-694 readability of refresh token rotation clause
+------------------------------------------------------------------
+* https://bitbucket.org/openid/fapi/pull-requests/494
+* Lukasz is going to look at the diff. 
+* Dave will reach out to Ralph and Lukasz offline to try to come to an acceptable language. 
 
 
 
