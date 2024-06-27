@@ -90,7 +90,7 @@ Working group last call has started
 
 Some issues, mainly editorial and clarifications have been found
 
-* We are still hopeful that we can close all the issues and move on during the summer. 
+**We are still hopeful that we can close all the issues and move on during the summer.** 
 
 2-6 weeks ETA fo finish FAPI 2 issues
 
@@ -144,6 +144,7 @@ Test should have a corresponding location in the spec.
 Need to describe how refresh token rotation will work without prescribing the implementation details.
 
 2 options
+
 * Be prescriptive and normative
 * Revoke old refresh token after first usage of new refresh token/ access token
 
@@ -160,6 +161,7 @@ If the new refresh token is never used, the old refresh token will forever be va
 Discussion to be continued on the mailing list and a possible WG vote.
 
 Possible votes:
+
 * Shall support refresh token rotation
 * Should support refresh token rotation
 * Shall WG describe how refresh token rotation works
