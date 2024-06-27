@@ -90,9 +90,9 @@ Working group last call has started
 
 Some issues, mainly editorial and clarifications have been found
 
-**We are still hopeful that we can close all the issues and move on during the summer.** 
+**We are still hopeful that we can close all the issues and move on during the summer (northern hemisphere).** 
 
-2-6 weeks ETA fo finish FAPI 2 issues
+2-6 weeks ETA fo finish open FAPI 2 issues before review and voting.
 
 
 PRs (Dave)
