@@ -63,7 +63,14 @@ Some issues, mainly editorial and clarifications have been found
 Issues & PRs
 ===========   
 
-PR# 505 RT rotation alternative wording  (https://bitbucket.org/openid/fapi/pull-requests/505)
+Issue # 699
+------------
+
+https://bitbucket.org/openid/fapi/issues/699/fapi-2-vs-security-bcp-gap-analysis
+
+PR# 505 
+-------
+RT rotation alternative wording  (https://bitbucket.org/openid/fapi/pull-requests/505)
 
 2 options discussed.
 
