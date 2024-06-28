@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees: Mark, Nat, Dima and Anoop   
+* Attendees: Mark, Nat, Dima, Ed, Victor and Anoop   
 * Regrets:  
 
 Events Update
@@ -45,7 +45,7 @@ Will review draft in 2 weeks and publish publicly after edits.
 
 Chile
 ------------
-Team addressed open question from CMF and CFM has inquired about FAPI2 timeline
+Team addressed open question from CMF and CMF has inquired about FAPI2 timeline
 
 
 FAPI 2.0 Timeline Discussion
@@ -72,17 +72,32 @@ Issue # 700
 -----------
 
 https://bitbucket.org/openid/fapi/issues/700/remove-the-list-of-four-ciphers-for-tls-12 
+* Ed will update as Errata and will send PR for review. 
+* Errata timeline is 45 days 
 
-PR# 505 
--------
+Issue 689 
+---------
+https://bitbucket.org/openid/fapi/issues/689/fapi-fedcm 
+* Dima is working on this and will get insight. 
+* This will be addressed at a later stage after FAPI2 release.
+
+Issue # 694 / PR# 505 
+----------------------
+https://bitbucket.org/openid/fapi/branch/issue-694 
+
 RT rotation alternative wording  (https://bitbucket.org/openid/fapi/pull-requests/505)
 
-2 options discussed.
+Possible votes:
 
-* Be prescriptive and normative
-* Revoke old refresh token after first usage of new refresh token/ access token
+    Shall support refresh token rotation
+    Should support refresh token rotation
+    Shall WG describe how refresh token rotation works
+    Shall implementation specify how rotation works
+    Should not support refresh token rotation for reasons including interoperability, but if supported, it is up to the ecosystems/implementations to specify how
 
+Add options to the issue for further discussion
 
+* Mark will add comments to issue 694. 
 
 Misc 
 ===========
