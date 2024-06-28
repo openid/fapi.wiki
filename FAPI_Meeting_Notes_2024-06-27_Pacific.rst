@@ -68,6 +68,11 @@ Issue # 699
 
 https://bitbucket.org/openid/fapi/issues/699/fapi-2-vs-security-bcp-gap-analysis
 
+Issue # 700
+-----------
+
+https://bitbucket.org/openid/fapi/issues/700/remove-the-list-of-four-ciphers-for-tls-12 
+
 PR# 505 
 -------
 RT rotation alternative wording  (https://bitbucket.org/openid/fapi/pull-requests/505)
