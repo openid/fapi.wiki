@@ -15,11 +15,14 @@ The meeting was called to order at 14:04 UTC.
 Roll Call (Nat)
 =====================
 * Attendees: 
-    * Nat Sakimura (Chair)
-    * Lukasz Jaromin
-    * Filip Skokan
-    * Joseph Heenan
-    * Michael Palage
+  * Nat Sakimura (Chair)
+  * Lukasz Jaromin
+  * Filip Skokan
+  * Joseph Heenan
+  * Michael Palage
+  * Hideki Ikeda
+  * Bjorn Hjelm
+  * Joseph Heenan
 * Regrets: Mike L., Dave Tonge
 
 Adoption of agenda (Nat)
