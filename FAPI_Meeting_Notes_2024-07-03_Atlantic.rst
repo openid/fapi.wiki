@@ -39,12 +39,9 @@ Working Group Meetings
 -----------------------------
 Monday and Friday of the IIW week. 
 
-
 IETF
 -----------
 July 20 - 26. 
-
-
 
 2025 Events
 -----------------------------
@@ -72,14 +69,35 @@ Refresh Token Rotation Issue (694)
 
 Review of PRs and Issues
 ==============================
-## PR 502 (Access token privilege restriction): Approved
-- PR 504 (CORS wording): Approved pending no objections
-- PR 503: Looks good, needs more review
-- Issue 702: Discussed moving normative requirements out of security considerations section
-- Issue 696: Need to update link to formal analysis for FAPI 2.0
+PR 502 (Access token privilege restriction): 
+-----------------------------------------------
+Approved
 
-Issue 684 Message Signing Discussion (Issue 684)
+PR 504 (CORS wording): 
+--------------------------
+Approved pending no objections
+
+PR 503: 
+------------------------------
+Looks good, needs more review
+
+Issue 702: Normative text within security considerations
+------------------------------------------------------------------
+Issue #702. 
+Discussed moving normative requirements out of security considerations section
+
+- For 6.4, it was proposed to move to subclause 5.4.
+- For 6.3, probably the same place.
+
+Issue 696
+------------
+Issue #696
+Need to update link to formal analysis for FAPI 2.0
+
+Issue 684 Message Signing Discussion 
 -----------------------------------------------------
+(Issue #684)
+
 - Debated how to address interoperability issues with content type headers for JARs
 - Need to balance compatibility with existing implementations vs. promoting best practices
 - No clear resolution - Filip requested more input on PR 493, especially from Joseph
@@ -95,4 +113,4 @@ AOB
 ===========
 - No other business raised
 
-The meeting adjourned at 15:01.
+The meeting adjourned at 14:56.
