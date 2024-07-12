@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:  
+* Attendees:  Nat, Mark, Dima, Ralph, Ed, Michal, Anoop
 * Regrets:  
 
 Events Update
@@ -58,8 +58,9 @@ Possible votes:
 
 Add options to the issue for further discussion
 
-* Mark will add comments to issue 694. 
-
+Final list of Options - https://lists.openid.net/pipermail/openid-specs-fapi/2024-July/003150.html 
+and posted in WG news. Voting will start soon and due by 17th July. 
+Ralhp to add few implementation guidance on each option of voters education. 
 
 Review of PRs and Issues
 ==============================
@@ -75,25 +76,11 @@ PR 503:
 ------------------------------
 Looks good, needs more review
 
+Issue # 704
+------------------------------
+New Issue #704 - https://bitbucket.org/openid/fapi/issues/704/consider-recommendations-from-cyber-safety
+Briefly discussed .. Please review and provide feedback/comments on the issue. This will be discussed in Atlantic call next. It has dependency on FAPI 2 final spec and hence the urgency.
 
-Issue # 699
-------------
-
-https://bitbucket.org/openid/fapi/issues/699/fapi-2-vs-security-bcp-gap-analysis
-
-Issue 702: Normative text within security considerations
-------------------------------------------------------------------
-Issue #702. 
-Discussed moving normative requirements out of security considerations section
-
-- For 6.4, it was proposed to move to subclause 5.4.
-- For 6.3, probably the same place.
-
-Update: Need volunteer to create PR for moving normative requirements from security considerations (Issue 702)
-
- 
-
- 
 Misc 
 ===========
  
