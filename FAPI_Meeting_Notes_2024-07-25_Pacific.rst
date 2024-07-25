@@ -44,12 +44,31 @@ Issues & PRs
 ===========   
 Issue # 694 / PR# 505 
 ----------------------
-https://bitbucket.org/openid/fapi/branch/issue-694 
+https://bitbucket.org/openid/fapi/issues/694/refresh-token-clause-readability
+* Selected Option 6 
+**Ban RT rotation on the AS for security purposes (SHALL NOT), allow for migration purposes (MAY) and not prescribing a specific mechanism**
+* Dima to draft specific language for the specification
 
-  
+Issue # 703
+-------------
+https://bitbucket.org/openid/fapi/issues/703/tweaks-to-bcp195-language
+
+* Discussed how strongly to reference the OAuth 2.0 Security BCP
+* Agreed to change wording from "implements" to "follows" recommendations
+
+Issue # 704
+-------------
+https://bitbucket.org/openid/fapi/issues/704/consider-recommendations-from-cyber-safety 
+* Consensus to include security considerations in the main FAPI2 spec rather than a separate document
+
 
 Misc 
 ===========
+
+* Noted outdated description on openid.net
+* Discussed need to update charter and remove mention of JSON data schemas
+* Dave Tonge to draft updated text for review
+
  
 Next Call
 ==============================
