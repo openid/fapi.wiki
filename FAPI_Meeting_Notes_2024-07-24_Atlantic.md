@@ -2,6 +2,15 @@
 
 * 2024-08-24
 * @ Zoom
+* Attendees: Mike Leszcz
+**	Filip Skokan:	Filip Skokan
+**	Joseph Heenan (OIDF & Authlete):	Joseph Heenan
+**	Dave Tonge:	Dave Tonge
+**	Daniel Fett:	Daniel Fett
+**	Peter Stanley (OBL):	Peter Stanley
+**	hide:	Hideki Ikeda
+**	Peter Wallach:	Peter Wallach
+**	Bjorn Hjelm:	Bjorn Hjelm
 
 ## 1. Agenda and Updates
 
