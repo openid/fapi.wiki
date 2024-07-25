@@ -1,6 +1,6 @@
 # FAPI Working Group Meeting Summary
 
-* 2024-08-24
+* 2024-07-24
 * @ Zoom
 * Attendees: 
     *   Mike Leszcz
