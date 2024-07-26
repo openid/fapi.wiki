@@ -14,8 +14,8 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
-* Regrets:  
+* Attendees: Mark, Dima, Michal, Anoop
+* Regrets:  Nat
 
 Events Update
 ================= 
@@ -54,7 +54,10 @@ Issue # 703
 https://bitbucket.org/openid/fapi/issues/703/tweaks-to-bcp195-language
 
 * Discussed how strongly to reference the OAuth 2.0 Security BCP
-* Agreed to change wording from "implements" to "follows" recommendations
+* Agreed to change wording from "implements" to "follows" recommendations.
+* Need more clarification , Ed will follow up with Joseph. 
+
+* FAPI 1.x 
 
 Issue # 704
 -------------
