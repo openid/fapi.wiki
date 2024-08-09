@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:  
+* Attendees: Nat, Mark, Michal, Dima, Anoop, Ed
 * Regrets:   
 
 Events Update
@@ -41,9 +41,21 @@ NA
 
 
 Issues & PRs
+
 ===========   
+Issue # 704
+----------
+https://bitbucket.org/openid/fapi/issues/704/consider-recommendations-from-cyber-safety
 
+Dima has provided 4 recommendation on this issue. Please review and provide comments to Issue#704
+PR # 505
+--------
+ (Merged). for issue 694
 
+PR# 506/507/508
+---------------
+https://bitbucket.org/openid/fapi/pull-requests/506
+Mostly Approved by team. 
 
 Misc 
 ===========
