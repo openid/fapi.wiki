@@ -57,17 +57,17 @@ Here are detailed meeting notes from the transcript in markdown format:
 ### FAPI Security Profile
 
 - Issue #696: FAPI2SP should reference formal analysis
-  * Formal analysis link provided by Dima. 
-  * https://openid.net/wordpress-content/uploads/2022/12/Formal-Security-Analysis-of-FAPI-2.0_FINAL_2022-10.pdf
-  * Dave to review this week.
+  - Formal analysis link provided by Dima. 
+  - https://openid.net/wordpress-content/uploads/2022/12/Formal-Security-Analysis-of-FAPI-2.0_FINAL_2022-10.pdf
+  - Dave to review this week.
 
 - Issue #704: Consider recommendations from Cyber Safety Review Board report
 
-  * Discussed Cyber Safety Review Board report. 
-  * Dave asked whether if there is any link to documents regarding key rotation 
-  * NIST SP 800-57 Part 1 - https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
-  * Dima commented on recommendations
-  * Team to review Dima's notes and suggestions.
+  - Discussed Cyber Safety Review Board report. 
+  - Dave asked whether if there is any link to documents regarding key rotation 
+  - NIST SP 800-57 Part 1 - https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
+  - Dima commented on recommendations
+  - Team to review Dima's notes and suggestions.
 
 - Issue #702: Normative text within security considerations
 
