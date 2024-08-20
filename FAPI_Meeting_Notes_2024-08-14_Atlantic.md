@@ -8,7 +8,14 @@ Here are detailed meeting notes from the transcript in markdown format:
 - Marcus Almgren
 - Imran Ulghar
 - Bjorn Hjelm
-- etc. 
+- Kosuke Koiwai
+- Peter Wallach
+- Hideki Ikeda
+- Robert Gallagher
+- Mark Andrus
+- Brian Campbell
+- Peter Stanley (OBL)
+
 
 ## Agenda
 1. Events
@@ -22,21 +29,33 @@ Here are detailed meeting notes from the transcript in markdown format:
 5. Any Other Business
 
 ## Events
-- OpenID Foundation workshop at Cisco on Monday, October 28th (prior to IAW)
+
+
+### OpenID Foundation workshop
+  - OpenID Foundation workshop at Cisco on Monday, October 28th (prior to IAW)
   - Registration open until Friday, October 18th, 12 PM Pacific Time
   - Registration link provided in chat
-- 2025 events added to OIDF Google Calendar and website calendar
+
+### Calendar
+
+ 2025 events added to OIDF Google Calendar and website calendar
 
 ## External Liaisons
+
+### ISO
 - Several OpenID Connect specifications accepted as publicly available specifications by ISO
-  - Will be published with ISO numbers in coming days
+- Will be published with ISO numbers in coming days
 
 ## Pull Requests
-- PR #496 (removing non-final specs and updating introductions) approved and merged
+- PR #496 - remove grant management and other non final specs
+
+  * removes non-final specs and updates introduction
+  * approved and merged
 
 ## Issues
 
 ### FAPI Security Profile
+
 - Issue #696: Formal analysis link provided by Dima. Dave to review this week.
 - Issue #704: Discussed Cyber Safety Review Board report. Team to review Dima's notes and suggestions.
 - Issue #702: Dave to remove normative references.
