@@ -57,7 +57,6 @@ Here are detailed meeting notes from the transcript in markdown format:
 ### FAPI Security Profile
 
 - Issue #696: FAPI2SP should reference formal analysis
-
   * Formal analysis link provided by Dima. 
   * https://openid.net/wordpress-content/uploads/2022/12/Formal-Security-Analysis-of-FAPI-2.0_FINAL_2022-10.pdf
   * Dave to review this week.
