@@ -56,8 +56,8 @@ Here are detailed meeting notes from the transcript in markdown format:
     *  Item 3c
 
 -  PR #496 - remove grant management and other non final specs
-  -  removes non-final specs and updates introduction
-  -  approved and merged
+    -  removes non-final specs and updates introduction
+    -  approved and merged
 
 ## Issues
 
