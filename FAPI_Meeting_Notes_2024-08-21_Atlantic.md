@@ -1,4 +1,4 @@
-Here are detailed meeting notes from the transcript in markdown format:
+[TOC]
 
 # FAPI Working Group Meeting Notes - August 14, 2024
 
@@ -22,24 +22,7 @@ Here are detailed meeting notes from the transcript in markdown format:
 * Filip Skokan
 * Dima Postnikov
 
-[TOC]
-
-
-## Agenda
-[TOC]
-
-1. Events
-2. External Liaisons  
-3. Pull Requests
-4. Issues
-   - FAPI Security Profile
-   - FAPI 2.0 Message Signing
-   - CIBA
-   - Other Issues
-5. Any Other Business
-
 ## Events
-
 
 ### OpenID Foundation workshop
 - OpenID Foundation workshop at Cisco on Monday, October 28th (prior to IAW)
