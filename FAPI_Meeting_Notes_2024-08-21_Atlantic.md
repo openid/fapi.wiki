@@ -55,7 +55,7 @@
 - Starting transition plan to FAPI 2.0
 
 ### FDX
--Having more discussions and activities will likely increase in September
+- Having more discussions and activities will likely increase in September
 
 
 ## FAPI 2.0 Status Update
