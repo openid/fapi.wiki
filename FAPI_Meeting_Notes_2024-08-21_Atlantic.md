@@ -132,7 +132,7 @@
 
 -  #710 - Clarification over how fast we expect implementors to update after an update is issued to BCP195
     *  How fast changes to BCPs will be enforced in conformance suites?
-    *  All suggestion by Joseph - within 12 months
+    *  Add suggestion by Joseph - within 12 months
     *  JWT BCP might have similar problem, but does not have BCP number yet
     *  Add note that BCP is subject to change
 
