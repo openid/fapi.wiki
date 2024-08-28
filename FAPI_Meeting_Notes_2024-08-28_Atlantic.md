@@ -71,10 +71,10 @@ Nov 2 - 8 in Dublin
 ### CFPB
 - Followed up with them regarding questions about membership makeup and other information.
 - Mark Haines will solicit feedback about OIDF draft standard setting organization application.
-Me- eting scheduled for Friday Aug 30
+- Meeting scheduled for Friday Aug 30
 
 ### Canada
--Shared FAPI2 milestones and CFPB updates with them
+- Shared FAPI2 milestones and CFPB updates with them
 - Mike will follow up this Friday
 - Call with Canada Open Banking team scheduled for 3rd week of September
 
@@ -97,7 +97,7 @@ Me- eting scheduled for Friday Aug 30
 - Working on their own RFC based on FAPI and considering including the protocol in their standard
 - Proposed a partnership before OIDF applies to the CFPB
 - Call scheduled for Friday to prepare for in-person meeting in DC on September 13
--                                                                                                                                                                                                                                                                                                                          So far, feedback seems positive
+- So far, feedback seems positive
 
 
 
@@ -139,7 +139,7 @@ Me- eting scheduled for Friday Aug 30
 ### FAPI2 Security Profile
 
 
--  #425 - FAPI 2.0 Purpose and FAPI WG Scope
+#### #425 - FAPI 2.0 Purpose and FAPI WG Scope
     *  Website text copied from charter which is outdated
     *  Dave proposed some changes to the charter
     *  Nat will confirm with OIDF consul regarding wording
