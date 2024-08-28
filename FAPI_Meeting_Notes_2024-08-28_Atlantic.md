@@ -114,23 +114,38 @@ Nov 2 - 8 in Dublin
 
 ### PR #514 - attempt at address key compromise issue
 Grouped them all under key compromise in security considerations
-recommends regular automated key rotations, jwk_uri endpoint usage
+
+Recommends regular automated key rotations, jwk_uri endpoint usage
+
 Key scope - limit keys for single purpose usage
+
 Stateful credentials - credentials such as access tokens and refresh tokens can be instantly revoked and prevented from being used again
+
 Multiple credentials from the same authorization be explicitly established and recorded so they can be revoked at the same time
+
 Many open banking deployments do not follow recommendations because they want certified keys for signing
+
 Avoid mentioning time period for key rotations due to differing requirements
+
 NIST document did not mention key rotation, only key scope is referenced
+
 Change wording from single use to single purpose 
+
 JWT access tokens should have state and persisted in a database for checking later
+
 Compromised keys can be used to forge access tokens so short lived tokens do not help
+
 Change ‘instantly revoked” to ‘revoked’
+
 Need discussion on tradeoffs and impacts as recommendation may not apply for all situations
+
 There are other flavors of stateless tokens that differs from ones being described by recommendations
+
 Change hard recommendation to recommend that the tradeoffs be considered for stateful and stateless tokens
+
 Dave to create new PR for stateful credentials and make updates for other suggested changes
 
-### PR PR #515 - update refs to RFCs for http signatures
+### PR #515 - update refs to RFCs for http signatures
 - merged
 
 
