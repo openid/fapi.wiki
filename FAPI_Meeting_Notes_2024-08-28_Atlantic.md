@@ -7,22 +7,22 @@ Agenda
 [TOC]
 
 ## Attendees
-    * Nat Sakimura (Chair)
-    * Mike Leszcz
-    * Dave Tonge
-    * Imran Ulghar
-    * Bjorn Hjelm
-    * Kosuke Koiwai
-    * Peter Wallach
-    * Hideki Ikeda
-    * Robert Gallagher
-    * Mark Andrus
-    * Brian Campbell
-    * Chris Wood
-    * Filip Skokan
-    * Dima Postnikov
-    * Kelly Burgin
-    * Gail Hodges
+* Nat Sakimura (Chair)
+* Mike Leszcz
+* Dave Tonge
+* Imran Ulghar
+* Bjorn Hjelm
+* Kosuke Koiwai
+* Peter Wallach
+* Hideki Ikeda
+* Robert Gallagher
+* Mark Andrus
+* Brian Campbell
+* Chris Wood
+* Filip Skokan
+* Dima Postnikov
+* Kelly Burgin
+* Gail Hodges
 
 ## Events
 
