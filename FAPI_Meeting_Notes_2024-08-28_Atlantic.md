@@ -138,7 +138,6 @@ Nov 2 - 8 in Dublin
 
 ### FAPI2 Security Profile
 
-
 #### #425 - FAPI 2.0 Purpose and FAPI WG Scope
 * Website text copied from charter which is outdated
 * Dave proposed some changes to the charter
