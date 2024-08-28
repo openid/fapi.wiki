@@ -55,15 +55,14 @@ Tuesday  September 9 in DC
 
 
 ### IIW
-Oct 29-31
+- Oct 29-31
 
 ### IETF
-Nov 2 - 8 in Dublin
+- Nov 2 - 8 in Dublin
 
 
 ### Calendar
-
- 2025 events added to OIDF Google Calendar and website calendar
+- 2025 events added to OIDF Google Calendar and website calendar
 - Send any missing events information to Mike Leszcz
 
 ## External Liaisons
