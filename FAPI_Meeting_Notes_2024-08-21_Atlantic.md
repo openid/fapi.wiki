@@ -1,26 +1,27 @@
-[TOC]
-
 # FAPI Working Group Meeting Notes - August 14, 2024
+* Date: 2024-08-14 14:00 UTC
+* Location: Zoom
+* Attendees
+    * Nat Sakimura (Chair)
+    * Joseph Heenan
+    * Mike Leszcz
+    * Dave Tonge
+    * Domingos Creado
+    * Marcus Almgren
+    * Imran Ulghar
+    * Bjorn Hjelm
+    * Kosuke Koiwai
+    * Peter Wallach
+    * Hideki Ikeda
+    * Robert Gallagher
+    * Mark Andrus
+    * Brian Campbell
+    * Peter Stanley (OBL)
+    * Chris Wood
+    * Filip Skokan
+    * Dima Postnikov
 
-## Attendees
-* Nat Sakimura (Chair)
-* Joseph Heenan
-* Mike Leszcz
-* Dave Tonge
-* Domingos Creado
-* Marcus Almgren
-* Imran Ulghar
-* Bjorn Hjelm
-* Kosuke Koiwai
-* Peter Wallach
-* Hideki Ikeda
-* Robert Gallagher
-* Mark Andrus
-* Brian Campbell
-* Peter Stanley (OBL)
-* Chris Wood
-* Filip Skokan
-* Dima Postnikov
+[TOC]
 
 ## Events
 
