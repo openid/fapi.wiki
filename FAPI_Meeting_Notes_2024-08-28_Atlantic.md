@@ -1,7 +1,12 @@
 # FAPI Working Group Meeting Notes - August 28, 2024
 * Date: 2024-08-28 14:00 UTC
 * Location: Zoom
-* Attendees
+
+Agenda
+
+[TOC]
+
+## Attendees
     * Nat Sakimura (Chair)
     * Mike Leszcz
     * Dave Tonge
@@ -18,11 +23,6 @@
     * Dima Postnikov
     * Kelly Burgin
     * Gail Hodges
-
-
-Agenda
-
-[TOC]
 
 ## Events
 
