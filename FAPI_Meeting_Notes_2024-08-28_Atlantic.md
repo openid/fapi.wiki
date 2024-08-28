@@ -103,35 +103,35 @@ Nov 2 - 8 in Dublin
 
 ## Pull Requests
 
--  PR #512 - add reference to fapi2 security analysis
-    *  Updated to IEEE link provided by Pedram 
-    *  Resolved
+### PR #512 - add reference to fapi2 security analysis
+- Updated to IEEE link provided by Pedram 
+- Resolved
 
-- PR #513 - Add a note alerting readers to the fact bcp195 changes
-    *  Add note that BCP195 updates periodically and that implementers are expected to be compliant with the new changes within 12 months or sooner depending on nature of change
-    *  Dave to remove “should be” and change to “12 months if not sooner”
-    *  Will merge
+### PR #513 - Add a note alerting readers to the fact bcp195 changes
+-  Add note that BCP195 updates periodically and that implementers are expected to be compliant with the new changes within 12 months or sooner depending on nature of change
+- Dave to remove “should be” and change to “12 months if not sooner”
+- Will merge
 
--  PR #514 - attempt at address key compromise issue
-    *  Grouped them all under key compromise in security considerations
-    *  recommends regular automated key rotations, jwk_uri endpoint usage
-    *  Key scope - limit keys for single purpose usage
-    *  Stateful credentials - credentials such as access tokens and refresh tokens can be instantly revoked and prevented from being used again
-    *  Multiple credentials from the same authorization be explicitly established and recorded so they can be revoked at the same time
-    *  Many open banking deployments do not follow recommendations because they want certified keys for signing
-    *  Avoid mentioning time period for key rotations due to differing requirements
-    *  NIST document did not mention key rotation, only key scope is referenced
-    *  Change wording from single use to single purpose 
-    *  JWT access tokens should have state and persisted in a database for checking later
-    *  Compromised keys can be used to forge access tokens so short lived tokens do not help
-    *  Change ‘instantly revoked” to ‘revoked’
-    *  Need discussion on tradeoffs and impacts as recommendation may not apply for all situations
-    *  There are other flavors of stateless tokens that differs from ones being described by recommendations
-    *  Change hard recommendation to recommend that the tradeoffs be considered for stateful and stateless tokens
-    *  Dave to create new PR for stateful credentials and make updates for other suggested changes
+### PR #514 - attempt at address key compromise issue
+Grouped them all under key compromise in security considerations
+recommends regular automated key rotations, jwk_uri endpoint usage
+Key scope - limit keys for single purpose usage
+Stateful credentials - credentials such as access tokens and refresh tokens can be instantly revoked and prevented from being used again
+Multiple credentials from the same authorization be explicitly established and recorded so they can be revoked at the same time
+Many open banking deployments do not follow recommendations because they want certified keys for signing
+Avoid mentioning time period for key rotations due to differing requirements
+NIST document did not mention key rotation, only key scope is referenced
+Change wording from single use to single purpose 
+JWT access tokens should have state and persisted in a database for checking later
+Compromised keys can be used to forge access tokens so short lived tokens do not help
+Change ‘instantly revoked” to ‘revoked’
+Need discussion on tradeoffs and impacts as recommendation may not apply for all situations
+There are other flavors of stateless tokens that differs from ones being described by recommendations
+Change hard recommendation to recommend that the tradeoffs be considered for stateful and stateless tokens
+Dave to create new PR for stateful credentials and make updates for other suggested changes
 
--  PR PR #515 - update refs to RFCs for http signatures
-    *  merged
+### PR PR #515 - update refs to RFCs for http signatures
+- merged
 
 
 ## Issues
@@ -140,13 +140,13 @@ Nov 2 - 8 in Dublin
 
 
 #### #425 - FAPI 2.0 Purpose and FAPI WG Scope
-    *  Website text copied from charter which is outdated
-    *  Dave proposed some changes to the charter
-    *  Nat will confirm with OIDF consul regarding wording
+* Website text copied from charter which is outdated
+* Dave proposed some changes to the charter
+* Nat will confirm with OIDF consul regarding wording
 
 
--  #633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
-    *  Need implementations before spec can proceed to final
+#### #633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
+* Need implementations before spec can proceed to final
 
 
 ### Other Issues
