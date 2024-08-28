@@ -27,7 +27,7 @@ Agenda
 ## Events
 
 ### City Hub
-Tuesday  September 9 in DC
+- Tuesday  September 9 in DC
 
 ### Identity Week
 - Gail and Mark will be presenting on the 11th and 12th
