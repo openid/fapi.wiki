@@ -26,7 +26,7 @@ Agenda
 
 ## Events
 
-### City Hub
+### SIDI Hub
 - Tuesday  September 9 in DC
 
 ### Identity Week
