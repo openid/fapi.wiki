@@ -9,6 +9,7 @@ Agenda
 ## Attendees
 * Nat Sakimura (Chair)
 * Mike Leszcz
+* Hideki Ikeda
 * Dave Tonge
 * Imran Ulghar
 * Bjorn Hjelm
@@ -23,11 +24,15 @@ Agenda
 * Dima Postnikov
 * Kelly Burgin
 * Gail Hodges
+* Peter Wallach
+* Takahiko Kawasaki
+* Joseph Heenan
+* Christian Eloysio
 
 ## Events
 
 ### SIDI Hub
-- Tuesday  September 9 in DC
+- Tuesday  September 10 in DC
 
 ### Identity Week
 - Gail and Mark will be presenting on the 11th and 12th
@@ -53,13 +58,27 @@ Agenda
 - Registration link  - https://openid.net/registration-oidf-workshop-cisco-october-28-2024/
 - Agenda will be published after finalized
 
+### DCP Working Group Meeting
+
+-Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
+-Cisco Campus
+-Bldg. 10 - Union Square
+-300 E Tasman Dr
+-San Jose, CA 95134
+-Here is the Eventbrite registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
+
 
 ### IIW
 - Oct 29-31
+- Computer History Museum, Mountain View, CA
 
 ### IETF
 - Nov 2 - 8 in Dublin
 
+### OIDF Workshop
+-Prior to SIDI hub events, in Tokyo 
+-Still in planning
+-Will share details next meeting
 
 ### Calendar
 - 2025 events added to OIDF Google Calendar and website calendar
@@ -68,9 +87,9 @@ Agenda
 ## External Liaisons
 
 ### CFPB
-- Followed up with them regarding questions about membership makeup and other information.
+- Had Followed up meeting regarding questions about membership makeup and other information.
 - Mark Haines will solicit feedback about OIDF draft standard setting organization application.
-- Meeting scheduled for Friday Aug 30
+
 
 ### Canada
 - Shared FAPI2 milestones and CFPB updates with them
@@ -90,13 +109,9 @@ Agenda
 - Continuing to work on their FAPI2 transition plan scheduled for second half  of 2025
 
 ### FDX
-- Joseph, Gail met with co-chairs Steven Smit and Franklin
-- Want to work closely with OIDF
-- Would like a single standards body for US and Canada
-- Working on their own RFC based on FAPI and considering including the protocol in their standard
-- Proposed a partnership before OIDF applies to the CFPB
-- Call scheduled for Friday to prepare for in-person meeting in DC on September 13
-- So far, feedback seems positive
+- Looking to partner w/OIDF on CFPB application
+- Meeting scheduled for Friday to prepare for in-person meeting in DC on September 13
+
 
 
 
