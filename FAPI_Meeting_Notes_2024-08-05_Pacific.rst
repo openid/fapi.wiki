@@ -33,7 +33,10 @@ OIDF calendar on website is current: https://openid.net/calendar/
 
 Liaison/Ext Org
 ==================
-NA
+FDX 
+- OIDF team met FDX. a call scheduled for Sept 13th in DC.
+- FDX wants to work closely with OIDF . Considering Including (RFC) the protocol in FDX standard.
+- Proposed a partnership before OIDF applies for CFPB. Seems positive discussion.
 
 
 Issues & PRs
