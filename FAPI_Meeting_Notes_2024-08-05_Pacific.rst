@@ -39,7 +39,7 @@ NA
 Issues & PRs
 ===========   
 
-## Pull Requests
+# Pull Requests
 
 -  PR #496 - remove grant management and other non final specs
     *  removed non-final specs and updated introduction
