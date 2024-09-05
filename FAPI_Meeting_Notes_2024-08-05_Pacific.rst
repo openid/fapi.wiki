@@ -57,7 +57,7 @@ Issues & PRs
 Misc 
 ===========
 
-FAPI 2.0 Status Update
+* FAPI 2.0 Status Update
 - Organizations/ecosystems are interested in status of FAPI 2.0 and timeline
 - Spec is nearing final
 - There are 6 outstanding issues remaining and PRs to address them are in the works
