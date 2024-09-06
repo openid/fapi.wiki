@@ -17,19 +17,14 @@ Roll Call
 * Mike Leszcz
 * Hideki Ikeda
 * Dave Tonge  (Co-Chair)
-* Imran Ulghar
 * Bjorn Hjelm
 * Kosuke Koiwai
 * Peter Wallach
 * Hideki Ikeda
 * Robert Gallagher
-* Mark Andrus
 * Brian Campbell
 * Chris Wood
-* Filip Skokan
 * Dima Postnikov
-* Kelly Burgin
-* Gail Hodges
 * Peter Wallach
 * Takahiko Kawasaki
 * Joseph Heenan
@@ -45,7 +40,11 @@ SIDI Hub
 Identity Week
 ------------------
 - Gail and Mark will be presenting on the 11th and 12th
-- Industry Workshop to Discuss the New Draft of NIST SP 800-63-4: organised by Venable, Jeremy Grant's Organization: Friday, September 13, 2024  8:30 - 9:30 a.m. ET Breakfast and Registration 9:30 - 2:00 p.m. ET
+- NIST 863-4 workshop
+- Venable Jeremy Grant Organization
+- Industry Workshop to Discuss the New Draft of NIST SP 800-63-4
+- Friday, September 13, 2024  8:30 - 9:30 a.m. ET Breakfast and Registration 9:30 - 2:00 p.m. ET Program
+
  
 
 Fido Authenticate
@@ -66,10 +65,10 @@ DCP Working Group Meeting
 -----------------------------------
 - Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
 - Cisco Campus
-    - Bldg. 10 - Union Square
-    - 300 E Tasman Dr
-    - San Jose, CA 95134
-- Here is the Eventbrite registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
+  - Bldg. 10 - Union Square
+  - 300 E Tasman Dr
+  - San Jose, CA 95134
+- Registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
 
 
 IIW
@@ -81,7 +80,7 @@ IETF Dublin
 -----------------
 - Nov 2 - 8 in Dublin
 
-OIDF Workshop Tokyo
+OIDF Japan Workshop Tokyo
 --------------------
 - Prior to SIDI hub events in Tokyo 
 - Still in planning
@@ -96,8 +95,8 @@ External Liaisons
 ============================
 CFPB
 ------------
-- Had Follow-up meetings regarding questions about membership makeup and other information.
-- Mark Haines will solicit feedback about OIDF draft standard setting organization application.
+- Had Followed up meeting regarding questions about membership makeup and other information.
+- Mark Haines will solicit feedback about OIDF draft standard setting organization application
 
 
 Canada
@@ -112,9 +111,12 @@ Chile
 - Will have outreach workshop on October 2nd or 3rd
 - Waiting for date confirmation
 - Will be hybrid workshop in Santiago to be led by John Bradley pending availability
-- Webinar in  the morning
+- Webinar in the morning for ecosystem participants
 - Q/A session for government officials in the afternoon
 - Will share details later
+- Elcio Calefi introduced OIDF to Accenture team supporting the banks association in Chile
+  - Scheduling a meeting to address their concerns
+
 
 SAMA
 ------------
@@ -128,14 +130,18 @@ FDX
 - Meeting scheduled for Friday to prepare for in-person meeting in DC on September 13
 
 
+European Digital Identity Frameworks 
+------------
+Implementation acts public review will be closing this weekend - Sep 7
 
 
 Pull Requests
 ===================
-PR #512 - add reference to fapi2 security analysis
+PR #514 - attempt at address key compromise issue
 ------------------------------------------------------------
-- Updated to IEEE link provided by Pedram 
-- Resolved
+- Separated out from another PR to address key compromise from Cyber Safety Review Board report
+- Approved and will merge
+
 
 PR #513 - Add a note alerting readers to the fact bcp195 changes
 ----------------------------------------------------------------------
@@ -143,28 +149,12 @@ PR #513 - Add a note alerting readers to the fact bcp195 changes
 - Dave to remove “should be” and change to “12 months if not sooner”
 - Will merge
 
-PR #514 - attempt at address key compromise issue
+PR ##516 - next attempt at stateful credentials
 ------------------------------------------------------------
-- Grouped them all under key compromise in security considerations
-- Recommends regular automated key rotations, jwk_uri endpoint usage
-- Key scope - limit keys for single purpose usage
-- Stateful credentials - credentials such as access tokens and refresh tokens can be instantly revoked and prevented from being used again
-- Multiple credentials from the same authorization be explicitly established and recorded so they can be revoked at the same time
-- Many open banking deployments do not follow recommendations because they want certified keys for signing
-- Avoid mentioning time period for key rotations due to differing requirements
-- NIST document did not mention key rotation, only key scope is referenced
-- Change wording from single use to single purpose 
-- JWT access tokens should have state and persisted in a database for checking later
-- Compromised keys can be used to forge access tokens so short lived tokens do not help
-- Change ‘instantly revoked” to ‘revoked’
-- Need discussion on tradeoffs and impacts as recommendation may not apply for all situations
-- There are other flavors of stateless tokens that differs from ones being described by recommendations
-- Change hard recommendation to recommend that the tradeoffs be considered for stateful and stateless tokens
-- Dave to create new PR for stateful credentials and make updates for other suggested changes
+- Recommended implementers consider tradeoffs for stateful and stateless credentials
+- Fixed Reference to wrong RFC
+- Will merge
 
-PR #515 - update refs to RFCs for http signatures
-------------------------------------------------------------
-- merged
 
 
 Issues
@@ -178,12 +168,76 @@ FAPI2 Security Profile
 * Nat will confirm with OIDF consul regarding wording
 
 
+
 #633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * Need implementations before spec can proceed to final
 * There are many implementations except for HTTP Signing. 
 * Test suite tests parts except for HTTP Signing. 
 * The callers agreed to split the draft into two and move forward with the part without HTTP signatures. 
+
+
+Spec Updates
+=============
+
+FAPI2 Security Profile
+------------------------------
+- All issues resolved
+- No disapproval for moving spec to 60 days public review
+- Will publish new revision of current spec 
+
+FAPI2 Message Signing
+------------------------------
+- Waiting for implementations of HTTP Message Signaures to move forward
+- Authlete is ready to provide an implementation
+- Many ecosystems are also waiting for Message Signing
+- Catch 22 situation
+- There was a suggestion remove HTTP Message Signatures and put it in 1.1
+- For HTTP Message Signatgures, clients need to obtain a public key from resource server to verify signatures from resource endpoints.
+- Resource servers need to provide mechanism to obtain public keys
+- Suggested to use OAuth 2.0 Protected Resource Metadata which is not final yet
+- RS would likely need to implement OAuth 2.0 Protected Resource Metadata
+- Many ecosystems are only concerned with signing authorization requests and responses
+- HTTP Message Signatures is not a concern for now but is implemented in UK and Europe
+- Berlin Group still using the cavage draft 
+- UK is using detached JWTS
+- Message Signing Spec still not address how to obtain the public keys to verify signatures, so interoperability and conformance might be a problem
+- At the moment, if conformance tests are developed, users would be expected to provide the public key as part of the configuration
+- There is a concern about OAuth 2.0 Protected Resource Metadata and usage in Federation cases and ecosystems that distribute keys from central repository
+- Proposal to separate Message Signing into 2 parts
+
+  - Signed authorization requests and responses
+  - HTTP Message Signatures
+
+- Dave will create an issue and PR to separate the Message Signing spec to  proceed to working group last call
+- Will also need to add missing people to acknowledgements
+
+FAPI 1 Errata
+------------------------------
+- Errata will go forward
+
+Implementation Guidance
+------------------------------
+- Should start work on this guidance
+
+CIBA
+------------------------------
+- There are issues remaining to work on
+
+
+FedCM
+------------------------------
+- Related to #689 - FAPI + FedCM
+- There is a discussion about Google’s FedCM API which offers some improvements to user experiences.
+- List the user’s recently used banks instead of listing the whole list
+- But browsers are reluctant to offer such features unless there is clear demand 
+- Need implementations and support for the FedCM group to demonstrate to browser that there is interest
+- Need to spread word among Fintechs and banks to show support 
+- Another catch 22 situation like Sign-in with Google
+
+
+
+
 
 Other Issues
 -----------------
