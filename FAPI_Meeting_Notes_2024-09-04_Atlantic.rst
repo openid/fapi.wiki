@@ -64,12 +64,12 @@ OpenID Foundation workshop
 
 DCP Working Group Meeting
 -----------------------------------
--Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
--Cisco Campus
--Bldg. 10 - Union Square
--300 E Tasman Dr
--San Jose, CA 95134
--Here is the Eventbrite registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
+- Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
+- Cisco Campus
+    - Bldg. 10 - Union Square
+    - 300 E Tasman Dr
+    - San Jose, CA 95134
+- Here is the Eventbrite registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
 
 
 IIW
@@ -83,9 +83,9 @@ IETF Dublin
 
 OIDF Workshop Tokyo
 --------------------
--Prior to SIDI hub events, in Tokyo 
--Still in planning
--Will share details next meeting
+- Prior to SIDI hub events in Tokyo 
+- Still in planning
+- Will share details next meeting
 
 Calendar
 --------------
@@ -96,7 +96,7 @@ External Liaisons
 ============================
 CFPB
 ------------
-- Had Followed up meeting regarding questions about membership makeup and other information.
+- Had Follow-up meetings regarding questions about membership makeup and other information.
 - Mark Haines will solicit feedback about OIDF draft standard setting organization application.
 
 
