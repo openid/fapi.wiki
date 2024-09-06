@@ -45,22 +45,14 @@ SIDI Hub
 Identity Week
 ------------------
 - Gail and Mark will be presenting on the 11th and 12th
-- NIST 863-4 workshop
-- Venable  Jeremy Grant Organization
-- Industry Workshop to Discuss the New Draft of NIST SP 800-63-4
-- Friday, September 13, 2024  8:30 - 9:30 a.m. ET Breakfast and Registration 9:30 - 2:00 p.m. ET Program
+- Industry Workshop to Discuss the New Draft of NIST SP 800-63-4: organised by Venable, Jeremy Grant's Organization: Friday, September 13, 2024  8:30 - 9:30 a.m. ET Breakfast and Registration 9:30 - 2:00 p.m. ET
  
-
-NIST SP 864-3 Webinar
--------------------------
-- August 28
-- Link to NIST SP 800-63-4 page that includes details and registration link for NIST workshop in 2 hours at 12pm - ET: https://csrc.nist.gov/pubs/sp/800/63/4/2pd
-
 
 Fido Authenticate
 ---------------------
 - Carlsbad, California
 - Oct 14-16
+- Mike Jones will be there. 
 
 
 OpenID Foundation workshop
@@ -89,8 +81,8 @@ IETF Dublin
 -----------------
 - Nov 2 - 8 in Dublin
 
-OIDF Workshop
--------------------
+OIDF Workshop Tokyo
+--------------------
 -Prior to SIDI hub events, in Tokyo 
 -Still in planning
 -Will share details next meeting
