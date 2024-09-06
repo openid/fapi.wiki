@@ -13,10 +13,10 @@ FAPI WG Agenda & Meeting Notes (2024-09-04)
 
 Roll Call
 ============
-* Nat Sakimura (Chair)
+* Nat Sakimura (Co-Chair)
 * Mike Leszcz
 * Hideki Ikeda
-* Dave Tonge
+* Dave Tonge  (Co-Chair)
 * Imran Ulghar
 * Bjorn Hjelm
 * Kosuke Koiwai
@@ -189,10 +189,13 @@ FAPI2 Security Profile
 #633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 * Need implementations before spec can proceed to final
-
+* There are many implementations except for HTTP Signing. 
+* Test suite tests parts except for HTTP Signing. 
+* The callers agreed to split the draft into two and move forward with the part without HTTP signatures. 
 
 Other Issues
 -----------------
+- N/A
 
 Any Other Business
 =========================
