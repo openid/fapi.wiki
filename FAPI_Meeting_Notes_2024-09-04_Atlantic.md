@@ -98,9 +98,11 @@ Agenda
 
 
 ### Chile
-- Will have outreach workshop in October
+- Will have outreach workshop on October 2nd or 3rd
 - Waiting for date confirmation
 - Will be hybrid workshop in Santiago to be led by John Bradley pending availability
+- Webinar in  the morning
+- Q/A session for government officials in the afternoon
 - Will share details later
 
 ### SAMA
