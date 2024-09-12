@@ -24,7 +24,39 @@ Roll Call
 
 Events
 ===========
-Nat discussed various upcoming events and updates. He mentioned the Identity Week and the City Hub event happening in Washington DC, and other events in Europe and Malaysia. He also noted the upcoming Open ID Foundation workshop and the Dcp working group meeting. 
+Identity Week and the SIDI Hub event
+---------------------------------------
+This week in Washington DC
+
+ETSI / CEN Workshop on EU Digital Identity Framework Standards
+----------------------------------------------------------------
+Sep 10-12 
+
+`Agenda
+<https://docbox.etsi.org/ESI/Open/workshops/202409_CEN_ETSI_Workshop/202409_CEN_ETSI_Workshop_Agenda.pdf>`_ 
+
+FIDO APAC Summit 2024
+------------------------
+September 10 @ 8:00 am – September 11 @ 5:00 pm
+
+https://fidoalliance.org/event/fido-apac-summit-2024/
+
+OpenID Foundation workshop
+------------------------------
+OpenID Foundation workshop at Cisco on Monday, October 28th (prior to IAW)
+Registration open until Friday, October 18th, 12 PM Pacific Time
+
+Registration link - https://openid.net/registration-oidf-workshop-cisco-october-28-2024/
+
+Agenda will be published after finalized.
+
+DCP Working Group Meeting F2F
+---------------------------------
+Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
+
+Cisco Campus - Bldg. 10 - Union Square - 300 E Tasman Dr - San Jose, CA 95134
+
+Registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
 
 External Liaisons
 ============================
