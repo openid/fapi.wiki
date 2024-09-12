@@ -13,230 +13,48 @@ FAPI WG Agenda & Meeting Notes (2024-09-011)
 
 Roll Call
 ============
-* 
+* Bjorn Hjelm
+* Nat Sakimura
+* Lukasz Jaromin
+* Robert Gallagher
+* Imran Ulghar
+* Aaron Parecki
+* Dave Tonge
+* Hideki Ikeda
 
 Events
 ===========
-
-SIDI Hub
-----------
-- Tuesday  September 10 in DC
-
-Identity Week
-------------------
-- Gail and Mark will be presenting on the 11th and 12th
-- NIST 863-4 workshop
-- Venable Jeremy Grant Organization
-- Industry Workshop to Discuss the New Draft of NIST SP 800-63-4
-- Friday, September 13, 2024  8:30 - 9:30 a.m. ET Breakfast and Registration 9:30 - 2:00 p.m. ET Program
-
-ETSI / CEN Workshop on EU Digital Identity Framework Standards
----------------------------------------------------------------------------
-- Sep 10-12
-- https://docbox.etsi.org/ESI/Open/workshops/202409_CEN_ETSI_Workshop/202409_CEN_ETSI_Workshop_Agenda.pdf
-
-Fido Authenticate
----------------------
-- Kuara Lumpur, Maleysia
-- Sep 10-11
-
-- Carlsbad, California
-- Oct 14-16
-- Mike Jones will be there. 
-
-
-OpenID Foundation workshop
-------------------------------
-- OpenID Foundation workshop at Cisco on Monday, October 28th (prior to IAW)
-- Registration open until Friday, October 18th, 12 PM Pacific Time
-- Registration link  - https://openid.net/registration-oidf-workshop-cisco-october-28-2024/
-- Agenda will be published after finalized
-
-DCP Working Group Meeting
------------------------------------
-- Please note that the DCP WG is confirmed to meet at Cisco on Monday, October 28th 9am-12pm PT prior to IIW Fall 2024:
-- Cisco Campus
-  - Bldg. 10 - Union Square
-  - 300 E Tasman Dr
-  - San Jose, CA 95134
-- Registration link: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
-
-
-IIW
-----------
-- Oct 29-31
-- Computer History Museum, Mountain View, CA
-
-IETF Dublin
------------------
-- Nov 2 - 8 in Dublin
-
-OIDF Japan Workshop Tokyo
---------------------
-- Prior to SIDI hub events in Tokyo 
-- Still in planning
-- Will share details next meeting
-
-Calendar
---------------
-- 2025 events added to OIDF Google Calendar and website calendar
-- Send any missing events information to Mike Leszcz
+Nat discussed various upcoming events and updates. He mentioned the Identity Week and the City Hub event happening in Washington DC, and other events in Europe and Malaysia. He also noted the upcoming Open ID Foundation workshop and the Dcp working group meeting. 
 
 External Liaisons
 ============================
-CFPB
-------------
-- Had Followed up meeting regarding questions about membership makeup and other information.
-- Mark Haines will solicit feedback about OIDF draft standard setting organization application
-
-
-Canada
-------------
-- Shared FAPI2 milestones and CFPB updates with them
-- Mike will follow up this Friday
-- Call with Canada Open Banking team scheduled for 3rd week of September
-
-
-Chile
-------------
-- Will have outreach workshop on October 2nd or 3rd
-- Waiting for date confirmation
-- Will be hybrid workshop in Santiago to be led by John Bradley pending availability
-- Webinar in the morning for ecosystem participants
-- Q/A session for government officials in the afternoon
-- Will share details later
-- Elcio Calefi introduced OIDF to Accenture team supporting the banks association in Chile
-  - Scheduling a meeting to address their concerns
-
-
-SAMA
-------------
-- Joseph and Mike met with new SAMA director on  Monday Aug. 26
-- Shared with them the FAPI 2.0 status and milestones
-- Continuing to work on their FAPI2 transition plan scheduled for second half  of 2025
-
-FDX
-------------
-- Looking to partner w/OIDF on CFPB application
-- Meeting scheduled for Friday to prepare for in-person meeting in DC on September 13
-
-
-European Digital Identity Frameworks 
-------------
-Implementation acts public review will be closing this weekend - Sep 7
-
-
-Pull Requests
-===================
-PR #514 - attempt at address key compromise issue
-------------------------------------------------------------
-- Separated out from another PR to address key compromise from Cyber Safety Review Board report
-- Approved and will merge
-
-
-PR #513 - Add a note alerting readers to the fact bcp195 changes
-----------------------------------------------------------------------
--  Add note that BCP195 updates periodically and that implementers are expected to be compliant with the new changes within 12 months or sooner depending on nature of change
-- Dave to remove “should be” and change to “12 months if not sooner”
-- Will merge
-
-PR ##516 - next attempt at stateful credentials
-------------------------------------------------------------
-- Recommended implementers consider tradeoffs for stateful and stateless credentials
-- Fixed Reference to wrong RFC
-- Will merge
-
-
+No substantial updates. 
 
 Issues
 =============
-FAPI2 Security Profile
-------------------------------
-#425 - FAPI 2.0 Purpose and FAPI WG Scope
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-* Website text copied from charter which is outdated
-* Dave proposed some changes to the charter
-* Nat will confirm with OIDF consul regarding wording
+# 711: ID token signature validation
+-------------------------------------
+Dave, Aaron, Nat, Imran, Brian, and others discussed the need for explicit verification of #711 ID tokens in their security profile. They considered the implications of not validating tokens, the potential for non-repudiation scenarios, and the limitations of their security analysis. The team also discussed the possibility of creating a separate specification for OpenID Connect in conjunction with their current profile. 
 
+Brian expressed concerns about the disjoint and reactive nature of the current spec, suggesting a need for a more cohesive approach. Dave proposed reassigning the issue to the message signing spec and having a discussion with Dima and Philip. Nat suggested creating a small document providing guidance for those using FAPI with OpenID Connect. Dima agreed with these suggestions, noting that most ecosystems will likely use FAPI 2 in conjunction with OpenID Connect. Dave and Dima discussed the placement of a security profile within their project, with Dima suggesting it could be included in the ecosystem level profile. 
 
+Dave, Aaron, Dima, and Nat discussed the status of the Fedcm feature, which is currently experimental and at risk of not making it into the final API if there's insufficient interest. Dima expressed his intention to provide feedback on this.
 
-#633 - Implementations of FAPI2 Message Signing - Particularly HTTP Message Signatures
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-* Need implementations before spec can proceed to final
-* There are many implementations except for HTTP Signing. 
-* Test suite tests parts except for HTTP Signing. 
-* The callers agreed to split the draft into two and move forward with the part without HTTP signatures. 
-
-
-Spec Updates
-=============
-
-FAPI2 Security Profile
-------------------------------
-- All issues resolved
-- No disapproval for moving spec to 60 days public review
-- Will publish new revision of current spec 
-
-FAPI2 Message Signing
-------------------------------
-- Waiting for implementations of HTTP Message Signaures to move forward
-- Authlete is ready to provide an implementation
-- Many ecosystems are also waiting for Message Signing
-- Catch 22 situation
-- There was a suggestion remove HTTP Message Signatures and put it in 1.1
-- For HTTP Message Signatgures, clients need to obtain a public key from resource server to verify signatures from resource endpoints.
-- Resource servers need to provide mechanism to obtain public keys
-- Suggested to use OAuth 2.0 Protected Resource Metadata which is not final yet
-- RS would likely need to implement OAuth 2.0 Protected Resource Metadata
-- Many ecosystems are only concerned with signing authorization requests and responses
-- HTTP Message Signatures is not a concern for now but is implemented in UK and Europe
-- Berlin Group still using the cavage draft 
-- UK is using detached JWTS
-- Message Signing Spec still not address how to obtain the public keys to verify signatures, so interoperability and conformance might be a problem
-- At the moment, if conformance tests are developed, users would be expected to provide the public key as part of the configuration
-- There is a concern about OAuth 2.0 Protected Resource Metadata and usage in Federation cases and ecosystems that distribute keys from central repository
-- Proposal to separate Message Signing into 2 parts
-
-  - Signed authorization requests and responses
-  - HTTP Message Signatures
-
-- Dave will create an issue and PR to separate the Message Signing spec to  proceed to working group last call
-- Will also need to add missing people to acknowledgements
-
-FAPI 1 Errata
-------------------------------
-- Errata will go forward
-
-Implementation Guidance
-------------------------------
-- Should start work on this guidance
-
-CIBA
-------------------------------
-- There are issues remaining to work on
-
-
-FedCM
-------------------------------
-- Related to #689 - FAPI + FedCM
-- There is a discussion about Google’s FedCM API which offers some improvements to user experiences.
-- List the user’s recently used banks instead of listing the whole list
-- But browsers are reluctant to offer such features unless there is clear demand 
-- Need implementations and support for the FedCM group to demonstrate to browser that there is interest
-- Need to spread word among Fintechs and banks to show support 
-- Another catch 22 situation like Sign-in with Google
-
-
-
-
-
-Other Issues
------------------
-- N/A
+#689: FAPI + FedCM
+-----------------------
+Dave, Aaron, Dima, and Nat discussed the status of the Fedcm feature (#689), which is currently experimental and at risk of not making it into the final API if there's insufficient interest. Dima expressed his intention to provide feedback on this. Folks should chime in into the `issue <https://github.com/w3c-fedid/idp-registration/issues/2#issuecomment-2329702002>`_. 
 
 Any Other Business
 =========================
-- No additional items raised
+FAPI Scope Change and Overview Page text change
+---------------------------------------------------
+Dave also mentioned the need to update the working group's charter and website content, which is outdated. 
+For scope change, Nat will ask the foundation counsel what process is needed to make the scope smaller. 
+For the overview page, Nat will see if he can edit the page. (The issue #713 was created for this.) 
 
+Brian asked if Tony Nodelin still Co-chairs the working group. Technically he still does as he has not yet stepped down. Nat will ask Tony his intention. 
 
-The meeting was adjourned after addressing all agenda items.
+Nat asked the team to consider whether they're ready to start the security analysis on the Grant management.
+This issue will be taken up next week. 
+
+The meeting adjourned at 14:45 UTC
