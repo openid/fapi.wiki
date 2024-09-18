@@ -26,9 +26,9 @@ Roll Call
 
 Events
 ===========
-OIDF NIST 800-63 Feedback Sessions
+OIDF NIST SP800-63-4 Feedback Sessions
 ------------------------------------------
-OIDF NIST 800-63 Feedback Sessions tomorrow and Friday. In these workshops, we will discuss the draft, gather community inputs, and form the OIDF's formal response. https://openid.net/nist-800-63-feedback-sessions/
+OIDF NIST SP 800-63 Feedback Sessions tomorrow and Friday. In these workshops, we will discuss the draft, gather community inputs, and form the OIDF's formal response. https://openid.net/nist-800-63-feedback-sessions/
 
 OIDF co-hosting mDL hackathons with CA DMV
 -----------------------------------------------
