@@ -43,7 +43,7 @@ There is also a reception planned in conjunction with it.
 
 DCP WG F2F
 ---------------
-DCP WG on Monday AM also at Cisco for those interested. Registration is open and required: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
+DCP WG on Monday AM prior IIW also at Cisco for those interested. Registration is open and required: https://www.eventbrite.com/e/oidf-dcp-working-group-hybrid-meeting-at-cisco-monday-october-28-2024-tickets-991309442227.
 
 OSW 2024
 --------------
