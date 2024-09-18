@@ -112,24 +112,24 @@ Issues
 =============
 #716: RFC6125 is obsolete
 -------------------------------
-#716
-
-In the secretariat review, it was pointed out the RFC6125 is obsolete. 
-
-It is superseded by https://datatracker.ietf.org/doc/rfc9525/
+* #716 
+* In the secretariat review, it was pointed out the RFC6125 is obsolete. 
+* It is superseded by https://datatracker.ietf.org/doc/rfc9525/
+* Need to investigate and potentially update
 
 #714: Multiple HTTP message signatures in a single HTTP message
 --------------------------------------------------------------------
-#714
-
-Taka's proposal was accepted and the issue was assigned to Dave. 
+* #714
+* Taka's proposal for handling multiple signatures with tags
+* General agreement, will create PR after other spec changes
+* The issue was assigned to Dave. 
 
 #713: FAPI Overview Page text change
 ------------------------------------------
-#713
-
-It was pointed out that the change implemented was incomplete. 
-Nat will further fix the page. 
+* #713
+* Some changes made to FAPI page on OpenID Foundation website
+* Additional updates needed for overview section
+* Nat will further fix the page. 
 
 Miscellaneous 
 =======================
@@ -140,5 +140,14 @@ Miscellaneous
 Any Other Business
 =========================
 None. 
+
+Action Items
+===================
+* Dave to push back on unnecessary security considerations for attacker model
+* Dave to investigate RFC 9525 and potential updates needed
+* Dave to draft IANA registration email for JARM
+* Dave to prepare for last call on FAPI 1 Errata
+* Dave to create PR for HTTP signing multiple signatures proposal after other changes
+* Nat to update FAPI overview section on website
 
 The meeting adjourned at 14:50 UTC
