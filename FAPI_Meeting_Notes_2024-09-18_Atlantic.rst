@@ -37,9 +37,12 @@ OIDF co-hosting mDL hackathons with CA DMV on 10/1 at the CHM and 11/1 in Sacram
 SIDI Hub Japan
 -------------------
 Oct 25 – SIDI Hub Japan in Tokyo being hosted by the Japanese Government: https://sidi-hub.community/summits/
-OIDF workshop on Monday, October 28th prior to IIW at Cisco in San Jose. Registration is open and required: https://openid.net/registration-oidf-workshop-cisco-october-28-2024/
 
 There is also a reception planned in conjunction with it. 
+
+OIDF Workshop
+------------------
+OIDF workshop on Monday, October 28th prior to IIW at Cisco in San Jose. Registration is open and required: https://openid.net/registration-oidf-workshop-cisco-october-28-2024/
 
 DCP WG F2F
 ---------------
