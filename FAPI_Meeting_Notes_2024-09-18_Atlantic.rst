@@ -134,7 +134,7 @@ Issues
 Miscellaneous 
 =======================
 * JARM has not completed the IANA submission for OAuth parameters. Dave will pick it up. 
-* FAPI1 WGLC to be made. 
+* FAPI1 errata WGLC to be made. 
 * Tom will follow up with the scope change process next week. 
 
 Any Other Business
