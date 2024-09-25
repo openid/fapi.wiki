@@ -22,7 +22,7 @@ Roll Call
 * Filip Skokan
 * Dima Postnikov
 * Hideki Ikeda
-Kelley Burgin
+* Kelley Burgin
 * Kosuke Koiwai
 * Lukasz Jaromin
 * Mark Andrus
@@ -41,36 +41,55 @@ External Liaisons
 USA
 ----------
 * LoI with FDX imminent. OIDF is readying the application to be SDO to CFPB but we might not do so depending on how the deal with FDX goes. 
-* FDX has applied to be SDO to CFPB. 
+* FDX has applied to be SDO to CFPB. https://files.consumerfinance.gov/f/documents/cfpb_application-standard-setting-body-financial-data-exchange.pdf
 * CFPB ruling expected in October. 
 * The first bank will be online six months after. 
 
 Canada
 -----------
-Probably going with FAPI2. 
-It will be two years away from the first bank going live. 
+* Recent meeting with Canadian regulator
+* Timeline for implementation is about 2 years behind the US
+* FAPI 2 likely to be used
+* FDX may be the managing entity if they can set up an organization in Canada
 
 Chile
 ------------
-An outreach workshop is being coordinated. Oct 2. Hybrid. 
-John Bradley will be locally representing. Joseph, Mike, Domingos will be attending remotely. 
+* Workshop planned with CMF on October 2nd
+* John Bradley to participate in person; Mike, Mark Hain, and Joseph Heenan presenting remotely
+* Registration link to be shared with working group mailing list
 
 UAE
 ------------
-Still waiting on the mock bank issues to be resolved.
+* Waiting for mock bank (Ozone) to be ready for conformance test development
+* Profile using PAR (Pushed Authorization Requests) and rich authorization requests
 
 PRs
 ======
-518: ID token signing
+518 - ID token signing
 ---------------------------
-https://bitbucket.org/openid/fapi/pull-requests/518
+* https://bitbucket.org/openid/fapi/pull-requests/518
+* Dima Postnikov addressed most comments
+* Awaiting further review
 
-The PR is waiting for reviews. Please do review. 
-
-
+519 - HTTP Signing:
+--------------------------
+* Dave Tonge needs to email the working group for adoption of the separate spec
+* Mainly involves pulling out HTTP signing into a separate specification
 
 Issues
 =============
+#716 - RFC6125 is obsolete:
+-----------------------------
+* #716 
+* Brian reviewed the updated RFC reference and found it sufficient
+* Dave will incorporate the change, allowing time for review during the public review period
+
+#718 - Signature-req and signature-input-req:
+-------------------------------------------------
+* New issue from Taka regarding implementation of HTTP signing
+* Concerns about linking signed requests/responses
+* Current wording may need clarification
+* Dave will make notes and address the issue
 
 #713: FAPI Overview Page text change
 ------------------------------------------
@@ -84,11 +103,10 @@ None.
 
 Action Items
 ===================
-* Dave to push back on unnecessary security considerations for attacker model
-* Dave to investigate RFC 9525 and potential updates needed
-* Dave to draft IANA registration email for JARM
-* Dave to prepare for last call on FAPI 1 Errata
-* Dave to create PR for HTTP signing multiple signatures proposal after other changes
-* Nat to check back on the scope change. 
+* Dave to incorporate changes for Issue #716
+* Dave to address and clarify Issue #718
+* Working group to wait for the process document vote results before proceeding with charter changes
+* Nat to review the process for charter changes and report back next week
+* (NOTE: Items from the last week still remains)
 
 The meeting adjourned at 14:30 UTC
