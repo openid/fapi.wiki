@@ -78,10 +78,6 @@ Issues
 * Text change is complete. 
 * Some discussion on whether 1) Removal of "Financial" makes the scope broader 2) charter change will be simpler to wait until the process document change is implemented.  
 
-Miscellaneous 
-=======================
-* 
-
 Any Other Business
 =========================
 None. 
