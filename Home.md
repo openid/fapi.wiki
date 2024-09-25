@@ -2,28 +2,7 @@
 
 Welcome to the Official OIDF FAPI WG wiki! 
 
-## Call number
-
-We really recommend you to join by GoToMeeting App, but if you absolutely have to join by phone, here are the numbers: 
-
-* Australia: +61 2 9091 7603
-* Austria: +43 7 2081 5337
-* Belgium: +32 28 93 7002
-* Canada: +1 (647) 497-9373
-* Denmark: +45 32 72 03 69
-* Finland: +358 942 72 0972
-* France: +33 170 950 590
-* Germany: +49 692 5736 7300
-* Ireland: +353 15 360 756
-* Italy: +39 0 230 57 81 80
-* Netherlands: +31 202 251 001
-* New Zealand: +64 9 282 9510
-* Norway: +47 21 93 37 37
-* Spain: +34 932 75 1230
-* Sweden: +46 853 527 818
-* Switzerland: +41 315 2081 00
-* United Kingdom: +44 20 3713 5011
-* United States: +1 (224) 501-3316
+Working Group Page is located at [https://openid.net/wg/fapi/](https://openid.net/wg/fapi/)
 
 ## Current Drafts
 
@@ -65,13 +44,15 @@ This page is not always updated, so it is better to go to the above link to find
 
 ### 2022
 
-* [[FAPI Meeting Notes 2022]]
+* [[FAPI Meeting Notes 2022]] <-- Go here for the archive of all the meetings in 2022.
 
 ### 2023
 
-* [[FAPI Meeting Notes 2023]]
+* [[FAPI Meeting Notes 2023]] <-- Go here for the archive of all the meetings in 2023. 
 
 ### 2024
+
+* [[FAPI Meeting Notes 2024]] <-- Go here for the archive of all the meetings in 2024.
 
 The list is very incomplete. 
 Please go to the [auto-generated page](https://bitbucket.org/openid/fapi/wiki/browse/) for a complete list. 
