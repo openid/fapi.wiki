@@ -37,7 +37,14 @@ OIDF calendar on website is current: https://openid.net/calendar/
 
 Liaison/Ext Org
 ==================
-NA
+Chilean open banking
+* Mike, lee and Joseph are currently meeting with Chilean team for workshop ion open finance. 
+
+FDX
+
+* FDX Applied for Standard body in CFPB. 
+* OIDF published open letter to CFPB. 
+* OIDF is exploring via FDX or direct application to CFPB.
 
 
 Issues & PRs
@@ -48,8 +55,8 @@ Issue # 719: Error Codes for HTTP message signatures
 https://bitbucket.org/openid/fapi/issues/719/error-codes-for-http-message-signatures 
 
 
-Issue #424 : FAPI 2.0 Purpose and FAPI WG scope
-* Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process.
+Issue # 425  : FAPI 2.0 Purpose and FAPI WG scope
+* Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process. https://bitbucket.org/openid/fapi/issues/425/fapi-20-purpose-and-fapi-wg-scope
 
 FAPI 2.0 Update
 ===============
