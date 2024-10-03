@@ -43,23 +43,28 @@ NA
 Issues & PRs
 
 ===========   
-Issue # 704
-----------
-https://bitbucket.org/openid/fapi/issues/704/consider-recommendations-from-cyber-safety
 
-Dima has provided 4 recommendation on this issue. Please review and provide comments to Issue#704
-PR # 505
---------
- (Merged). for issue 694
+Issue # 719: Error Codes for HTTP message signatures
+https://bitbucket.org/openid/fapi/issues/719/error-codes-for-http-message-signatures 
 
-PR# 506/507/508
----------------
-https://bitbucket.org/openid/fapi/pull-requests/506
-Mostly Approved by team. 
+
+Issue #424 : FAPI 2.0 Purpose and FAPI WG scope
+* Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process.
+
+FAPI 2.0 Update
+===============
+
+* Few editorial updating pending. Focusing on ensuring consistency, clarity and accuracy 
+* There might be delay in Finalizing specs. 
+* After updates it will go through final review process. 
+* request to review FAPI 1 errata Issue # 712 https://bitbucket.org/openid/fapi/issues/712/fapi1-errata
+* Dave and Mark are going to final editorial updates
+* Dave (any volunteers??) to address HTTP Signatures and CIBA issues.
+
 
 Misc 
 ===========
-* Anoop will not be able to join 08-22-2024 @5pm PST call
+ 
  
 Next Call
 ==============================
