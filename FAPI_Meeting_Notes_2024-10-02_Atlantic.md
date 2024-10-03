@@ -19,10 +19,10 @@ Apologies: Nat, Mike, Les, Joseph
 
 1. Roll Call 
 2. Adoption of Agenda
-3. Events
-4. External Orgs & Liaisons
-5. PRs
-6. Issues
+3. Events & External Orgs Updates
+4. PRs
+5. Issues
+6. FAPI2 Spec Updates
 7. AOB
 
 ## Events and External Org Updates
