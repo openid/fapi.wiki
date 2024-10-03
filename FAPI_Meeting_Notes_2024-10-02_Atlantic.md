@@ -2,7 +2,19 @@
 * Date&Time: 2024-10-02 14:00 UTC
 * Location: Zoom
 
-## Attendees
+## Agenda
+
+1. Roll Call 
+2. Adoption of Agenda
+3. Events & External Orgs Updates
+4. PRs
+5. Issues
+6. FAPI2 Spec Updates
+7. AOB
+
+## 1. Roll Call
+
+Attendees: 
 
 - Dave Tonge (Chair)
 - Elizabeth Garber (OIDF)
@@ -15,17 +27,8 @@
 
 Apologies: Nat, Mike, Les, Joseph
 
-## Agenda
 
-1. Roll Call 
-2. Adoption of Agenda
-3. Events & External Orgs Updates
-4. PRs
-5. Issues
-6. FAPI2 Spec Updates
-7. AOB
-
-## Events and External Org Updates
+## 2. Events and External Org Updates
 
 ### Chile Open Finance Workshop
 - Mike, Les, and Joseph are currently meeting with the Chilean team for an outreach workshop on open finance.
@@ -38,13 +41,13 @@ Apologies: Nat, Mike, Les, Joseph
 - OIDF is exploring partnership with FDX and potentially making a direct application to CFPB.
 - A subgroup of the OIDF board is looking at different ways to progress this.
 
-## PRs and Specification Updates
+## 3. PRs and Specification Updates
 
 - One outstanding PR for separating the HTTP signing part from the message signing spec. Email sent to the mailing list for feedback.
 - FAPI 1 errata announcement sent to the mailing list. Review requested (Issue #712).
 - FAPI 2 final spec is nearly complete, with final editorial bits being addressed.
 
-## Issues Discussed
+## 4. Issues Discussed
 
 ### [Issue #719](https://bitbucket.org/openid/fapi/issues/719/error-codes-for-http-message-signatures): Error Codes for HTTP Message Signatures
 
@@ -59,7 +62,7 @@ Apologies: Nat, Mike, Les, Joseph
 - Nat posted confirmation of previous discussion.
 - Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process.
 
-## FAPI 2 Specification Update
+## 5. FAPI 2 Specification Update
 
 Dave Tonge provided an update on the progress of the FAPI 2 final specification:
 
@@ -83,7 +86,7 @@ The working group members were not asked for any specific actions related to the
 2. Complete final editorial updates for FAPI 2 spec - Dave and Mark
 3. Address remaining HTTP signature and CIBA issues - Dave (or volunteers)
 
-## AOB
+## 6. AOB
 
 - No additional items discussed.
 
