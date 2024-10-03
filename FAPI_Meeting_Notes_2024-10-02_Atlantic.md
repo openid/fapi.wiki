@@ -1,4 +1,4 @@
-# FAPI Working Group Meeting Notes - October 2, 2024
+# FAPI Working Group Meeting Notes - 2024-10-02
 * Date&Time: 2024-10-02 14:00 UTC
 * Location: Zoom
 
@@ -58,6 +58,24 @@ Apologies: Nat, Mike, Les, Joseph
 
 - Nat posted confirmation of previous discussion.
 - Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process.
+
+## FAPI 2 Specification Update
+
+Dave Tonge provided an update on the progress of the FAPI 2 final specification:
+
+- The specification is nearing completion, with only a few final editorial updates remaining.
+- Dave mentioned having a discussion with Mark earlier that day regarding these final editorial changes.
+- While specific details of the editorial updates were not provided in the meeting, they are likely focused on ensuring consistency, clarity, and accuracy throughout the document.
+- The delay in finalizing the specification was acknowledged, with Dave apologizing for the extended timeline.
+- Despite the delay, the update suggests that the publication of the FAPI 2 final specification is imminent.
+
+### Next Steps:
+
+1. Dave and Mark to complete the final editorial revisions.
+2. Once editorial changes are implemented, the specification will likely go through a final review process.
+3. After the review, assuming no major issues are found, the FAPI 2 final specification should be ready for publication.
+
+The working group members were not asked for any specific actions related to the FAPI 2 specification at this time, but they should anticipate its release in the near future and be prepared for any potential implementation considerations that may arise from the final version.
 
 ## Action Items
 
