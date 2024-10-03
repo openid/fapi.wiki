@@ -1,4 +1,6 @@
 # FAPI Working Group Meeting Notes - October 2, 2024
+* Date&Time: 2024-10-02 14:00 UTC
+* Location: Zoom
 
 ## Attendees
 
