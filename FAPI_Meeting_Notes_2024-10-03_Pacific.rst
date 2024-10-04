@@ -14,15 +14,15 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:  
-* Regrets:   
+* Attendees:  Nat, Mark, Anoop, Bjorn, Dima. Ralph
+* Regrets:    
 
 Events Update
 ================= 
   
 OIDF Workshop Fall
 ---------------------
-* OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW. Location yet to be determined. 
+* OIDF workshop in the Mountain View area on Monday, October 28th prior to IIW. Location will be at CISCO, California
 
 2025 Events
 -----------------------------
@@ -53,7 +53,7 @@ Issues & PRs
 
 Issue # 719: Error Codes for HTTP message signatures
 https://bitbucket.org/openid/fapi/issues/719/error-codes-for-http-message-signatures 
-
+- Needs discussion. Since this separated out for now we can review later.
 
 Issue # 425  : FAPI 2.0 Purpose and FAPI WG scope
 * Agreed to wait for the adoption of new OpenID processes (expected this month) which will clarify the rechartering process. https://bitbucket.org/openid/fapi/issues/425/fapi-20-purpose-and-fapi-wg-scope
@@ -71,7 +71,8 @@ FAPI 2.0 Update
 
 Misc 
 ===========
- 
+ * Section 5.5 in https://openid.bitbucket.io/fapi/fapi-2_0-security-profile.html#name-main-differences-to-fapi-10 . Review to see if we can remove from spec and may be move to https://openid.net/what-are-the-differences-between-fapi-1-0-and-fapi-2-0-and-what-do-they-mean-to-you/. (or implementation guide).
+
  
 Next Call
 ==============================
