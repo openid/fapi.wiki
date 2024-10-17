@@ -51,7 +51,7 @@ FAPI 2.0 Update
  
 Misc 
 ===========
-  
+* Anoop is not available for 10/31/2024 Pacific call
  
 Next Call
 ==============================
