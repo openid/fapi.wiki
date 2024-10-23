@@ -67,13 +67,13 @@ PR #521 - Attacker Model Document
 
 Issues Discussion
 =======================
-1. Issue #724 - use_mtls_endpoint_aliases naming
+Issue #724 - use_mtls_endpoint_aliases naming
 ----------------------------------------------------
    * Awaiting response from Mike
    * Current naming follows existing metadata convention
    * Further clarification may be needed for new readers
 
-2. Issue #715 - JARM IANA Registrations
+Issue #715 - JARM IANA Registrations
 ---------------------------------------------
    * Brian Campbell volunteered to make the technical changes
    * Process for republishing and implementation needs to be determined
