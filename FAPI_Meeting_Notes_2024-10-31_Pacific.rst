@@ -30,7 +30,7 @@ Liaison/Ext Org
 **CFPB rule**
 
 * CFPB rule published on October 22, 2024
-* Link to Rule - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
+* Link to CFPB Ruling (Oct 22 2024) - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
 
 
 Issues & PRs
