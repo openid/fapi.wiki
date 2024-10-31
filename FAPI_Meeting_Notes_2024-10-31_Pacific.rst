@@ -28,6 +28,7 @@ OIDF calendar on website is current: https://openid.net/calendar/
 Liaison/Ext Org
 ==================
 **CFPB rule**
+
 * CFPB rule published on October 22, 2024
 * Link to Rule - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
 
