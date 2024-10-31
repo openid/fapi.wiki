@@ -19,13 +19,7 @@ Roll Call (Anoop)
 
 Events Update
 ================= 
-   
-2025 Events
------------------------------
-Planning for 2025 events and update of OIDF calendar
-
-Send 2025 events information to mike.leszcz@oidf.org
-
+* IETF 121 meeting scheduled for the next week. 
 
 OIDF calendar
 -----------------------------
@@ -33,12 +27,31 @@ OIDF calendar on website is current: https://openid.net/calendar/
 
 Liaison/Ext Org
 ==================
- 
+**CFPB rule**
+* CFPB rule published on October 22, 2024
+* Link to Rule - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
 
 
 Issues & PRs
 
 ===========   
+# Issue 724 - Naming convention 
+* https://bitbucket.org/openid/fapi/issues/724/use_mtls_endpoint_aliases-name
+* Naming clarification needed (use_mtls_endpoint_aliases).
+
+# Issue 715 - JARM - IANA registration
+* https://bitbucket.org/openid/fapi/issues/715/jarm-iana-registrations-are-missing 
+* Brain C to update changes needed.
+* Publishing and implementation process to be determined. 
+
+# PR 522 - Audience/Issuer Discussion
+* Extended discussion on audience claim requirements
+* Key Points to discuss
+* * Whether to enforce string-only audience values vs. allowing arrays
+* * Interoperability concerns with strict enforcement
+* * Migration challenges for existing FAPI 1.0 implementations
+* * Security implications of different approaches
+
 
 
 FAPI 2.0 Update
