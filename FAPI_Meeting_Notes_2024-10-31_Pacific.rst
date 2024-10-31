@@ -35,16 +35,19 @@ Liaison/Ext Org
 Issues & PRs
 
 ===========   
-# Issue 724 - Naming convention 
+**# Issue 724 - Naming convention** 
+
 * https://bitbucket.org/openid/fapi/issues/724/use_mtls_endpoint_aliases-name
 * Naming clarification needed (use_mtls_endpoint_aliases).
 
-# Issue 715 - JARM - IANA registration
+**# Issue 715 - JARM - IANA registration**
+
 * https://bitbucket.org/openid/fapi/issues/715/jarm-iana-registrations-are-missing 
 * Brain C to update changes needed.
 * Publishing and implementation process to be determined. 
 
-# PR 522 - Audience/Issuer Discussion
+**# PR 522 - Audience/Issuer Discussion**
+
 * Extended discussion on audience claim requirements
 * Key Points to discuss
 * * Whether to enforce string-only audience values vs. allowing arrays
