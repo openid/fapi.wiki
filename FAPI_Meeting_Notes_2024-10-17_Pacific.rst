@@ -6,6 +6,8 @@ Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09
 
 
 ******** Call did not happen due to low attendance (team was busy with event) *********
+=======================================================================================
+
 
 
 .. sectnum:: 
