@@ -68,11 +68,6 @@ Issues & PRs
 
 FAPI 2.0 Update
 ===============
-* Certification Update 
-* *     Certifications now open for:
-* *         FAPI 2 Security Profile and Message Signing Implementers Draft with DPoP
-* *     Official communication pending and Will be announced on OpenID.net and mailing list
-
  
 Misc 
 ===========
