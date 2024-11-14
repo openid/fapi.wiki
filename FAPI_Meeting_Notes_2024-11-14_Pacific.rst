@@ -69,9 +69,10 @@ FAPI 2.0 Update
  
 Misc 
 ===========
-  * Backlog new items 
+* Backlog new items 
+* 11/28/2024 is holiday in US. 
  
 Next Call
 ==============================
 Next call will be an Pacific Call. 
-Next Pacific call will be in two weeks (11-13-2024 @ 5pm PST) UTC - 11-14-2024 1:00 AM.
+Next Pacific call will be in two weeks (11-28-2024 @ 5pm PST) UTC - 11-29-2024 1:00 AM.
