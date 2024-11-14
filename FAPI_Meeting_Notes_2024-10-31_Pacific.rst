@@ -69,12 +69,9 @@ Issues & PRs
 FAPI 2.0 Update
 ===============
 * Certification Update 
-    * * Joseph Heenan announced:
 * *     Certifications now open for:
-* *         FAPI 2 Security Profile
-* *         Message Signing Implementers Draft with DPoP
-* *     Official communication pending
-* *     Will be announced on OpenID.net and mailing list
+* *         FAPI 2 Security Profile and Message Signing Implementers Draft with DPoP
+* *     Official communication pending and Will be announced on OpenID.net and mailing list
 
  
 Misc 
