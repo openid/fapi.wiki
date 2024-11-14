@@ -29,7 +29,10 @@ OIDF calendar on website is current: https://openid.net/calendar/
 Liaison/Ext Org
 ==================
   
+**CFPB rule**
 
+* CFPB rule published on October 22, 2024
+* Link to CFPB Ruling (Oct 22 2024) - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
 
 Issues & PRs
 
@@ -58,11 +61,15 @@ Issues & PRs
 
 FAPI 2.0 Update
 ===============
+* Certification Update 
+* *     Certifications now open for:
+* *         FAPI 2 Security Profile and Message Signing Implementers Draft with DPoP
+* *     Official communication pending and Will be announced on OpenID.net and mailing list
 
  
 Misc 
 ===========
- 
+  * Backlog new items 
  
 Next Call
 ==============================
