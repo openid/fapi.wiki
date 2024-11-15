@@ -15,12 +15,12 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees: Nat, Mark, Adam, Anoop, Dima
+* Attendees: Nat, Mark, Adam, Anoop, Dima, ED
 * Regrets:    
 
 Events Update
 ================= 
- 
+  
 
 OIDF calendar
 -----------------------------
@@ -41,23 +41,26 @@ Issues & PRs
 
 * https://bitbucket.org/openid/fapi/issues/724/use_mtls_endpoint_aliases-name
 * Naming clarification needed (use_mtls_endpoint_aliases).
+https://bitbucket.org/openid/fapi/pull-requests/523 
 
 **# Issue 715 - JARM - IANA registration**
 
 * https://bitbucket.org/openid/fapi/issues/715/jarm-iana-registrations-are-missing 
 * Brain C to update changes needed.
 * Publishing and implementation process to be determined. 
+https://bitbucket.org/openid/fapi/pull-requests/524
 
 **# PR 522 - Audience/Issuer Discussion**
 
 * Extended discussion on audience claim requirements
 * Key Points to discuss
-* * Whether to enforce string-only audience values vs. allowing arrays
+* * Whether to enforce string-only audience value vs. allowing arrays audience
 * * Interoperability concerns with strict enforcement
 * * Migration challenges for existing FAPI 1.0 implementations
 * * Security implications of different approaches
 
-
+https://bitbucket.org/openid/fapi/pull-requests/522/overview. 
+Please add comments to PR. 
 
 FAPI 2.0 Update
 ===============
@@ -67,10 +70,18 @@ FAPI 2.0 Update
 * *     Official communication pending and Will be announced on OpenID.net and mailing list
 
  
+Next Year backlog : 
+* FAPI Advice : 
+https://bitbucket.org/openid/fapi/src/master/FAPI_2_0_Implementation_Advice.md
+* Certification Suite for FAPi 2.0
+* Able to track ecosystem FAPI (1 and 2) deployment and show in Website (openID).
+* Training on implementation of FAPI.  
+
+
 Misc 
 ===========
 * Backlog new items 
-* 11/28/2024 is holiday in US. 
+* 11/28/2024 is holiday in US. Closer to time decide if we can call. 
  
 Next Call
 ==============================
