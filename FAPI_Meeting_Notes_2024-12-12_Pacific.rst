@@ -48,6 +48,10 @@ Issues
 * * Consensus that "invalid_request" is appropriate error code
 * * Discussion of T-Mobile US requiring sender-constrained tokens for new APIs
 * * Noted that some implementations may need to support both DPoP and non-DPoP flows
+* API 1 Errata (Issue #712) - Private key JWT language to be imported from FAPI 2 - New issue created to track this
+* JARM IANA Registrations (Issue #715) - Fixed through merged PR
+* Working Group Purpose and Scope (Issue #425) - Awaiting details on new rechartering process - Need to align with current working group activities
+
 
 Merged PRs
 ==========
@@ -70,24 +74,23 @@ PR Discussion
 
 
 FAPI 2.0 Update
-===============
-* Certification Update 
-* *     Certifications now open for:
-* *         FAPI 2 Security Profile and Message Signing Implementers Draft with DPoP
-* *     Official communication pending and Will be announced on OpenID.net and mailing list
+=============== 
 
- 
-Next Year backlog : 
-* FAPI Advice : 
-https://bitbucket.org/openid/fapi/src/master/FAPI_2_0_Implementation_Advice.md
-* Certification Suite for FAPi 2.0
-* Able to track ecosystem FAPI (1 and 2) deployment and show in Website (openID).
-* Training on implementation of FAPI.  
+* Final Review Process
+* * Agreement to restart the public review process
+* * Message Signing spec to be handled separately
+* * One PR remaining for HTTP signatures separation
+
+* FAPI 1.0 Maintenance
+* * Discussion of potential FAPI 1.1 vs errata approach for security updates
+* * Waiting for clarification on what changes can be included in errata
+* * Need to balance supporting existing ecosystems while encouraging FAPI 2 adoption
+* * Consideration of certification implications
 
 
 Misc 
 ===========
-* Backlog new items 
+
 * Anoop vacation 12/16/24 to 01/06/2025. 
 * * Should we have call on 12/26/2024 and 01/02/2025. 
 
