@@ -50,10 +50,11 @@ Issues
 * JARM IANA Registrations (Issue #715) - Fixed through merged PR
 * Working Group Purpose and Scope (Issue #425) - Awaiting details on new rechartering process - Need to align with current working group activities
 
+PRs
+====
 
 Merged PRs
-==========
-
+----------
 * PR #523 - IANA registration section updates
 * PR #524 - JAR errata fixes
 * PR #525 - Name spelling correction
