@@ -40,9 +40,9 @@ Liaison/Ext Org
 * * ~350 organizations using FAPI 2 for e-prescriptions
 * * Blog post planned about successful FAPI 2 adoption
 
-Issues & PRs
+Issues
+======
 
-===========   
 * DPoP Error Code Discussion (from Atlantic call)
 * * Question raised about error codes when clients don't send required DPoP requests
 * * Consensus that "invalid_request" is appropriate error code
@@ -56,6 +56,17 @@ Merged PRs
 * PR #524 - JAR errata fixes
 * PR #525 - Name spelling correction
 
+PR Discussion
+=============
+ 
+* PR #522 :
+* * Extended discussion on client requirements
+* * Concerns about implementation complexity during transition period
+* * Agreement to merge based on working group consensus despite not being unanimous
+* * Decision to document reasoning in PR comments
+* PR #528 - Editorial changes to correct numbering
+* PR #526 - Document link updates
+* PR #519 - Separating HTTP signing (pending merge resolution)
 
 
 FAPI 2.0 Update
