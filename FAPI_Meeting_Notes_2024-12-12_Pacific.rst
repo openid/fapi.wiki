@@ -33,39 +33,22 @@ OIDF calendar on website is current: https://openid.net/calendar/
 
 Liaison/Ext Org
 ==================
-  
-**CFPB rule**
-
-* CFPB rule published on October 22, 2024
-* Link to CFPB Ruling (Oct 22 2024) - https://www.consumerfinance.gov/rules-policy/final-rules/required-rulemaking-on-personal-financial-data-rights/ 
+* UAE Workshop completed and recording is on OIDF website.  
+* UAE certification is opening soon and step-step guide has been developed.
+* OIDF/FAPI overview presentation planned for UAE Central Bank officials
+* Norway Health ID
+* * ~350 organizations using FAPI 2 for e-prescriptions
+* * Blog post planned about successful FAPI 2 adoption
 
 Issues & PRs
 
 ===========   
-**# Issue 724 - Naming convention** 
+* DPoP Error Code Discussion
+    Question raised about error codes when clients don't send required DPoP requests
+    Consensus that "invalid_request" is appropriate error code
+    Discussion of T-Mobile US requiring sender-constrained tokens for new APIs
+    Noted that some implementations may need to support both DPoP and non-DPoP flows
 
-* https://bitbucket.org/openid/fapi/issues/724/use_mtls_endpoint_aliases-name
-* Naming clarification needed (use_mtls_endpoint_aliases).
-https://bitbucket.org/openid/fapi/pull-requests/523 
-
-**# Issue 715 - JARM - IANA registration**
-
-* https://bitbucket.org/openid/fapi/issues/715/jarm-iana-registrations-are-missing 
-* Brain C to update changes needed.
-* Publishing and implementation process to be determined. 
-https://bitbucket.org/openid/fapi/pull-requests/524
-
-**# PR 522 - Audience/Issuer Discussion**
-
-* Extended discussion on audience claim requirements
-* Key Points to discuss
-* * Whether to enforce string-only audience value vs. allowing arrays audience
-* * Interoperability concerns with strict enforcement
-* * Migration challenges for existing FAPI 1.0 implementations
-* * Security implications of different approaches
-
-https://bitbucket.org/openid/fapi/pull-requests/522/overview. 
-Please add comments to PR. 
 
 FAPI 2.0 Update
 ===============
