@@ -20,12 +20,10 @@ Roll Call (Anoop)
 
 Events Update
 ================= 
-  
-
 * OAuth Security Workshop 2025 (February 26-28, 2025) Location: Reykjavik, Iceland
-OIDF is a sponsor
-Final deadline for presentation submissions: January 12, 2025
-Certification team will meet prior to workshop
+* * OIDF is a sponsor
+* * Final deadline for presentation submissions: January 12, 2025
+* * Certification team will meet prior to workshop
 
 OIDF calendar
 -----------------------------
@@ -61,7 +59,7 @@ Merged PRs
 * PR #525 - Name spelling correction
 
 PR Discussion
-=============
+--------------
  
 * PR #522 :
 * * Extended discussion on client requirements
