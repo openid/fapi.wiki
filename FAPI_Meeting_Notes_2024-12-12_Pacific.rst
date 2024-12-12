@@ -50,6 +50,8 @@ Issues & PRs
 * * Noted that some implementations may need to support both DPoP and non-DPoP flows
 
 Merged PRs
+==========
+
 * PR #523 - IANA registration section updates
 * PR #524 - JAR errata fixes
 * PR #525 - Name spelling correction
