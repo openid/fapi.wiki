@@ -43,11 +43,17 @@ Liaison/Ext Org
 Issues & PRs
 
 ===========   
-* DPoP Error Code Discussion
-    Question raised about error codes when clients don't send required DPoP requests
-    Consensus that "invalid_request" is appropriate error code
-    Discussion of T-Mobile US requiring sender-constrained tokens for new APIs
-    Noted that some implementations may need to support both DPoP and non-DPoP flows
+* DPoP Error Code Discussion (from Atlantic call)
+* * Question raised about error codes when clients don't send required DPoP requests
+* * Consensus that "invalid_request" is appropriate error code
+* * Discussion of T-Mobile US requiring sender-constrained tokens for new APIs
+* * Noted that some implementations may need to support both DPoP and non-DPoP flows
+
+Merged PRs
+* PR #523 - IANA registration section updates
+* PR #524 - JAR errata fixes
+* PR #525 - Name spelling correction
+
 
 
 FAPI 2.0 Update
