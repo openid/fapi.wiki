@@ -101,4 +101,4 @@ Misc
 Next Call
 ==============================
 Next call will be an Pacific Call. 
-Next Pacific call will be in two weeks (12-27-2024 @ 5pm PST) UTC - 12-27-2024 1:00 AM.
+Next Pacific call will be in Next year (01-16-2025 @ 5pm PST) UTC - 01-17-2025 1:00 AM.
