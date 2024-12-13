@@ -15,7 +15,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:  
+* Attendees:  Nat, Dina, Adam, Anoop
 * Regrets:    
 
 Events Update
@@ -46,7 +46,7 @@ Issues
 * * Consensus that "invalid_request" is appropriate error code
 * * Discussion of T-Mobile US requiring sender-constrained tokens for new APIs
 * * Noted that some implementations may need to support both DPoP and non-DPoP flows
-* API 1 Errata (Issue #712) - Private key JWT language to be imported from FAPI 2 - New issue created to track this
+* FAPI 1 Errata (Issue #712) - Private key JWT language to be imported from FAPI 2 - New issue created to track this
 * JARM IANA Registrations (Issue #715) - Fixed through merged PR
 * Working Group Purpose and Scope (Issue #425) - Awaiting details on new rechartering process - Need to align with current working group activities
 
@@ -76,12 +76,16 @@ FAPI 2.0 Update
 =============== 
 
 * Final Review Process
-* * Agreement to restart the public review process
+* * Agreement to restart the public review process 
+* * * Final Specification public review period: Monday, December 9, 2024 to Friday, February 7, 2025 (60 days)
+* * * Final Specification vote announcement: Saturday, January 25, 2025
+* * * Final Specification early voting opens: Saturday, February 1, 2025 
+* * * Final Specification voting period: Saturday, February 8, 2024 to Saturday, February 15, 2025 (7 days)*
 * * Message Signing spec to be handled separately
 * * One PR remaining for HTTP signatures separation
 
 * FAPI 1.0 Maintenance
-* * Discussion of potential FAPI 1.1 vs errata approach for security updates
+* * Discussion of potential FAPI 1.1 vs errata approach for security updates. (Resolved to be done as Errata).
 * * Waiting for clarification on what changes can be included in errata
 * * Need to balance supporting existing ecosystems while encouraging FAPI 2 adoption
 * * Consideration of certification implications
@@ -91,7 +95,7 @@ Misc
 ===========
 
 * Anoop vacation 12/16/24 to 01/06/2025. 
-* * Should we have call on 12/26/2024 and 01/02/2025. 
+* * Should we have call on 12/26/2024 and 01/02/2025. - Cancel these two occurrence. 
 
  
 Next Call
