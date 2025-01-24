@@ -73,15 +73,15 @@ Work prioritization
 
 Discussion of three main areas to focus on:
 
-    FAPI CIBA
-    HTTP Signatures
-    Implementation & Deployment Advice
+*     FAPI CIBA
+*     HTTP Signatures
+*     Implementation & Deployment Advice
 
 Decision: Prioritize FAPI CIBA due to:
 
-    Existing conformance tests
-    Potential deployment plans in Brazil
-    Relatively contained scope of remaining work
+    * Existing conformance tests
+*     Potential deployment plans in Brazil
+*     Relatively contained scope of remaining work
 
  
 Misc 
