@@ -47,10 +47,23 @@ https://www.consumerfinance.gov/about-us/newsroom/cfpb-approves-application-from
 Issues
 ======
 
-* Message Signing reliance draft [Issue #728] - https://bitbucket.org/openid/fapi/issues/728/fapi-20-message-signing-reliance-on-draft
+* [Issue #728] Message Signing reliance draft  - https://bitbucket.org/openid/fapi/issues/728/fapi-20-message-signing-reliance-on-draft
 * * discussed regarding reliance on draft OAuth 2.0 JWT Introspection Response and Agreement to:
 * * * Add a note in the document about the draft reference to be updated before final publication
 * * * Update references once RFC is published
+
+* [Issue #609 ] Binding message limitation - https://bitbucket.org/openid/fapi/issues/609/ciba-make-clear-limitation-of-binding
+* * Need to reference cross-device BCP and security analysis
+* * Tim provided diagram illustrating binding message limitations
+* * Agreement to reference relevant sections from cross-device BCP
+
+* [Issue # 686] Same-device flows. Raised by Curity https://bitbucket.org/openid/fapi/issues/686/ciba-response-parameters-in-psd2-tpp-use 
+Consensus that:
+
+* *     Same-device flows should use redirect rather than CIBA
+* *     Adding special tokens for same-device flows not recommended
+* *     May be better suited for discussion at OSW
+
 
 
 PRs
@@ -62,7 +75,20 @@ PRs
 * *     For CIBA itself: Recommendation to wait for OIDC errata rather than making piecemeal changes
 * *     Action: Dave to add comments to both PRs explaining the decision
 
-  
+FAPI CIBA and OpenID connect Integration - Should FAPI CIBA require OpenID Connect.
+Current status:
+
+    Core CIBA spec is heavily tied to OpenID Connect
+    Discussion about making it optional in FAPI CIBA profile
+    Concerns raised about maintaining consistency between core CIBA and FAPI CIBA
+
+Key points:
+
+    Could borrow parameters like login_hint from OpenID Connect without requiring full implementation
+    Need to consider impact on existing implementations
+    Agreement to draft potential wording for making OpenID Connect optional
+
+
 
 FAPI 2.0 Update
 =============== 
