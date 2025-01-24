@@ -21,9 +21,18 @@ Roll Call (Anoop)
 Events Update
 ================= 
 * OAuth Security Workshop 2025 (February 26-28, 2025) Location: Reykjavik, Iceland
-* * OIDF is a sponsor
+* OIDF is a sponsor
 * * Final deadline for presentation submissions: January 12, 2025
 * * Certification team will meet prior to workshop
+* DICE: March 4-5 in Zurich
+* ISO/IEC JTC 1/SC 27/WG5: March 10-15, 2025 in Fairfax
+* ISO/IEC JTC 1/SC 27: March 17-18, 2025 in Fairfax
+* MOSIP Connect: March 11-13 in Philippines
+* IETF: March 15-21 in Bangkok
+* OIDF Workshop: April 7th (prior to IIW)
+* IIW Spring 2025: April 8-10
+* FDX (US) Summit April21-24 (Washington/Gaylord National Harbor, US)
+
 
 OIDF calendar
 -----------------------------
@@ -58,6 +67,21 @@ FAPI 2.0 Update
 * * * Final Specification voting period: Saturday, February 8, 2024 to Saturday, February 15, 2025 (7 days)*
 * * Message Signing spec to be handled separately
 * * One PR remaining for HTTP signatures separation
+
+Work prioritization
+===================
+
+Discussion of three main areas to focus on:
+
+    FAPI CIBA
+    HTTP Signatures
+    Implementation & Deployment Advice
+
+Decision: Prioritize FAPI CIBA due to:
+
+    Existing conformance tests
+    Potential deployment plans in Brazil
+    Relatively contained scope of remaining work
 
  
 Misc 
