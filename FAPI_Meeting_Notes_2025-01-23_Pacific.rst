@@ -62,16 +62,6 @@ Issues
 * *     Adding special tokens for same-device flows not recommended
 * *     May be better suited for discussion at OSW
 
-
-PRs
-==== 
-* Private Key JWT Audience Restriction. [PR # 529] https://bitbucket.org/openid/fapi/pull-requests/529
-* *     Discussion on approach for different specs:
-* *     For FAPI 1 errata: Decision to wait for underlying specs to be updated
-* *     For FAPI CIBA: Agreement that it falls back to core FAPI specifications
-* *     For CIBA itself: Recommendation to wait for OIDC errata rather than making piecemeal changes
-* *     Action: Dave to add comments to both PRs explaining the decision
-
 FAPI CIBA and OpenID connect Integration - Should FAPI CIBA require OpenID Connect.
  
 Current status:
@@ -85,6 +75,17 @@ Key points:
 *     Could borrow parameters like login_hint from OpenID Connect without requiring full implementation
 *     Need to consider impact on existing implementations
 *     Agreement to draft potential wording for making OpenID Connect optional
+
+
+PRs
+==== 
+* Private Key JWT Audience Restriction. [PR # 529] https://bitbucket.org/openid/fapi/pull-requests/529
+* *     Discussion on approach for different specs:
+* *     For FAPI 1 errata: Decision to wait for underlying specs to be updated
+* *     For FAPI CIBA: Agreement that it falls back to core FAPI specifications
+* *     For CIBA itself: Recommendation to wait for OIDC errata rather than making piecemeal changes
+* *     Action: Dave to add comments to both PRs explaining the decision
+
 
 
 
