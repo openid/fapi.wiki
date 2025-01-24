@@ -15,7 +15,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees: Nat, Mark, Anoop  
 * Regrets:    
 
 Events Update
@@ -31,7 +31,7 @@ Events Update
 * IETF: March 15-21 in Bangkok
 * OIDF Workshop: April 7th (prior to IIW)
 * IIW Spring 2025: April 8-10
-* FDX (US) Summit April21-24 (Washington/Gaylord National Harbor, US)
+* FDX (US) Summit April 21-24 (Washington/Gaylord National Harbor, US)
 
 
 OIDF calendar
@@ -60,7 +60,7 @@ Issues
 * [Issue # 686] Same-device flows. Raised by Curity https://bitbucket.org/openid/fapi/issues/686/ciba-response-parameters-in-psd2-tpp-use .  Consensus that:
 * *     Same-device flows should use redirect rather than CIBA
 * *     Adding special tokens for same-device flows not recommended
-* *     May be better suited for discussion at OSW
+* *     May be better suited for discussion at OSW (Security workshop)
 
 FAPI CIBA and OpenID connect Integration - Should FAPI CIBA require OpenID Connect.
  
