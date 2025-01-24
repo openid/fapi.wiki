@@ -47,13 +47,22 @@ https://www.consumerfinance.gov/about-us/newsroom/cfpb-approves-application-from
 Issues
 ======
 
-* Working Group Purpose and Scope (Issue #425) - Awaiting details on new rechartering process - Need to align with current working group activities
+* Message Signing reliance draft [Issue #728] - https://bitbucket.org/openid/fapi/issues/728/fapi-20-message-signing-reliance-on-draft
+* * discussed regarding reliance on draft OAuth 2.0 JWT Introspection Response and Agreement to:
+* * * Proceed with the working last call process
+* * * Add a note in the document about the draft reference to be updated before final publication
+* * * Update references once RFC is published
+
 
 PRs
 ==== 
+* Private Key JWT Audience Restriction. [PR # 529] https://bitbucket.org/openid/fapi/pull-requests/529
+* *     Discussion on approach for different specs:
+* *     For FAPI 1 errata: Decision to wait for underlying specs to be updated
+* *     For FAPI CIBA: Agreement that it falls back to core FAPI specifications
+* *     For CIBA itself: Recommendation to wait for OIDC errata rather than making piecemeal changes
+* *     Action: Dave to add comments to both PRs explaining the decision
 
-PR Discussion
---------------
   
 
 FAPI 2.0 Update
@@ -79,7 +88,7 @@ Discussion of three main areas to focus on:
 
 Decision: Prioritize FAPI CIBA due to:
 
-    * Existing conformance tests
+*     Existing conformance tests
 *     Potential deployment plans in Brazil
 *     Relatively contained scope of remaining work
 
