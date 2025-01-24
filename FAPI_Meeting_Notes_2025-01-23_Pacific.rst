@@ -49,7 +49,6 @@ Issues
 
 * Message Signing reliance draft [Issue #728] - https://bitbucket.org/openid/fapi/issues/728/fapi-20-message-signing-reliance-on-draft
 * * discussed regarding reliance on draft OAuth 2.0 JWT Introspection Response and Agreement to:
-* * * Proceed with the working last call process
 * * * Add a note in the document about the draft reference to be updated before final publication
 * * * Update references once RFC is published
 
