@@ -57,13 +57,10 @@ Issues
 * * Tim provided diagram illustrating binding message limitations
 * * Agreement to reference relevant sections from cross-device BCP
 
-* [Issue # 686] Same-device flows. Raised by Curity https://bitbucket.org/openid/fapi/issues/686/ciba-response-parameters-in-psd2-tpp-use 
-Consensus that:
-
+* [Issue # 686] Same-device flows. Raised by Curity https://bitbucket.org/openid/fapi/issues/686/ciba-response-parameters-in-psd2-tpp-use .  Consensus that:
 * *     Same-device flows should use redirect rather than CIBA
 * *     Adding special tokens for same-device flows not recommended
 * *     May be better suited for discussion at OSW
-
 
 
 PRs
@@ -77,16 +74,15 @@ PRs
 
 FAPI CIBA and OpenID connect Integration - Should FAPI CIBA require OpenID Connect.
 Current status:
-
-    Core CIBA spec is heavily tied to OpenID Connect
-    Discussion about making it optional in FAPI CIBA profile
-    Concerns raised about maintaining consistency between core CIBA and FAPI CIBA
+*     Core CIBA spec is heavily tied to OpenID Connect
+*     Discussion about making it optional in FAPI CIBA profile
+*     Concerns raised about maintaining consistency between core CIBA and FAPI CIBA
 
 Key points:
 
-    Could borrow parameters like login_hint from OpenID Connect without requiring full implementation
-    Need to consider impact on existing implementations
-    Agreement to draft potential wording for making OpenID Connect optional
+*     Could borrow parameters like login_hint from OpenID Connect without requiring full implementation
+*     Need to consider impact on existing implementations
+*     Agreement to draft potential wording for making OpenID Connect optional
 
 
 
