@@ -73,6 +73,7 @@ PRs
 * *     Action: Dave to add comments to both PRs explaining the decision
 
 FAPI CIBA and OpenID connect Integration - Should FAPI CIBA require OpenID Connect.
+
 Current status:
 *     Core CIBA spec is heavily tied to OpenID Connect
 *     Discussion about making it optional in FAPI CIBA profile
