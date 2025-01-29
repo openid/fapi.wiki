@@ -46,15 +46,15 @@
 
 ### Outreach Updates
 1. Brazil Recertifications
-   - Open Finance Brazil and Open Insurance Brazil recertifications proceeding smoothly
+    - Open Finance Brazil and Open Insurance Brazil recertifications proceeding smoothly
 2. United Arab Emirates
-   - All tests now in production, including OP test
-   - Certifications are open
+    - All tests now in production, including OP test
+    - Certifications are open
 3. Rwanda Initiative
-   - Met with Senfry (African impact agency advising National Bank of Rwanda)
-   - Rwanda developing first nationally adopted Open API standards in Africa
-   - OIDF invited to participate in Rwanda's technical forum (March 25-26)
-   - Mark Haines likely to represent OIDF
+    - Met with Senfry (African impact agency advising National Bank of Rwanda)
+    - Rwanda developing first nationally adopted Open API standards in Africa
+    - OIDF invited to participate in Rwanda's technical forum (March 25-26)
+    - Mark Haines likely to represent OIDF
 
 ## FAPI 2 Voting Schedule
 - Vote announcement published: January 24, 2025
