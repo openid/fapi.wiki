@@ -1,8 +1,8 @@
 ===========================================
 FAPI WG Agenda & Meeting Notes (2025-02-07) 
 ===========================================
-Date & Time: 2025-01-24 00:00 UTC
-Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
+* Date & Time: 2025-01-24 01:00 UTC
+* Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
 .. sectnum:: 
