@@ -25,9 +25,10 @@
 2. Adoption of Agenda
 3. Events
 4. External Orgs & Liaisons
-5. PRs
-6. Issues
-7. AOB
+5. Issues
+6. PRs
+7. Action Items
+8. AOB
 
 ## Notes
 
@@ -59,6 +60,7 @@ Key Points:
 Proposed Solutions:
 
 1. Add warning tests instead of failures for new behavior
+    * add test aud=issuer with warning status on failure
 2. Create separate certification profiles for different ecosystems
 3. Maintain backwards compatibility for existing ecosystems (UK/Brazil banks)
 
@@ -66,6 +68,8 @@ Decisions:
 
 - Certification team will develop a proposal for handling the transition
 - Need to balance security improvements with existing ecosystem stability
+    * May cause UK, Brazil ecosystems to fail recertification
+    * May also cause interoperability problems if some AS only supports new behavior and some only supports current behavior
 - Working group supports not forcing new implementations to certify with soon-to-be-deprecated behavior
 
 ### 4. FAPI 2 Implementation Updates
@@ -75,15 +79,35 @@ Decisions:
 - Request to share analysis before Monday for blog post preparation
 - Need to update documentation to help ecosystems transition from implementers draft
 
-### 5. PRs Reviewed
+
+### 5 Issues
+
+#### #731 - FAPI2-MS: Add reference to security analysis
+Waiting for Pedram
+
+#### #728 - FAPI 2.0 Message Signing reliance on draft-ietf-oauth-jwt-introspection-response-12
+Resolved with PR #533
+
+#### #733 - fapi2 security profile / attacker model - update security BCP to RFC
+Resolved with PR #532
+
+#### #734 - summary of changes between FAPI2SP ID2 and final
+Make summary of changes for announcements
+Dima has been working on it and will share when completed
+
+#### #732 - FAPI2 acknowledgement updates
+Resolved wit PR #532
+
+
+### 6. PRs Reviewed
 
 Several PRs were reviewed and merged:
 
-- PR 533: Updating references to RFC 9700 and 9701
-- PR 532: Management updates
+- PR #533: Updating references to RFC 9700 and 9701
+- PR #532: Management updates
 - Acknowledgement updates and typo fixes
 
-### 6. Action Items
+### 7. Action Items
 
 1. Certification team to develop proposal for handling audience value transition
 2. Dima to share analysis of differences between implementers draft and final version
@@ -91,7 +115,7 @@ Several PRs were reviewed and merged:
 4. Dave to reach out to Pedram/Ralph regarding security analysis reference
 5. Update specs with editorial changes
 
-### 7. Next Meeting
+### 8. Next Meeting
 
 Next call scheduled for same time next week.
 
