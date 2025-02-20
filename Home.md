@@ -54,6 +54,10 @@ This page is not always updated, so it is better to go to the above link to find
 
 * [[FAPI Meeting Notes 2024]] <-- Go here for the archive of all the meetings in 2024.
 
+### 2025
+
+* [[FAPI Meeting Notes 2025]] <-- Go here for the archive of all the meetings in 2024.
+
 The list is very incomplete. 
 Please go to the [auto-generated page](https://bitbucket.org/openid/fapi/wiki/browse/) for a complete list. 
 
@@ -61,12 +65,9 @@ The newest ones are found at https://bitbucket.org/openid/fapi/wiki/browse/
 
 
 ## Useful Resources
-
-* UK Open Banking -- http://oixuk.org/wp-content/uploads/2016/10/OpenBanking-Update-22-May-2017-v1.0.pdf
+* UK Open Banking -- https://www.openbanking.org.uk/
 * FS-ISAC DDA -- http://lists.openid.net/pipermail/openid-specs-fapi/attachments/20160609/df29d295/attachment-0001.pdf
 
 ## Wiki References
 
 * [[Wiki-Help]]
-
-`code`
