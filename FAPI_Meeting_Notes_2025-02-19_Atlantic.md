@@ -22,6 +22,13 @@ The agenda was adopted as presented:
 ## 3. Events
 **Mike Leszcz shared upcoming events:**
 
+### 3.1 FAPI 2.0 Security profile and attacker model is FINAL
+
+The voting closed, and it passed. 
+Congratulations to the working group. 
+
+### 3.2 Other events
+
 - OSW 2025: Feb 26-28 in Reykjavik, Iceland
 - DICE: March 4-5 in Zurich
 - ISO/IEC JTC 1/SC 27/WG5: March 10-15, 2025 in Fairfax
@@ -40,7 +47,7 @@ The OIDF calendar on the website is current: https://openid.net/calendar/
 - Announced FAPI 2 specifications have been approved
 - Working on annual FAPI recertifications for Open Finance Brazil and Open Insurance Brazil
     - January 2025 was one of the largest months for certification requests
-- Coordinating with Dima on follow-up meeting with CMF in Chile
+- Coordinating with Dima on a follow-up meeting with CMF in Chile
     - Dima is working on a reference architecture for a white paper
     - CMF will provide input while OIDF continues supporting their FAPI 2 adoption
 - Will notify all ecosystem partners about the FAPI 2 finalization
@@ -57,15 +64,15 @@ Several issues were discussed:
 
 **Issue #736: Move FAPI 1/FAPI 2 comparison table from spec**
 
-- Dima raised the issue that comparison table might not be relevant for ecosystems adopting FAPI 2 directly
+- Dima raised the issue that the comparison table might not be relevant for ecosystems adopting FAPI 2 directly
 - Determined it's too late to remove as specs are already approved
 - Issue closed
 
 **Issue #734: Summary of changes between FAPI2-SP-ID2 and final**
 
-- Dima is working on documenting differences between the last implementers draft and final version
+- Dima is working on documenting differences between the last implementer's draft and the final version
 - Requested reviewers to help validate the document
-- Particularly relevant for ecosystems migrating from ID2 to final version
+- Particularly relevant for ecosystems migrating from ID2 to the final version
 
 **Issue #610: State parameter length**
 
