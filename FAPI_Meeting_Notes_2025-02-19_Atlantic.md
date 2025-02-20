@@ -24,8 +24,11 @@ The agenda was adopted as presented:
 
 ### 3.1 FAPI 2.0 Security profile and attacker model is FINAL
 
-The voting closed, and it passed. 
-Congratulations to the working group. 
+Mike Leszcz began by congratulating the FAPI Working Group for getting the FAPI 2 specifications approved on Saturday prior to the meeting. He noted:
+
+- The results announcement and updated final spec links (prepared by Dave Tonge) were being finalized for publication later that day.
+- A follow-up would be sent via the working group mailing list once published.
+
 
 ### 3.2 Other events
 
@@ -92,3 +95,17 @@ Other issues:
 No other business was raised.
 
 The meeting adjourned early, returning approximately 40 minutes to participants.
+
+## Action Items
+
+* Mike Leszcz: Publish FAPI 2 results announcement and spec links, then notify the working group via email.
+* Dave Tonge: Incorporate security analysis reference into the Message Signing spec and submit the final document.
+* Dima Postnikov: Share Google Doc on FAPI 2 differences with interested reviewers (collect emails post-meeting).
+* Conformance Team: Discuss Private Key JWT audience issue options at the Reykjavik meeting and report back to the WG.
+* Dave Tonge & Nat Sakimura: Continue progressing Issue #425 (FAPI 2.0 purpose and WG scope).
+
+## Next Steps
+
+* Await FAPI 2 announcement and spec links from Mike.
+* Monitor updates from the conformance team’s Reykjavik meeting (Feb 26-28, 2025).
+* Volunteers to contact Dima for reviewing the FAPI 2 differences document.
