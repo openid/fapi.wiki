@@ -50,7 +50,7 @@ Takahiko Kawasaki reported on Japan Fintech Week activities:
 
 Mark Haine shared additional events:
 
-- ID4Africa in Addis Ababa (May 20-23) - Gail and Elizabeth will represent OIDF
+- [ID4Africa](https://id4africaevents.com/) in Addis Ababa (May 20-23) - Gail and Elizabeth will represent OIDF
 - Rwanda Open Banking community event in Kigali (May, exact date TBD) - Rwanda has selected FAPI 2
   - Mark noted Rwanda seems to be taking the lead on open banking in Africa
 
