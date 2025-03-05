@@ -56,7 +56,7 @@ This page is not always updated, so it is better to go to the above link to find
 
 ### 2025
 
-* [[FAPI Meeting Notes 2025]] <-- Go here for the archive of all the meetings in 2024.
+* [[FAPI Meeting Notes 2025]] <-- Go here for the archive of all the meetings in 2025.
 
 The list is very incomplete. 
 Please go to the [auto-generated page](https://bitbucket.org/openid/fapi/wiki/browse/) for a complete list. 
