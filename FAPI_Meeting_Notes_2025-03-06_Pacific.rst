@@ -12,7 +12,7 @@ FAPI WG Agenda & Meeting Notes (2025-03-06)
 
 The meeting was called to order at 00:00 UTC. 
 
-Roll Call (Nat)
+Roll Call (Anoop)
 =====================
 * Attendees:  
 * Regrets:    
@@ -45,8 +45,8 @@ Liaison/Ext Org
 * CMF will provide input while OIDF continues supporting their FAPI 2 adoption
 * Will notify all ecosystem partners about the FAPI 2 finalization
 * Japan Fintech Week activities (reported on Atlantic call - Takahiko Kawasaki:
-* #. FAPI and VC meeting at Pheno Lab in Tokyo was well-attended with a full house of 40-50 people
-* #. Good questions from the audience, including from government organizations interested in FAPI and VC activities
+* # FAPI and VC meeting at Pheno Lab in Tokyo was well-attended with a full house of 40-50 people
+* # Good questions from the audience, including from government organizations interested in FAPI and VC activities
 
 
 
