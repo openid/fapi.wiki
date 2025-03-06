@@ -45,12 +45,31 @@ Liaison/Ext Org
 * CMF will provide input while OIDF continues supporting their FAPI 2 adoption
 * Will notify all ecosystem partners about the FAPI 2 finalization
 * Japan Fintech Week activities (reported on Atlantic call - Takahiko Kawasaki:
-#. * FAPI and VC meeting at Pheno Lab in Tokyo was well-attended with a full house of 40-50 people
-#. * Good questions from the audience, including from government organizations interested in FAPI and VC activities
+* * FAPI and VC meeting at Pheno Lab in Tokyo was well-attended with a full house of 40-50 people
+* * Good questions from the audience, including from government organizations interested in FAPI and VC activities
+
+* Chilean Monetary Authority Discussion (review from Atlantic call discussion) 
+Dima Postnikov and Mark Haine reported on their meeting with the Chilean regulator:
+
+- Chile is planning to roll out open banking and has selected FAPI 2
+- They sought advice on whether to use a consent API approach or RAR plus Grant Management
+- The vendor appears to be steering them toward a consent API approach that the vendor has already implemented
+- The OIDF team presented pros and cons of both approaches:
+    - Both are viable for individual ecosystems
+    - Grant Management would help with standardization, security analysis, global expert support, and easier interoperability
+    - Consent management might be easier for the sandbox provider to implement
+
+Key points from the discussion:
+
+- CMF understands Grant Management is a newer spec with less maturity but has tests already
+- Chile is keen to achieve interoperability with other South American jurisdictions (Brazil, Colombia, Mexico)
+- OIDF didn't make a specific recommendation but indicated that for new implementers, they would lean toward recommending Grant Management + RAR to help progress global standards work
+- The team is preparing a write-up for CMF
+
+Dima noted that work on Grant Management had been paused while waiting for ecosystem signals for adoption. The Chilean interest may be the signal they were waiting for.
 
 
 
- 
 Next Call
 ==============================
 Next call will be an Atlantinc Call.
