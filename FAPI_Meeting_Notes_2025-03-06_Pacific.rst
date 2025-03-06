@@ -48,7 +48,9 @@ Liaison/Ext Org
 * * FAPI and VC meeting at Pheno Lab in Tokyo was well-attended with a full house of 40-50 people
 * * Good questions from the audience, including from government organizations interested in FAPI and VC activities
 
-* Chilean Monetary Authority Discussion (review from Atlantic call discussion) 
+Chilean Monetary Authority Discussion (review from Atlantic call discussion)
+===============================================================================
+ 
 Dima Postnikov and Mark Haine reported on their meeting with the Chilean regulator:
 
 - Chile is planning to roll out open banking and has selected FAPI 2
