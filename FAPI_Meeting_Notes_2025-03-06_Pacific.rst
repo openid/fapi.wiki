@@ -70,7 +70,14 @@ Key points from the discussion:
 
 Dima noted that work on Grant Management had been paused while waiting for ecosystem signals for adoption. The Chilean interest may be the signal they were waiting for.
 
+Issues Discussion
+=================
 
+
+* Issue `734 <https://bitbucket.org/openid/fapi/issues/734/summary-of-changes-between-fapi2sp-id2-and>`_
+* * Dima has done analysis on ID2 versus final FAPI 2 changes and is waiting for Joseph to confirm which parts will be tested by the conformance test
+* Issue `726 <https://bitbucket.org/openid/fapi/issues/726/private-key-jwt-aud-restrictions>`_ on private key * * JWT audience restrictions is pending feedback from the certification team
+* * HTTP Message Signing spec is administratively waiting on Dave to kick off the formal process after working group last call
 
 Next Call
 ==============================
