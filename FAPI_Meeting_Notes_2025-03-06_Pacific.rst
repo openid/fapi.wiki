@@ -70,6 +70,10 @@ Key points from the discussion:
 
 Dima noted that work on Grant Management had been paused while waiting for ecosystem signals for adoption. The Chilean interest may be the signal they were waiting for.
 
+Re-Chartering WG
+================
+
+
 Issues Discussion
 =================
 
