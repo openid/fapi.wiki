@@ -26,9 +26,12 @@ Events Update
 * IETF Bangkok: March 15-21
 * OIDF Workshop prior to IIW: April 7
 * IIW Spring 2025: April 8-10
+* OpenID Federation Interop Event, April 28-30, 2025
 * RSA 2025 (April 28-May 1) in San Francisco
 * EIC in Berlin (May 6-9)
 * Identiverse in Las Vegas (June 3-6)
+
+
 
 
 OIDF calendar
