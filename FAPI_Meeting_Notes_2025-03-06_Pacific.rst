@@ -69,12 +69,15 @@ Key points from the discussion:
 - CMF understands Grant Management is a newer spec with less maturity but has tests already
 - Chile is keen to achieve interoperability with other South American jurisdictions (Brazil, Colombia, Mexico)
 - OIDF didn't make a specific recommendation but indicated that for new implementers, they would lean toward recommending Grant Management + RAR to help progress global standards work
-- The team is preparing a write-up for CMF
+- The team is preparing a write-up for CMF.
+Dima Shared write https://docs.google.com/document/d/1iEY-9_Rm0HOKt75ecgsVVKG1IKgDTMUEMzTIdZ6Wjjg . Requested feedback from team.
 
 Dima noted that work on Grant Management had been paused while waiting for ecosystem signals for adoption. The Chilean interest may be the signal they were waiting for.
 
 Re-Chartering WG
 ================
+* https://bitbucket.org/openid/fapi/issues/425/fapi-20-purpose-and-fapi-wg-scope 
+* Nat Proposed co-chair replacement. Dima name is proposed and team agreed. Nat to bring it in Atlantic call as well
 
 
 Issues Discussion
@@ -82,7 +85,7 @@ Issues Discussion
 
 
 * Issue `734 <https://bitbucket.org/openid/fapi/issues/734/summary-of-changes-between-fapi2sp-id2-and>`_
-* * Dima has done analysis on ID2 versus final FAPI 2 changes and is waiting for Joseph to confirm which parts will be tested by the conformance test
+* * Dima has done analysis on ID2 versus final FAPI 2 changes and is waiting for Joseph to confirm which parts will be tested by the conformance test. https://docs.google.com/document/d/1g0pWaxgrAxcQwkI8s18_C0WnqXdukm3o_w_3_KeNks8/edit?pli=1&tab=t.0#heading=h.d0bf02mzqmsn 
 * Issue `726 <https://bitbucket.org/openid/fapi/issues/726/private-key-jwt-aud-restrictions>`_ on private key * * JWT audience restrictions is pending feedback from the certification team
 * * HTTP Message Signing spec is administratively waiting on Dave to kick off the formal process after working group last call
 
