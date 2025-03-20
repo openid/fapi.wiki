@@ -39,3 +39,17 @@ OIDF calendar on website is current: https://openid.net/calendar/
 
 Liaison/Ext Org
 ==================
+
+### Blog Posts
+Dima Postnikov reported on two blog posts being prepared for publication:
+
+1. A post describing differences between FAPI 2 Implementers Draft 2 and FAPI 2 Final
+2. A post explaining Grant Management and RAR in relation to FAPI authorization
+
+### DCP WG: Voting on HAIP
+Dima also noted that voting had opened for the DCP Working Group's HAIP profile and encouraged members to vote: https://openid.net/foundation/members/polls/355
+
+### OAuth WG: Step-Up Authentication
+George Fletcher mentioned an active thread in the OAuth mailing list regarding step-up authentication with RAR, suggesting members keep an eye on this discussion.
+
+## 4. Pull Requests
