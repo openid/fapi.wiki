@@ -61,7 +61,24 @@ Pull Requests / Issues Discussion
 * * PR is open as it did not address the requirement. 
 * * Code looks for header to be present with value "jwt" and also it doesn't handle prefixes.
 
+* Private Key JWT Audience Restrictions (`Issue #726 <https://bitbucket.org/openid/fapi/issues/726/private-key-jwt-aud-restrictions>`_)
+
+* * Filip Skokan reported waiting for resolution on private key JWT audience restrictions
+* * Indicated there are tests failing when authorization servers enforce new value
+* * Clash between updating test suite for new guidance vs. allowing OPs to reject non-compliant values
+* * Filip expressed concern about the lack of progress on both this issue and FAPI 2 final tests
+
+
+**Implementation and Deployment Considerations Document Issues**
+
+* AS Rejecting Suspicious Requests (Issue #610)
+
+* Discussion about authorization servers rejecting requests with suspicious state/nonce parameters (e.g., script tags)
+* Agreement that AS can reject suspicious requests but shouldn't wholesale block certain characters
+* Decided to include guidance on this in the document, with a short paragraph in security considerations
+* 
+
 
 Next Call
 ==============================
-Next call will be an Atlantinc Call.
+Next call will be an Atlantic Call.
