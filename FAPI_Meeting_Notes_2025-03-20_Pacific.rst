@@ -73,10 +73,22 @@ Pull Requests / Issues Discussion
 
 * AS Rejecting Suspicious Requests (Issue #610)
 
-* Discussion about authorization servers rejecting requests with suspicious state/nonce parameters (e.g., script tags)
-* Agreement that AS can reject suspicious requests but shouldn't wholesale block certain characters
-* Decided to include guidance on this in the document, with a short paragraph in security considerations
-* 
+* * Discussion about authorization servers rejecting requests with suspicious state/nonce parameters (e.g., script tags)
+* * Agreement that AS can reject suspicious requests but shouldn't wholesale block certain characters
+* * Decided to include guidance on this in the document, with a short paragraph in security considerations
+
+* UX Guidelines and Consent (Issue #429)
+* * Agreed such guidelines should be ecosystem-specific rather than part of FAPI core specs
+
+* x-fapi Headers (Issue #282)
+* * Discussion about the use of X-FAPI headers that were in FAPI 1 but removed from FAPI 2
+* * Dima noted that while most headers aren't properly used, the X-FAPI-Interaction-ID is valuable for debugging and tracking.
+* * Note that x- prefix convention is outdated
+
+* Error Messages (Issue #434)
+* * Discussion about appropriate error messages, particularly for unrecoverable errors
+* * Certification team looking for guidance on acceptable error messages.
+* * Need further discussion
 
 
 Next Call
