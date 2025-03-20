@@ -52,5 +52,11 @@ Dima also noted that voting had opened for the DCP Working Group's HAIP profile 
 # OAuth WG: Step-Up Authentication
 George Fletcher mentioned an active thread in the OAuth mailing list regarding step-up authentication with RAR, suggesting members keep an eye on this discussion.
 
-Pull Requests
-==================
+Pull Requests / Issues Discussion
+====================================
+
+
+
+Next Call
+==============================
+Next call will be an Atlantinc Call.
