@@ -55,6 +55,10 @@ George Fletcher mentioned an active thread in the OAuth mailing list regarding s
 Pull Requests / Issues Discussion
 ====================================
 
+**Conformance Testing** 
+* typ in Request Header `Issue #705 <https://bitbucket.org/openid/fapi/issues/705/conformance-testing-for-typ-in-request>`_ 
+* * PR is open as it did not address the requirement. 
+* * Code looks for header to be present with value "jwt" and also it doesn't handle prefixes.
 
 
 Next Call
