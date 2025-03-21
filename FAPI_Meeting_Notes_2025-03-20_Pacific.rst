@@ -46,6 +46,12 @@ Dima Postnikov reported on two blog posts being prepared for publication:
 1. A post describing differences between FAPI 2 Implementers Draft 2 and FAPI 2 Final
 2. A post explaining Grant Management and RAR in relation to FAPI authorization
 
+
+https://www.linkedin.com/posts/openid-foundation_standardized-fine-grained-authorization-activity-7308474238825361408-p27m?utm_source=share&utm_medium=member_ios&rcm=ACoAAAA9W8kB2il3b4X1KAFSwb9w-mstylRtMpQ
+
+https://www.linkedin.com/posts/openid-foundation_implementers-guide-fapi-20-final-vs-implementer-activity-7308621278104412160-PcNH?utm_source=share&utm_medium=member_ios&rcm=ACoAAAA9W8kB2il3b4X1KAFSwb9w-mstylRtMpQ
+
+
 # DCP WG: Voting on HAIP
 Dima also noted that voting had opened for the DCP Working Group's HAIP profile and encouraged members to vote: https://openid.net/foundation/members/polls/355
 
