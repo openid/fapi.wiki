@@ -83,9 +83,11 @@ The OIDF calendar on the website is current: https://openid.net/calendar/
 Two PRs currently open:
 
 1. PR #536 - FAPI2 Message Signing editorial change (fixing file names)
+
    * Nat has approved, awaiting others to review and approve
 
 2. PR #529 - Previously discussed last week
+
    * Joe was updated that since there's no time pressure (unlike FAPI2), the group will wait for underlying spec updates
    * No immediate action required
 
@@ -124,7 +126,7 @@ Two PRs currently open:
 * Last discussed in 2023
 * Original suggestion was to add a section in implementation guidance, not a normative document
 * Dima suggested it might evolve into a separate profile of both webhooks and FAPI
-* Action: Nat will check with Anup about the current status and need for this
+* Action: Nat will check with Anoop about the current status and need for this
 * Potentially related to Shared Signals work
 
 ### Issue #290: X-FAPI-Interaction-ID across client to AS
@@ -161,7 +163,7 @@ None.
 3. George to update issue #273 with proposed text about large tokens
 4. Nat to ask Joseph about Android version fix (issue #260)
 5. Add issue #223 to the Pacific call agenda (April 4th)
-6. Nat to contact Anup about the current status of webhook needs (issue #306)
+6. Nat to contact Anoop about the current status of webhook needs (issue #306)
 7. Dima to review issue #290 before next meeting
 8. Mike and Dima to share FAPI ecosystem maps and adoption information
 9. Find a driver for documenting DPoP vs MTLS trade-offs
