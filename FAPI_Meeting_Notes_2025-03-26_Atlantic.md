@@ -1,5 +1,8 @@
 # OpenID FAPI Working Group Meeting Notes (March 26, 2025)
 
+* Date: 2025-03-26 14:00 UTC
+* Location: Zoom
+
 ## Participants
 
 * Nat Sakimura (Chair)
@@ -12,6 +15,10 @@
 * Kosuke Koiwai
 * Mike Leszcz (OIDF)
 * Robert Gallagher (Mastercard)
+
+Regrets
+
+* Dave Tonge
 
 ## Agenda
 
