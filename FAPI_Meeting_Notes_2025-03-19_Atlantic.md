@@ -1,5 +1,8 @@
 # FAPI Working Group Meeting Notes - March 19, 2025
 
+* Date: 2025-03-19 14:00 UTC
+* Location: Zoom
+
 ## Attendees
 - Nat Sakimura (Chair)
 - Dave Tonge
