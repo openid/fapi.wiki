@@ -48,21 +48,18 @@ Pull Requests / Issues Discussion
 
 * Issue #273 (Security considerations for large access tokens)
 
-https://bitbucket.org/openid/fapi/issues/273/security-considerations-re-large-access 
-
-George proposed text for the implementation and deployment advice document:
-
-"As key size grows, and more claims added to access tokens, it's possible for the HTTP authorization header containing the access token plus other headers to cumulatively be larger than the allowed buffer size for HTTP requests in many web infrastructure components. It's important to watch this closely via logging and alerting to ensure that production traffic is not adversely affected, and that adjustments to the allowed buffer size can be made in a timely manner."
-
-- Consensus was to add the text to the implementation advice document
-- The default buffer size is typically around 8K, but this wasn't added to the text to avoid being too specific
+* * https://bitbucket.org/openid/fapi/issues/273/security-considerations-re-large-access 
+* * George proposed text for the implementation and deployment advice document:
+* * 
+* * "As key size grows, and more claims added to access tokens, it's possible for the HTTP authorization header containing the access token plus other headers to cumulatively be larger than the allowed buffer size for HTTP requests in many web infrastructure components. It's important to watch this closely via logging and alerting to ensure that production traffic is not adversely affected, and that adjustments to the allowed buffer size can be made in a timely manner."
+* *  Consensus was to add the text to the implementation advice document
+* * The default buffer size is typically around 8K, but this wasn't added to the text to avoid being too specific
 
 
 * Issue #260 (Android app links)
 
-https://bitbucket.org/openid/fapi/issues/260/add-section-in-the-implementation-advice
-
-Joseph reported that Android app links remain weaker than Universal Links:
+* https://bitbucket.org/openid/fapi/issues/260/add-section-in-the-implementation-advice
+* Joseph reported that Android app links remain weaker than Universal Links:
 
 - The auto-verify feature helps, but there are still issues if the official app isn't installed
 - A rogue app can claim the URL using lower security mechanisms
@@ -77,17 +74,16 @@ Joseph reported that Android app links remain weaker than Universal Links:
 
 * x-fapi Headers (Issue #282)
 
-https://bitbucket.org/openid/fapi/issues/282/fapi-20-x-fapi-headers 
-
+* * https://bitbucket.org/openid/fapi/issues/282/fapi-20-x-fapi-headers 
 * * Discussion about the use of X-FAPI headers that were in FAPI 1 but removed from FAPI 2
 * * Dima noted that while most headers aren't properly used, the X-FAPI-Interaction-ID is valuable for debugging and tracking.
 * * Note that x- prefix convention is outdated
 
 * Issue #290 (X-FAPI-Interaction-ID)
 
-https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as
+* * https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as
 
-Discussion about interaction IDs for debugging and flow tracking:
+* * Discussion about interaction IDs for debugging and flow tracking:
 
 - The X-FAPI-Interaction-ID header is useful for troubleshooting
 - Question about using the same interaction ID across multiple parts of the flow
@@ -100,7 +96,7 @@ Discussion about interaction IDs for debugging and flow tracking:
 
 * Issue #306: Webhook support in FAPI
 
-https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
+* * https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
 
 * * Each ecosystem has done their desired implementation. Dima pointed out while back in UK (link in ticket),  as well FDX has implemented Notification framework. 
 * * We can decide to close this request. 
@@ -108,7 +104,7 @@ https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi
 
 * Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
 
-https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
+* * https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
 
 
 
