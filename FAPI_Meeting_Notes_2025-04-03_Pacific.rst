@@ -105,6 +105,7 @@ https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi
 * * Each ecosystem has done their desired implementation. Dima pointed out while back in UK (link in ticket),  as well FDX has implemented Notification framework. 
 * * We can decide to close this request. 
 
+
 * Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
 
 https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
