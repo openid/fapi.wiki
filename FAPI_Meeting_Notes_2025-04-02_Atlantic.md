@@ -1,4 +1,4 @@
-# OIDF Financial-Grade API (FAPI) Working Group Meeting Notes
+# FAPI Working Group Meeting Notes (2025-04-02)
 
 - **Date:** 2025-04-02 14:00 UTC
 - **Location:** Zoom
