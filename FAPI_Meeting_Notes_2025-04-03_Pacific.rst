@@ -59,6 +59,9 @@ George proposed text for the implementation and deployment advice document:
 
 
 * Issue #260 (Android app links)
+
+https://bitbucket.org/openid/fapi/issues/260/add-section-in-the-implementation-advice
+
 Joseph reported that Android app links remain weaker than Universal Links:
 
 - The auto-verify feature helps, but there are still issues if the official app isn't installed
@@ -73,10 +76,40 @@ Joseph reported that Android app links remain weaker than Universal Links:
 
 
 * x-fapi Headers (Issue #282)
+
+https://bitbucket.org/openid/fapi/issues/282/fapi-20-x-fapi-headers 
+
 * * Discussion about the use of X-FAPI headers that were in FAPI 1 but removed from FAPI 2
 * * Dima noted that while most headers aren't properly used, the X-FAPI-Interaction-ID is valuable for debugging and tracking.
 * * Note that x- prefix convention is outdated
- 
+
+* Issue #290 (X-FAPI-Interaction-ID)
+
+https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as
+
+Discussion about interaction IDs for debugging and flow tracking:
+
+- The X-FAPI-Interaction-ID header is useful for troubleshooting
+- Question about using the same interaction ID across multiple parts of the flow
+- Filip noted it's not possible for clients to add the interaction ID to authorization requests in redirects
+- The interaction ID is not trusted for security, just useful for debugging
+- Consensus to keep using the X- prefix despite it being technically deprecated (RFC 6648)
+- Dima will update the issue and suggest a PR with guidance that:
+  1. Keep the existing X-FAPI-Interaction-ID usage similar to FAPI 1
+  2. Acknowledge that linking to multiple requests is possible but not for redirect parts of the flow
+
+* Issue #306: Webhook support in FAPI
+
+https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
+
+* * Each ecosystem has done their desired implementation. Dima pointed out while back in UK (link in ticket),  as well FDX has implemented Notification framework. 
+* * We can decide to close this request. 
+
+* Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
+
+https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
+
+
 
 Next Call
 ==============================
