@@ -53,6 +53,7 @@ Pull Requests / Issues Discussion
 * * "As key size grows, and more claims added to access tokens, it's possible for the HTTP authorization header containing the access token plus other headers to cumulatively be larger than the allowed buffer size for HTTP requests in many web infrastructure components. It's important to watch this closely via logging and alerting to ensure that production traffic is not adversely affected, and that adjustments to the allowed buffer size can be made in a timely manner."
 * *  Consensus was to add the text to the implementation advice document
 * * The default buffer size is typically around 8K, but this wasn't added to the text to avoid being too specific
+- **Notes**
 - No specific size limit is being proposed
 - The main issue is not just browser limitations but server-side header size limits
 - George Fletcher had proposed text for implementation guidance
