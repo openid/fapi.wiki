@@ -14,7 +14,7 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:   
+* Attendees:  Nat, Mark, Dima, Anoop 
 * Regrets:    
 
 Events Update
@@ -53,6 +53,11 @@ Pull Requests / Issues Discussion
 * * "As key size grows, and more claims added to access tokens, it's possible for the HTTP authorization header containing the access token plus other headers to cumulatively be larger than the allowed buffer size for HTTP requests in many web infrastructure components. It's important to watch this closely via logging and alerting to ensure that production traffic is not adversely affected, and that adjustments to the allowed buffer size can be made in a timely manner."
 * *  Consensus was to add the text to the implementation advice document
 * * The default buffer size is typically around 8K, but this wasn't added to the text to avoid being too specific
+- No specific size limit is being proposed
+- The main issue is not just browser limitations but server-side header size limits
+- George Fletcher had proposed text for implementation guidance
+- Adding text to the troubleshooting section of the implementer guide
+- Similar issues exist for State parameter which in some implementations contains scopes that exceed URI limitations
 
 * Issue #260 (Android app links)
 * *  https://bitbucket.org/openid/fapi/issues/260/add-section-in-the-implementation-advice
