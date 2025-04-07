@@ -46,14 +46,8 @@ Liaison/Ext Org
 Pull Requests / Issues Discussion
 ====================================
 
-* Issue #273 (Security considerations for large access tokens)
-* * https://bitbucket.org/openid/fapi/issues/273/security-considerations-re-large-access 
-* * George proposed text for the implementation and deployment advice document:
-* * 
-* * "As key size grows, and more claims added to access tokens, it's possible for the HTTP authorization header containing the access token plus other headers to cumulatively be larger than the allowed buffer size for HTTP requests in many web infrastructure components. It's important to watch this closely via logging and alerting to ensure that production traffic is not adversely affected, and that adjustments to the allowed buffer size can be made in a timely manner."
-* *  Consensus was to add the text to the implementation advice document
-* * The default buffer size is typically around 8K, but this wasn't added to the text to avoid being too specific
-- **Notes**
+* Issue #273 (Security considerations for large access tokens) 
+ 
 - No specific size limit is being proposed
 - The main issue is not just browser limitations but server-side header size limits
 - George Fletcher had proposed text for implementation guidance
@@ -61,42 +55,59 @@ Pull Requests / Issues Discussion
 - Similar issues exist for State parameter which in some implementations contains scopes that exceed URI limitations
 
 * Issue #260 (Android app links)
-* *  https://bitbucket.org/openid/fapi/issues/260/add-section-in-the-implementation-advice
-* * Joseph reported that Android app links remain weaker than Universal Links:
-* * *  The auto-verify feature helps, but there are still issues if the official app isn't installed
-* * *  A rogue app can claim the URL using lower security mechanisms
-* * * Android has not fixed the issue where only one app can claim the URL (like Universal Links)
-* * * **Recommendations:**
-* * * Include guidance in security considerations that Android app links are not a full protection against impersonation
-* * * Mention that app links are still better than custom schemes
-* * * Note other methods to protect against impersonation on Android (app attestation, device attestation)
-* x-fapi Headers (Issue #282)
-* * https://bitbucket.org/openid/fapi/issues/282/fapi-20-x-fapi-headers 
-* * Discussion about the use of X-FAPI headers that were in FAPI 1 but removed from FAPI 2
-* * Dima noted that while most headers aren't properly used, the X-FAPI-Interaction-ID is valuable for debugging and tracking.
-* * Note that x- prefix convention is outdated
+ - Multiple sets of guidance exist, including old blog posts from Joseph and Daniel that may be outdated
+- Recent guidance from Dima's ecosystem will be shared
+- Different behaviors observed between Android and Samsung Android that need documentation
+- Security concerns where malicious apps could claim somebody else's URL and respond to redirect requests
+- Issues affecting app-to-app communication specific to Samsung implementation
+- Dima will coordinate with Joseph on this next week
+
 * Issue #290 (X-FAPI-Interaction-ID)
-* * https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as
-* * Discussion about interaction IDs for debugging and flow tracking:
-* * *  The X-FAPI-Interaction-ID header is useful for troubleshooting
-* * *  Question about using the same interaction ID across multiple parts of the flow
-* * * Filip noted it's not possible for clients to add the interaction ID to authorization requests in redirects
-* * *  The interaction ID is not trusted for security, just useful for debugging
-* * *  Consensus to keep using the X- prefix despite it being technically deprecated (RFC 6648)
-* * *  Dima will update the issue and suggest a PR with guidance that:
-  1. Keep the existing X-FAPI-Interaction-ID usage similar to FAPI 1
-  2. Acknowledge that linking to multiple requests is possible but not for redirect parts of the flow
+- Discussion focused on which X-FAPI headers to keep
+- Agreement to maintain X-FAPI-Interaction-ID as it provides value for tracing issues across transactions
+- Need for a customer present/not present header instead of using X-FAPI-Customer-IP-Address
+- Discussion on how to ensure clients set the flag correctly, particularly for background/offline jobs
+- Ecosystem monitoring as a solution for detecting misuse (e.g., if a relying party marks all API calls as customer present)
+- Mark mentioned that none of the other headers are consistently used or reliable:
+    - X-FAPI-Auth-Date (time customer logged into RP) is not being used properly
+    - Client headers pass-through not used consistently
+- Team will define a customer present flag with a default value (likely false if absent)
+
 
 * Issue #306: Webhook support in FAPI
 * * https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
-* * Each ecosystem has done their desired implementation. Dima pointed out while back in UK (link in ticket),  as well FDX has implemented Notification framework. 
-* * We can decide to close this request. 
+ - Anoop submitted this ticket a long time ago, initially considered for Grant Management
+- FDX has implemented a notification framework using webhooks to inform when data is available or systems are down
+- Dima suggested using Shared Signals for this purpose
+- Mark expressed interest in notification events for the Australian ecosystem
+- Anoop will present FDX requirements at the next call
+- Team agreed to start documenting use cases, potentially recruiting participants from US/Canada
 
 
 * Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
 * * https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
+- This issue dates back to 2019 regarding UK Open Banking implementation
+- UK Open Banking was using consent ID in the subject field of ID tokens
+- This causes problems because consent IDs change (e.g., every 90 days), breaking the persistent user identification
+- Session mix-up scenarios discussed where users may share credentials
+- Nat emphasized that overloading the "sub" claim with something that is not a persistent identifier is a bad pattern
+- The team discussed potentially adding a warning to implementation guidance
+- Anoop will check the latest version of UK Open Banking to see if this is still an issue
 
+* New Issue: Issuer Identifier with MTLS
 
+- Mark raised a new concern regarding issuer identifiers when using MTLS
+- Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
+- Issue with what the correct issuer should be in this scenario
+- Dima offered to follow up with Mark offline
+- Mark will create a ticket to track this issue
+
+## Action Items
+1. Dima to update PR regarding X-FAPI-Interaction-ID
+2. Dima to coordinate with Joseph regarding Android app links issue
+3. Anoop to prepare webhook use cases for next call
+4. Anoop to research current status of UK Open Banking subject claim implementation
+5. Mark to create a ticket on the issuer identifier with MTLS issue
 
 Next Call
 ==============================
