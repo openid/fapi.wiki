@@ -48,7 +48,7 @@ Pull Requests / Issues Discussion
 
 Issue #273 (Security considerations for large access tokens) 
 ------------------------------------------------------------------------
-
+- #273
 - No specific size limit is being proposed
 - The main issue is not just browser limitations but server-side header size limits
 - George Fletcher had proposed text for implementation guidance
@@ -57,6 +57,7 @@ Issue #273 (Security considerations for large access tokens)
 
 Issue #260 (Android app links)
 ------------------------------------------------
+- #260
 - Multiple sets of guidance exist, including old blog posts from Joseph and Daniel that may be outdated
 - Recent guidance from Dima's ecosystem will be shared
 - Different behaviors observed between Android and Samsung Android that need documentation
@@ -66,6 +67,7 @@ Issue #260 (Android app links)
 
 Issue #290 (X-FAPI-Interaction-ID)
 ------------------------------------------------
+- #290
 - Discussion focused on which X-FAPI headers to keep
 - Agreement to maintain X-FAPI-Interaction-ID as it provides value for tracing issues across transactions
 - Need for a customer present/not present header instead of using X-FAPI-Customer-IP-Address
@@ -79,6 +81,7 @@ Issue #290 (X-FAPI-Interaction-ID)
 
 Issue #306: Webhook support in FAPI
 ------------------------------------------------
+- #306
 -  https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
  - Anoop submitted this ticket a long time ago, initially considered for Grant Management
 - FDX has implemented a notification framework using webhooks to inform when data is available or systems are down
@@ -90,6 +93,7 @@ Issue #306: Webhook support in FAPI
 
 Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
 ------------------------------------------------------------------------------------------------
+- #223
 - https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
 - This issue dates back to 2019 regarding UK Open Banking implementation
 - UK Open Banking was using consent ID in the subject field of ID tokens
