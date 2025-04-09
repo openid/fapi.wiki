@@ -46,16 +46,17 @@ Liaison/Ext Org
 Pull Requests / Issues Discussion
 ====================================
 
-# Issue #273 (Security considerations for large access tokens) 
- 
+Issue #273 (Security considerations for large access tokens) 
+------------------------------------------------------------------------
+
 - No specific size limit is being proposed
 - The main issue is not just browser limitations but server-side header size limits
 - George Fletcher had proposed text for implementation guidance
 - Adding text to the troubleshooting section of the implementer guide
 - Similar issues exist for State parameter which in some implementations contains scopes that exceed URI limitations
 
-# Issue #260 (Android app links)
-
+Issue #260 (Android app links)
+------------------------------------------------
 - Multiple sets of guidance exist, including old blog posts from Joseph and Daniel that may be outdated
 - Recent guidance from Dima's ecosystem will be shared
 - Different behaviors observed between Android and Samsung Android that need documentation
@@ -63,8 +64,8 @@ Pull Requests / Issues Discussion
 - Issues affecting app-to-app communication specific to Samsung implementation
 - Dima will coordinate with Joseph on this next week
 
-# Issue #290 (X-FAPI-Interaction-ID)
-
+Issue #290 (X-FAPI-Interaction-ID)
+------------------------------------------------
 - Discussion focused on which X-FAPI headers to keep
 - Agreement to maintain X-FAPI-Interaction-ID as it provides value for tracing issues across transactions
 - Need for a customer present/not present header instead of using X-FAPI-Customer-IP-Address
@@ -76,8 +77,8 @@ Pull Requests / Issues Discussion
 - Team will define a customer present flag with a default value (likely false if absent)
 
 
-# Issue #306: Webhook support in FAPI
-
+Issue #306: Webhook support in FAPI
+------------------------------------------------
 -  https://bitbucket.org/openid/fapi/issues/306/webhook-support-in-fapi 
  - Anoop submitted this ticket a long time ago, initially considered for Grant Management
 - FDX has implemented a notification framework using webhooks to inform when data is available or systems are down
@@ -87,8 +88,8 @@ Pull Requests / Issues Discussion
 - Team agreed to start documenting use cases, potentially recruiting participants from US/Canada
 
 
-# Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
-
+Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
+------------------------------------------------------------------------------------------------
 - https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
 - This issue dates back to 2019 regarding UK Open Banking implementation
 - UK Open Banking was using consent ID in the subject field of ID tokens
@@ -98,8 +99,8 @@ Pull Requests / Issues Discussion
 - The team discussed potentially adding a warning to implementation guidance
 - Anoop will check the latest version of UK Open Banking to see if this is still an issue
 
-# New Issue: Issuer Identifier with MTLS
-
+New Issue: Issuer Identifier with MTLS
+------------------------------------------------
 - Mark raised a new concern regarding issuer identifiers when using MTLS
 - Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
 - Issue with what the correct issuer should be in this scenario
