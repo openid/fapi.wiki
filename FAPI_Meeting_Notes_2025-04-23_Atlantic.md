@@ -44,7 +44,7 @@ The OIDF calendar on the website is current, as is the OIDF Google calendar: htt
 
 ## 4. Ecosystem Engagement (Mike L.)
 
-- **Saudi Arabia (SAMA):** Call in process to coordinate SAMA's transition to FAPI2 and FAPI2 certifications
+- **Saudi Arabia (SAMA):** Call in process to coordinate SAMA's transition to FAPI2 and FAPI2 certifications.  Plan to transition in Q3/Q4.
 - **US:** Gail & Joseph at FDX Summit. Getting positive feedback that people like FAPI2 and have deployed/are planning to deploy it. Received unprompted comments about FAPI2 being a big improvement over FAPI1.
 
 ### Member Reminders:
@@ -57,6 +57,7 @@ The OIDF calendar on the website is current, as is the OIDF Google calendar: htt
 
 - Nat and Dima are collecting ecosystem data in a spreadsheet, which will be shared on the mailing list
 - This data will be used to prepare for the EIC Open Banking session
+- Contributions to the data are welcome
 - Mike L. mentioned he's working on a similar deck for the Australian government and will contribute to the spreadsheet
 
 ## 5. Discussion on Errata Process (Brian)
@@ -73,6 +74,12 @@ Brian raised concerns about two errata-related issues:
 - Concerns about Errata including breaking changes without proper notification
 - Difficulty in determining what changes have been made due to document restructuring
 - Main change in FAPI Part 2 appears to be removing requirements for specifying cipher suite and instead referring to BCP on TLS, plus editorial changes
+-Nat will create a diff of the changes and send to the mailing list
+-Discussion concerning making audience value related changes due to security implications in a errata is inappropriate since they are breaking changes
+-There were expectations that audience value related changes will be in the errata but currently are not
+-No diff or history for specs makes it difficult to find out what has been changed
+-Restructuring document (especially for an errata) also makes a diff difficult
+
 
 ### 5.3 Process Concerns
 
