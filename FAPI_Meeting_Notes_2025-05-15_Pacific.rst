@@ -37,18 +37,16 @@ Pull Requests / Issues Discussion
 
 Issue #273 (Security considerations for large access tokens) 
 ------------------------------------------------------------------------
-* [273](https://bitbucket.org/openid/fapi/issues/273/security-considerations-re-large-access)
-* https://bitbucket.org/openid/fapi/pull-requests/539 
+* https://bitbucket.org/openid/fapi/issues/273/security-considerations-re-large-access
+* PR is created https://bitbucket.org/openid/fapi/pull-requests/539 
 
  
-
 Issue #290 (X-FAPI-Interaction-ID)
 ------------------------------------------------
 - #290
 - Dima added three decisions to #290
 https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as 
 
- 
 
 
 Issue # 223 (Need of a customer unique/immutable identity as part of ID Token) 
@@ -57,7 +55,7 @@ Issue # 223 (Need of a customer unique/immutable identity as part of ID Token)
 - https://bitbucket.org/openid/fapi/issues/223/need-of-a-customer-unique-immutable
 - Dave will add content to deployment advice document about using PPID or similar. Review the issue 223.
 
-New Issue: Issuer Identifier with MTLS#
+New Issue: Issuer Identifier with MTLS#. [ Follow up from last call ]
 ------------------------------------------------
 - Mark raised a new concern regarding issuer identifiers when using MTLS
 - Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
@@ -65,15 +63,22 @@ New Issue: Issuer Identifier with MTLS#
 - Dima offered to follow up with Mark offline
 - Mark will create a ticket to track this issue
 
- 
+Issue #537 - DPoP vs MTLS
+------------------------------------------------
+
+https://bitbucket.org/openid/fapi/issues/537/document-trade-offs-between-dpop-and-mtls
+
+Dave is documenting - https://bitbucket.org/openid/fapi/pull-requests/540 
+
+Issue #738: Create an ecosystem comparison table
+------------------------------------------------
+
+Dima started a Google doc (not yet shared with everyone)
+https://bitbucket.org/openid/fapi/issues/738/create-an-ecosystem-comparison-table 
 Action Items
 ============
 
-1. Dima to update PR regarding X-FAPI-Interaction-ID
-2. Dima to coordinate with Joseph regarding Android app links issue
-3. Anoop to prepare webhook use cases for next call
-4. Anoop to research current status of UK Open Banking subject claim implementation
-5. Mark to create a ticket on the issuer identifier with MTLS issue
+ 
 
 Next Call
 ==============================
