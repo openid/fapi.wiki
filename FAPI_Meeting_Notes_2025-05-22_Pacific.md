@@ -1,5 +1,8 @@
 # FAPI Working Group Meeting Notes - May 21, 2025
 
+- Date: 2025-05-21 14:00 UTC
+- Location: Zoom
+
 ## Attendees
 
 - Nat Sakimura (Chair)
