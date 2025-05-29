@@ -42,11 +42,11 @@ Liaison/Ext Org
 
 Misc Items
 ==================
-Mike shared current public review periods for (on Atlantic call:
-* Proposed Final EAP ACR Values Specification
-* Proposed OpenID Attachments 1.0 Final Specification
-* Proposed OpenID for Verifiable Presentations Final Specification
-* Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
+* Mike shared current public review periods for (on Atlantic call):
+* * Proposed Final EAP ACR Values Specification
+* * Proposed OpenID Attachments 1.0 Final Specification
+* * Proposed OpenID for Verifiable Presentations Final Specification
+* * Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
 
 Pull Requests / Issues Discussion
 ====================================
