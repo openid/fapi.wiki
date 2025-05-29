@@ -69,17 +69,15 @@ Pull Requests / Issues Discussion
 New Issue: 
 ----------------
 
-Issuer Identifier with MTLS#. [ Follow up from last call ]
-==========================================================
-- Mark raised a new concern regarding issuer identifiers when using MTLS
-- Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
-- Issue with what the correct issuer should be in this scenario
-- Dima offered to follow up with Mark offline
-- Mark will create a ticket to track this issue
+* Issuer Identifier with MTLS#. [ Follow up from last call ]
+* * Mark raised a new concern regarding issuer identifiers when using MTLS
+* * Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
+* * Issue with what the correct issuer should be in this scenario
+* * Dima offered to follow up with Mark offline
+* * Mark will create a ticket to track this issue
 
 
-FAPI 1 Baseline 5.2.3 Public Client Interpretation
-====================================================
+* FAPI 1 Baseline 5.2.3 Public Client Interpretation
 `Issue #742 <https://bitbucket.org/openid/fapi/issues/742/523-public-client-interpretation>`_: FAPI 1 Baseline 5.2.3 Public Client Interpretation
 
 * Nat filed this issue just before the call after receiving a question earlier in the day. The issue concerns section 5.2.3 (Public Client) of FAPI 1 Baseline, specifically the interpretation of:
