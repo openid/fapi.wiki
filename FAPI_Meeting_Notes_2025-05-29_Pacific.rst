@@ -76,12 +76,9 @@ New Issue:
 * * Dima offered to follow up with Mark offline
 * * Mark will create a ticket to track this issue
 
-
-* FAPI 1 Baseline 5.2.3 Public Client Interpretation
 `Issue #742 <https://bitbucket.org/openid/fapi/issues/742/523-public-client-interpretation>`_: FAPI 1 Baseline 5.2.3 Public Client Interpretation
 
 * Nat filed this issue just before the call after receiving a question earlier in the day. The issue concerns section 5.2.3 (Public Client) of FAPI 1 Baseline, specifically the interpretation of:
-
 * * "If 'openid' is not in the scope value, then public client: 9. shall include the state parameter defined in Section 4.1.1 of [RFC6749]; 10. shall verify the scope received in the token response is either an exact match, or contains a subset of the scope sent in the request; 11. shall verify state received in the authorization response is identical to the state provided by the client in the authorization request."
 * * The question is whether points 10 and 11 apply only if 'openid' is not in the scope (as the current text suggests), or if they should apply regardless. Peter Stanley noted that based on the structure, the natural reading would be that all three points (9, 10, 11) are conditional on 'openid' not being in the scope.
 
