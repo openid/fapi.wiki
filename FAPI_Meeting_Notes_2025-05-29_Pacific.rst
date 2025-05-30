@@ -1,11 +1,12 @@
 ===========================================
-FAPI WG Agenda & Meeting Notes (2025-05-29)  [ **Meeting Cancelled due to Low Quorum** ]
+FAPI WG Agenda & Meeting Notes (2025-05-29)  
 =======
  
 ===========================================
 * Date & Time: 2025-05-30 01:00 UTC
 * Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
+[ **Meeting Cancelled due to Low Quorum** ]
 
 .. sectnum:: 
    :suffix: .
@@ -16,8 +17,9 @@ The meeting was called to order at 00:00 UTC.
 
 Roll Call (Anoop)
 =====================
-* Attendees:    
+* Attendees: 
 * Regrets:    
+
 
 Events Update
 ================= 
