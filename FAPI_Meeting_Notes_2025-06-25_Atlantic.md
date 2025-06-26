@@ -12,7 +12,7 @@
 - Chris Wood
 - Hideki Ikeda
 - Bjorn Hjelm
-- Brian Campbell (unable to speak during meeting)
+- Brian Campbell 
 - Christopher Robbertse - Open Banking
 
 ### Note: Dave was on leave and unable to attend
