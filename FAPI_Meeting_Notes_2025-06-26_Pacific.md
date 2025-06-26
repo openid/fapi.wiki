@@ -15,6 +15,7 @@
 The new OpenID Foundation Note Well policy adopted by the Board on June 12th, replacing the previous antitrust policy. 
 
 Key points:
+
 - First page addresses conduct within meetings and events, references code of conduct policy
 - Second page covers:
     - Antitrust policy reference
