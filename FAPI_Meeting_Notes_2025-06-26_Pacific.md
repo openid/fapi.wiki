@@ -1,26 +1,32 @@
-===========================================
-FAPI WG Agenda & Meeting Notes (2025-06-26)  
-=======
- 
-===========================================
-* Date & Time: 2025-06-27 01:00 UTC
-* Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
-
- 
-.. sectnum:: 
-   :suffix: .
-
-.. contents:: Agenda
-
-The meeting was called to order at 00:00 UTC. 
-
-Roll Call (Anoop)
-=====================
-* Attendees:  
-* Regrets:    
+# FAPI WG Agenda & Meeting Notes (2025-06-26)  
+## Date & Time: 2025-06-27 01:00 UTC
+## Location: https://zoom.us/j/97456084642?pwd=bTRFVzk4ZmlRK1M3bEprRlN5c3JFZz09 
 
 
-**Events Update**
+### Attendees
+- Anoop (Chair)
+- 
+- 
+- 
+
+### Note:
+
+
+## 1. Meeting Opening & Policies
+
+The new OpenID Foundation Note Well policy adopted by the Board on June 12th, replacing the previous antitrust policy. Key points:
+- First page addresses conduct within meetings and events, references code of conduct policy
+- Second page covers:
+    - Antitrust policy reference
+    - Contribution agreement required for working group participation
+    - Participation agreement required for community group participation
+- All policies available at openid.net/policies
+
+## 2. Agenda Adoption
+
+
+## Events Update 
+
 * IGF (Internet Governance Forum): Happening today with Gail presenting on a panel
 * OpenID Foundation Japan AIdentity Meetup (last Friday). 
 * * Great attendance and participation . Focus on MCP and Related Technologies.
@@ -29,29 +35,29 @@ Roll Call (Anoop)
 * October 20: OIDF events including workshop prior to IIW
 * November 1-7: IETF 124 in Montreal
 
-OIDF calendar
------------------------------
-OIDF calendar on website is current: https://openid.net/calendar/
-Members can contact mike.leszcz@oidf.org with any events for the second half of 2025. 
+## OIDF calendar
+* OIDF calendar on website is current: https://openid.net/calendar/
+* Members can contact mike.leszcz@oidf.org with any events. 
 
 
-Liaison/Ext Org
-==================
-**FAPI 2 KSA Profile**
+## Liaison/Ext Org
+ 
+### FAPI 2 KSA Profile 
 * Certification team working on profile
+* Working with SAMA team. Securing directed funding from SAMA team for development efforts
 
-**CMF Chile**
+### CMF Chile 
 * Recent call confirmed adoption of grant management and RAR
 * Thanks to Dima for his efforts
 * Comprehensive overview of conformance testing and certification provided
 * CMF may adopt FAPI certification when going live in 2026
 
-**Canada Open Banking**
+### Canada Open Banking
 * Cleared quiet period post-election
 * Keen to reconnect and update on efforts, especially regarding CFPB developments in US
 * Call scheduled for week after next for whiteboarding session
 
-**Member Polls**
+### Member Polls
 * Two current specification polls open for OIDF members:
 * Vote to Approve Proposed OpenID for Verifiable Presentations Final Specification
 * Vote to Approve Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
