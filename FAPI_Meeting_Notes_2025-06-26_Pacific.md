@@ -11,7 +11,6 @@
 
 ### Note:
 
-
 ## 1. Meeting Opening & Policies
 
 The new OpenID Foundation Note Well policy adopted by the Board on June 12th, replacing the previous antitrust policy. Key points:
@@ -39,7 +38,6 @@ The new OpenID Foundation Note Well policy adopted by the Board on June 12th, re
 * OIDF calendar on website is current: https://openid.net/calendar/
 * Members can contact mike.leszcz@oidf.org with any events. 
 
-
 ## Liaison/Ext Org
  
 ### FAPI 2 KSA Profile 
@@ -66,104 +64,79 @@ The new OpenID Foundation Note Well policy adopted by the Board on June 12th, re
 * Pretty close to launching certification tests for FAPI 2 final
 * 1-2 pull requests still need to be merged and retested
 * Proposal to launch tests for both FAPI 2 Security Profile Final and FAPI 2 Message Signing Final simultaneously
+* At least 3 people have run latest test set (without bug fixes)
+* Need rerun once bug fixes are implemented
+* Working group decision required for certification launch
 * FAPI 2 Message Signing Final
 * * Spec doesn't exist in final form yet, but high confidence it will exist as currently structured
 * * Risk assessment deemed acceptable
 
+### Bug Fixes Needed
 
-## Pull Requests / Issues Discussion
- 
+- Request URI handling issues (causing some tester confusion)
+- Implicit grant request rejection testing not yet implemented
+- RAR behavior issues when not using signed requests
+- Most issues identified were participant implementation problems rather than test suite bugs
 
-`PR #540 <https://bitbucket.org/openid/fapi/pull-requests/540>`_
-* Has ongoing discussions
-* Members asked to review and continue discussions for next week
+### Working Group Decision
 
+**Resolution**: Working group gives go-ahead for opening FAPI 2 certification by July 7th, with certification team to fix known bugs by then. Earlier launch acceptable if fixes completed sooner.
+- Fix all currently identified issues
+- Retest existing participants
+- No new bug acceptance to avoid prolonged delays
 
-`PR #541 <https://bitbucket.org/openid/fapi/pull-requests/541>`_
-* There's a pending comment regarding URL-safe values for state parameters
-* Needs concrete proposal or text changes before accepting
-
-`PR #542 <https://bitbucket.org/openid/fapi/pull-requests/542/diff>`_
-* Related to FAPI 2 implementation guidance on x-<headers>
-* Nat asked members to review it during the week
-* https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as 
+## Pull Requests Review
 
  
- 
-New Issue: 
-----------------
+## Issues Review
 
-* Issuer Identifier with MTLS#. [ Follow up from last call ]
-* * Mark raised a new concern regarding issuer identifiers when using MTLS
-* * Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
-* * Issue with what the correct issuer should be in this scenario
-* * Dima offered to follow up with Mark offline
-* * Mark will create a ticket to track this issue
+### Issue #745: JARM Downgrade
+- Issue relates to providing more explicit guidance text
+- Not urgent as it's for errata
+- Deferred for future discussion
 
-`Issue #742 <https://bitbucket.org/openid/fapi/issues/742/523-public-client-interpretation>`_: FAPI 1 Baseline 5.2.3 Public Client Interpretation
+### Issue #746: Recommendations Around Handling of Private Keys  
+- Discussion on IdPro Slack highlighted lack of explicit guidance on private key security in FAPI specs.
 
-* Nat filed this issue just before the call after receiving a question earlier in the day. The issue concerns section 5.2.3 (Public Client) of FAPI 1 Baseline, specifically the interpretation of:
-* * "If 'openid' is not in the scope value, then public client: 9. shall include the state parameter defined in Section 4.1.1 of [RFC6749]; 10. shall verify the scope received in the token response is either an exact match, or contains a subset of the scope sent in the request; 11. shall verify state received in the authorization response is identical to the state provided by the client in the authorization request."
-* * The question is whether points 10 and 11 apply only if 'openid' is not in the scope (as the current text suggests), or if they should apply regardless. Peter Stanley noted that based on the structure, the natural reading would be that all three points (9, 10, 11) are conditional on 'openid' not being in the scope.
+**Current Gap**: 
+- FAPI emphasizes cryptographic keys for security
+- No explicit text on proper key handling, storage, or HSM usage for high assurance cases
 
-Action Items
-============
+**Proposed Solutions**:
+- Add guidance to key compromise section in FAPI 2 (errata update)
+- Include in implementation deployment guidance
+- Reference existing NIST documents
+- Consider ETSI guidance for cloud wallet scenarios
+**Action Items**:
+- Add guidance to key compromise section in next errata
+- Create separate issue for deployment advice
+- Reference external standards appropriately
 
- 
+### Issue #744: Allow OAuth 2.0 Attestation-Based Client Authentication  
 
-Next Call
-==============================
-Next call will be an Atlantic Call.
-Misc Items
-==================
-* Mike shared current public review periods for (on Atlantic call):
-* * Proposed Final EAP ACR Values Specification
-* * Proposed OpenID Attachments 1.0 Final Specification
-* * Proposed OpenID for Verifiable Presentations Final Specification
-* * Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
+**Background**: 
+Issue arose from DCP working group work on verifiable credential issuance where mobile wallet apps need to authenticate to credential issuers.
 
+**Problem**: 
+Traditional FAPI approach with native apps requires either:
+- Shipping secrets (not secure)
+- Per-client dynamic registration (problematic and requires state maintenance)
 
-Pull Requests / Issues Discussion
-====================================
+**Proposed Solution - OAuth 2.0 Attestation-Based Authentication**:
 
-
-`PR #540 <https://bitbucket.org/openid/fapi/pull-requests/540>`_
-* Has ongoing discussions
-* Members asked to review and continue discussions for next week
+- Mobile app gets attestation from backend confirming it's trusted
+- Attestation includes public key owned by official app instance
+- Client authenticates by providing attestation + proof of possession of the key
+- Allows multiple mobile app instances to use same client ID
+- Refresh tokens bound to key instead of client ID
 
 
-`PR #541 <https://bitbucket.org/openid/fapi/pull-requests/541>`_
-* There's a pending comment regarding URL-safe values for state parameters
-* Needs concrete proposal or text changes before accepting
-
-`PR #542 <https://bitbucket.org/openid/fapi/pull-requests/542/diff>`_
-* Related to FAPI 2 implementation guidance on x-<headers>
-* Nat asked members to review it during the week
-* https://bitbucket.org/openid/fapi/issues/290/x-fapi-interaction-id-across-client-to-as 
+## Misc Items 
 
  
  
-New Issue: 
-----------------
-
-* Issuer Identifier with MTLS#. [ Follow up from last call ]
-* * Mark raised a new concern regarding issuer identifiers when using MTLS
-* * Many Australian banks host their discovery document on one domain (e.g., cdr.bank.com.au) but have MTLS endpoints on a different domain (e.g., secure.cdr.bank.com.au)
-* * Issue with what the correct issuer should be in this scenario
-* * Dima offered to follow up with Mark offline
-* * Mark will create a ticket to track this issue
-
-`Issue #742 <https://bitbucket.org/openid/fapi/issues/742/523-public-client-interpretation>`_: FAPI 1 Baseline 5.2.3 Public Client Interpretation
-
-* Nat filed this issue just before the call after receiving a question earlier in the day. The issue concerns section 5.2.3 (Public Client) of FAPI 1 Baseline, specifically the interpretation of:
-* * "If 'openid' is not in the scope value, then public client: 9. shall include the state parameter defined in Section 4.1.1 of [RFC6749]; 10. shall verify the scope received in the token response is either an exact match, or contains a subset of the scope sent in the request; 11. shall verify state received in the authorization response is identical to the state provided by the client in the authorization request."
-* * The question is whether points 10 and 11 apply only if 'openid' is not in the scope (as the current text suggests), or if they should apply regardless. Peter Stanley noted that based on the structure, the natural reading would be that all three points (9, 10, 11) are conditional on 'openid' not being in the scope.
-
-Action Items
-============
-
  
 
-Next Call
+## Next Call
 ==============================
 Next call will be an Atlantic Call.
