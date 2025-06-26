@@ -110,14 +110,16 @@ Two current specification polls open for OIDF members:
 **Resolution**: Working group gives go-ahead for opening FAPI 2 certification by July 7th, with certification team to fix known bugs by then. Earlier launch acceptable if fixes completed sooner.
 
 **Conditions**:
+
 - Fix all currently identified issues
 - Retest existing participants
 - No new bug acceptance to avoid prolonged delays (as suggested by Filip Skokan)
 
 ### Timeline
+
 - Potential completion this week or by July 7th at latest
 - Tests already available on production server with "potentially incomplete" warning
-- Dima confirmed urgency for Connect iD scheme compliance by end of August
+- Dima confirmed urgency for ConnectID scheme compliance by end of August
 
 ## 6. Pull Requests
 Most PRs owned by Dave (who was absent). Group encouraged to review and provide comments or approvals.
