@@ -20,11 +20,10 @@ Roll Call (Anoop)
 * Regrets:    
 
 
-Events Update
+**Events Update**
 * IGF (Internet Governance Forum): Happening today with Gail presenting on a panel
 * OpenID Foundation Japan AIdentity Meetup (last Friday). 
 * * Great attendance and participation . Focus on MCP and Related Technologies.
-
 * JF 25: July 1-3 in Geneva
 * IETF: Coming up in 4 weeks in Madrid
 * October 20: OIDF events including workshop prior to IIW
