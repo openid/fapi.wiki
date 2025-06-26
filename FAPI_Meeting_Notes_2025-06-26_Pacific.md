@@ -138,5 +138,4 @@ Traditional FAPI approach with native apps requires either:
  
 
 ## Next Call
-==============================
 Next call will be an Atlantic Call.
