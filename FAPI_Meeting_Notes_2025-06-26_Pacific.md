@@ -62,17 +62,17 @@ The new OpenID Foundation Note Well policy adopted by the Board on June 12th, re
 * Vote to Approve Proposed OpenID for Verifiable Presentations Final Specification
 * Vote to Approve Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
 
-* Misc Items
-==================
-* FAPI 2.0 Test review 
-- Pretty close to launching certification tests for FAPI 2 final
-- 1-2 pull requests still need to be merged and retested
-- Proposal to launch tests for both FAPI 2 Security Profile Final and FAPI 2 Message Signing Final simultaneously
+## FAPI 2.0 Test review 
+* Pretty close to launching certification tests for FAPI 2 final
+* 1-2 pull requests still need to be merged and retested
+* Proposal to launch tests for both FAPI 2 Security Profile Final and FAPI 2 Message Signing Final simultaneously
+* FAPI 2 Message Signing Final
+* * Spec doesn't exist in final form yet, but high confidence it will exist as currently structured
+* * Risk assessment deemed acceptable
 
 
-Pull Requests / Issues Discussion
-====================================
-
+## Pull Requests / Issues Discussion
+ 
 
 `PR #540 <https://bitbucket.org/openid/fapi/pull-requests/540>`_
 * Has ongoing discussions
