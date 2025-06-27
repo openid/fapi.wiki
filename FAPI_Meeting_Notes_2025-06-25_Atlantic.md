@@ -37,7 +37,7 @@ Agenda was adopted without modifications.
 ### Current/Upcoming Events:
 
 - **IGF (Internet Governance Forum)**: Happening today with Gail presenting on a panel
-- **JF 25**: July 1-3 in Geneva
+- **GC25**: July 1-3 in Geneva
 - **IETF**: Coming up in 4 weeks in Madrid
 
 ### Past Events:
