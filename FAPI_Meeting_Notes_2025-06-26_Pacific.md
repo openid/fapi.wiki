@@ -27,6 +27,11 @@ Key points:
     - Participation agreement required for community group participation
 - All policies available at openid.net/policies
 
+https://openid.net/wp-content/uploads/2025/06/OIDF_Groups-Activities-Events-Code-of-Conduct-Policy_Final_2025-06-12.pdf
+
+https://drive.google.com/file/d/1Fny7m6HdP_S0TZmyTX0yJIjMKTnnCI8i/view?usp=sharing 
+
+
 ## 2. Agenda Adoption
 
 
