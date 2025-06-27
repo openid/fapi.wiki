@@ -70,8 +70,10 @@ Agenda was adopted without modifications.
 ### Member Polls
 Two current specification polls open for OIDF members:
 
-- Vote to Approve Proposed OpenID for Verifiable Presentations Final Specification
-- Vote to Approve Proposed Implementer's Draft of OpenID Connect Relying Party Metadata Choices
+- Vote to Approve Proposed Implementer’s Draft of OpenID Connect Relying Party Metadata Choices	Starts: June 21, 2025
+Ends: July 5, 2025
+- Vote to Approve Proposed OpenID for Verifiable Presentations Final Specification	Starts: June 24, 2025
+Ends: July 8, 2025
 
 ## 5. FAPI 2.0 Test Review (Joseph Heenan)
 
