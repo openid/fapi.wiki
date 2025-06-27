@@ -6,9 +6,10 @@
 
 ### Attendees
 
-- Anoop (Chair)
-- 
-- 
+- Anoop
+- Nat
+- Mark
+- Dima
 - 
 
  
