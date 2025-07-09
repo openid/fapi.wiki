@@ -1,7 +1,7 @@
 # OpenID Foundation FAPI Working Group Meeting Notes
 
 **Date:** July 9, 2025  
-**Time:** 13:58 GMT  
+**Time:** 14:00 UTC  
 **Meeting Type:** FAPI Working Group Regular Call
 
 ## Attendees
