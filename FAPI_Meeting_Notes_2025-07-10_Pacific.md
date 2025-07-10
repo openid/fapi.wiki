@@ -69,12 +69,7 @@ The OIDF calendar on the website and Google calendar are current and available a
 - Once published, the OIDF can begin accepting and publishing results of self-certifications
 - **Certification Test Updates:** Joseph Heenan confirmed that all known necessary changes to certification tests were rolled out on Monday. Release notes are pending but the updates are live.
 
-## 5. Co-chair Appointment
-
-**Dima Postnikov was officially announced as the new co-chair** of the FAPI Working Group. Nat reported that no negative votes were received on Dima's nomination. The appointment will help with call coverage, including Pacific timezone calls.
-
-
-## 6. Issues Discussion
+## 5. Issues Discussion
 
 ### **Issue #748: FAPI Post-Quantum Cryptography **
 **Link:** https://bitbucket.org/openid/fapi/issues/748/fapi-post-quantum-cryptography
@@ -144,15 +139,19 @@ This was a complex issue with two distinct aspects:
 - Reference existing authorization server guidance that prohibits refresh token rotation
 - Issue remains open for further ecosystem feedback
 
-## 7. PR Discussion
+## 6. PR Discussion
 
 NO PRs
 
-## 8. Conformance Testing
+## 7. Conformance Testing
 
 - Current certification tests require refresh token rotation support
 - Tests verify clients can handle access token expiration and use refresh tokens
 - Tests include refresh token rotation scenarios
 - Any ecosystem-specific exceptions would need working group approval for conformance test modifications
 
-## 10. Any Other Business
+## 8. Any Other Business
+
+### Co-chair Appointment
+
+**Dima Postnikov was officially announced as the new co-chair** of the FAPI Working Group. Nat reported that no negative votes were received on Dima's nomination. The appointment will help with call coverage, including Pacific timezone calls.
