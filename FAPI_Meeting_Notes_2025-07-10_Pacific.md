@@ -148,7 +148,7 @@ This was a complex issue with two distinct aspects:
 
 NO PRs
 
-##89. Conformance Testing
+## 8. Conformance Testing
 
 - Current certification tests require refresh token rotation support
 - Tests verify clients can handle access token expiration and use refresh tokens
