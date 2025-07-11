@@ -6,9 +6,9 @@
 ### Attendees
 
 - Anoop
-- 
-- 
-- 
+- Nat
+- Dima
+- Mark
 - 
 
 ## Agenda
@@ -80,12 +80,15 @@ The OIDF calendar on the website and Google calendar are current and available a
 - **Versioning concerns:** If FAPI stops allowing ES256/ES256K, it may constitute a breaking change
     - Could potentially be FAPI 2.1 vs jumping to 3.0
     - Group prefers not to skip directly to 3.0 for minor changes
-
+  
 #### Next Steps:
 - Consider adding placeholder text in implementation advice document
 - Track progress from IETF on both OAuth and TLS specifications
 - Determine appropriate versioning strategy (2.1 vs 3.0)
 - Issue remains open for tracking
+
+-->> Dima suggested, May be a Blog post on OpenId.
+-->> Mark Suggested, Impact on use cases (inventory) from certification group.
 
 ### **Issue 746:Recommendations Around Handling of Private Keys **
 **Link:** https://bitbucket.org/openid/fapi/issues/746/recommendations-around-handling-of-private
@@ -133,22 +136,23 @@ This was a complex issue with two distinct aspects:
     - In ecosystems where authorization servers explicitly don't support refresh token rotation, clients don't need this capability
     - Must ensure short-lived access tokens are still used (avoid long-lived access tokens as alternative)
 
+### Conformance Testing
+
+- Current certification tests require refresh token rotation support
+- Tests verify clients can handle access token expiration and use refresh tokens
+- Tests include refresh token rotation scenarios
+- Any ecosystem-specific exceptions would need working group approval for conformance test modifications
+
 #### Next Steps:
 - Dave Tonge to document the working group's position on refresh token requirements
 - Clarify that the requirement is for interoperability, not security
 - Reference existing authorization server guidance that prohibits refresh token rotation
 - Issue remains open for further ecosystem feedback
 
-## 6. PR Discussion
+## 7. PR Discussion
 
 NO PRs
 
-## 7. Conformance Testing
-
-- Current certification tests require refresh token rotation support
-- Tests verify clients can handle access token expiration and use refresh tokens
-- Tests include refresh token rotation scenarios
-- Any ecosystem-specific exceptions would need working group approval for conformance test modifications
 
 ## 8. Any Other Business
 
