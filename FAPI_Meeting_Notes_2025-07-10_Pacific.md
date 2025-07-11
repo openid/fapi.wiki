@@ -40,6 +40,8 @@
 * October 28-30, 2025: IIW Fall 2025 — Mountain View
 * November 1-7, 2025: IETF 124 — Montreal
 
+https://docs.google.com/spreadsheets/d/1WlxZF_azuxc8TBsmWTB7V6ErC4f3j9VIWLVUiwPavcw/edit?gid=0#gid=0
+
 The OIDF calendar on the website and Google calendar are current and available at: https://openid.net/calendar/
  
 
