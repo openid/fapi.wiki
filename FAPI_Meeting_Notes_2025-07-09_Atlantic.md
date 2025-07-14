@@ -26,15 +26,15 @@ The meeting began with a roll call. Attendees identified themselves in the chat 
 The pre-announced agenda was adopted without modifications:
 1.    Roll Call (Dave/Nat)
 2.    Adoption of Agenda (Dave/Nat)
-3.    Events (Mike L.)
-4.    External Orgs & Liaisons (Mike L.)
+3.    Events (Mike Leszcz)
+4.    External Orgs & Liaisons (Mike Leszcz)
 5.    PRs (Dave)
 6.    Issues (Dave)
 7.    AOB (Nat)
 
 ## 3. Events
 
-Mike Jones was unable to attend, but provided event updates via email:
+Mike Leszcz was unable to attend, but provided event updates via email:
 
 ### Upcoming Events:
 - **July 19-25, 2025:** IETF 123 — Madrid
@@ -54,10 +54,10 @@ Nat mentioned he would send additional banking and finance-related events to the
 #### Saudi Arabia (SAMA)
 - Domingos is taking the lead on the KSA FAPI2 Profile
 - Development plan will be shared with SAMA soon
-- Mike Jones is finalizing directed funding to support this development
+- Mike Leszcz is finalizing directed funding to support this development
 
 #### Canada
-- Gail Hodges, Joseph Heenan, Mark Haine, and Mike Jones participated in a whiteboard session with the Open Banking Canada (OB CA) team on Tuesday, July 9th
+- Gail Hodges, Joseph Heenan, Mark Haine, and Mike Leszcz participated in a whiteboard session with the Open Banking Canada (OB CA) team on Tuesday, July 9th
 - The OIDF team addressed specific FAPI2 questions from the Canadian team
 - Shared experiences with other ecosystems
 - **Next steps:**
@@ -69,7 +69,7 @@ Nat mentioned he would send additional banking and finance-related events to the
 ## 5. FAPI Working Group Updates
 
 - **FAPI 2.0 Final Conformance Test Certifications:** OIDF is finalizing a blog post to announce the availability of FAPI 2.0 final conformance test certifications
-- Mike Jones was confident the blog post would be published the same day
+- Mike L. was confident the blog post would be published the same day
 - Once published, the OIDF can begin accepting and publishing results of self-certifications
 - **Certification Test Updates:** Joseph Heenan confirmed that all known necessary changes to certification tests were rolled out on Monday. Release notes are pending but the updates are live.
 
@@ -181,14 +181,8 @@ No additional business was raised.
 2.    **Dave Tonge:** Document working group position on refresh token requirements in Issue #749
 3.    **Dave Tonge:** Prepare implementation advice document content for private key storage guidance
 4.    **Working Group:** Continue tracking IETF progress on post-quantum cryptography specifications
-5.    **Mike Jones:** Follow up on FAPI Mail list once FAPI 2.0 certification blog post is published
+5.    ** Mike Leszcz:** Follow up on FAPI Mail list once FAPI 2.0 certification blog post is published
 
 ## Next Meeting
 
 Regular weekly call scheduled for the following week.
-
----
-
-**Meeting Duration:** Approximately 55 minutes  
-**Recording:** Available via standard OIDF channels  
-**Notes Prepared:** Based on transcript and chat logs from July 9, 2025 meeting
