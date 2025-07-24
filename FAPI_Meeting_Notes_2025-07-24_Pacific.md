@@ -27,13 +27,15 @@
 
 ### 2. Events Update
 
-** Events Updates ***
+** Events Updates** 
 
 * IETF 120 Montreal is coming up (July 23). 
+
 * * Nat will attend remotely only
 * * Two OAuth sessions and one OpenID Connect session scheduled
 
-**Upcoming Events:**
+** Upcoming Events: **
+
 * July 19-25, 2025: IETF 123 — Madrid
 * October 13-16, 2025: FIDO Authenticate — Carlsbad, CA
 * October 27, 2025: OIDF events including workshop prior to IIW (date updated)
