@@ -6,6 +6,8 @@
 ### Attendees
 
 - Anoop
+- Dima
+
 
 
 ## Agenda
