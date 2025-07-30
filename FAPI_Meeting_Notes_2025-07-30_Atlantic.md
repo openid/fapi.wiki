@@ -204,17 +204,17 @@ Joe announced Duende's launch event for IdentityServer SDK version 7.3:
     - Review and update PR #529
     - Prepare for next meeting discussion
     - Review RFC 7523bis draft and provide feedback
-3. **Filip Skokan & Dave Tonge:** Review RFC 7523bis repository and open PRs
-4. **Peter Stanley:** Prepare consolidated FAPI 1 impact assessment
-5. **All:** Review Issue #718 (Takahiko's diagrams) for next meeting
-6. **Nat Sakimura:** Engage with Aaron on IPSY working group alignment
-7. **Dave Tonge:** Add RFC 7523bis PR link to Issue #726 for community feedback
-8. **Working Group:** Schedule dedicated FAPI 1 consolidation discussion
+3. **All esp. Dave Tonge:** Review RFC 7523bis repository for open PRs and assess impacts
+4. **Dave Tonge:** Add RFC 7523bis PR link to Issue #726 for community feedback
+5. **Working Group:** Schedule dedicated FAPI 1 consolidation discussion
+6. **All:** Review Issue #718 (Takahiko's diagrams) for next meeting
+7. **Nat Sakimura:** Engage with Aaron on IPSY working group alignment
+
 
 ## Next Meeting
 - Continue RFC 7523bis feedback discussion
-- FAPI 1 comprehensive review (Peter Stanley)
-- Issue #718 detailed analysis (Takahiko Kawasaki)
+- FAPI 1 comprehensive review 
+- Issue #718 detailed analysis 
 - Follow up on ecosystem authentication requirements
 
 **Meeting adjourned with thanks to all participants for productive and informative discussion.**
