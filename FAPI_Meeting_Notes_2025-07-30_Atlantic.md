@@ -54,8 +54,8 @@ The OIDF calendar on website is current.
 - No other immediately relevant updates for FAPI working group
 
 ### Foundation Coordination Needs
-- Sync required with IPSY working group on authentication-only requirements
-- Nat to engage with Aaron on IPSY alignment
+- Sync required with IPSE working group on authentication-only requirements
+- Nat to engage with Aaron on IPSE alignment
 - Consider whether separate authentication profile warranted
 
 ### Joe DeCock Announcement
@@ -175,12 +175,12 @@ Joe announced Duende's launch event for IdentityServer SDK version 7.3:
 - Even authentication-only flows may access userinfo endpoint (resource server)
 - Formal methods validation needed for any relaxations
 
-**George's IPSY Context:**
+**George's IPSE Context:**
 
-- Similar issues in IPSY SL1 profile (authentication only)
+- Similar issues in IPSE SL1 profile (authentication only)
 - Question of whether separate authentication profile needed
 - Challenge of keeping multiple profiles synchronized
-- IPSY participants resist DPoP/MTLS complexity for SSO use cases
+- IPSE participants resist DPoP/MTLS complexity for SSO use cases
 
 **Implementation Reality:**
 
@@ -208,7 +208,7 @@ Joe announced Duende's launch event for IdentityServer SDK version 7.3:
 4. **Dave Tonge:** Add RFC 7523bis PR link to Issue #726 for community feedback
 5. **Working Group:** Schedule dedicated FAPI 1 consolidation discussion
 6. **All:** Review Issue #718 (Takahiko's diagrams) for next meeting
-7. **Nat Sakimura:** Engage with Aaron on IPSY working group alignment
+7. **Nat Sakimura:** Engage with Aaron on IPSE working group alignment
 
 
 ## Next Meeting
