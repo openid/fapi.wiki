@@ -5,6 +5,9 @@
 
 ## Attendees
 - Anoop
+- Dima
+- Mark
+- Nat
 
 
 ## Agenda
@@ -30,7 +33,7 @@
     -   Host venue changed from Microsoft to Cisco, then back to Microsoft
     -   Working to finalize details before opening registration (expected within 1-2 weeks)
     -   DCP working group meeting scheduled morning of same day
--   **October 28-30** - IIW Fall 2025, Mountain View
+-   **October 23** - IIW Fall 2025, Mountain View
 -   **November 1-7** - IETF 124, Montreal
 
 #### Calendar Status
