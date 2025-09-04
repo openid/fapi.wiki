@@ -27,8 +27,9 @@
 ### 2. Events Update
 
 ** Events Updates *** 
-
+*  
 **Upcoming Events:** 
+
 * October 13-16, 2025: FIDO Authenticate — Carlsbad, CA
 * October 27, 2025: OIDF events including workshop prior to IIW (date updated)
 * October 28-30, 2025: IIW Fall 2025 — Mountain View
