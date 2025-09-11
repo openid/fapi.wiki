@@ -1,6 +1,5 @@
 # FAPI Working Group Meeting Notes
-**Date:** September 4, 2025  
-**Meeting Time:** GMT 14:00-22 (September 3, 2025)  
+**Date:** 2025-09-03 14:00-22  
 **Chair:** Dima Postnikov
 
 ## Attendees
