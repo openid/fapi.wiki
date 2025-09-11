@@ -1,7 +1,6 @@
 # FAPI Working Group Meeting Notes
-**Date:** August 27, 2025  
-**Time:** 14:01 GMT  
-**Chair:** Dave Tonge (covering for Matt)
+**Date:** 2025-08-27 14:00 UTC 
+**Chair:** Dave Tonge
 
 ## Attendees
 - Mike Leszcz (OIDF)
