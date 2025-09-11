@@ -15,7 +15,7 @@
 ## Apologies
 - Dave Tonge
 - Nat Sakimura
-- Mike Jones
+- Mike L.
 
 ---
 
