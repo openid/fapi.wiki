@@ -1,9 +1,8 @@
 # FAPI Working Group Meeting Notes
 **Date:** 2025-09-03 14:00-22  
-**Chair:** Dima Postnikov
 
 ## Attendees
-- Dima Postnikov
+- Dima Postnikov (Chair)
 - Peter Stanley
 - Kosuke Koiwai
 - Robert Gallagher (Mastercard)
