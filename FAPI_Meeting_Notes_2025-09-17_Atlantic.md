@@ -13,7 +13,7 @@
 - Łukasz Jaromin
 - Hideki Ikeda
 - Jonathan Lema
-- Dima Postnikov
+- Dima Postnikov (Co-chair)
 - Kosuke Koiwai
 - Christopher Robbertse (OBL)
 - George Fletcher
