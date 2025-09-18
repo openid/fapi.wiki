@@ -1,10 +1,13 @@
 # FAPI WG Agenda & Meeting Notes (2025-09-04)  
 ## Date & Time: 2025-09-04 17:00 PST 
  
+**Meeting cancelled **
 
 ### Attendees
 
-- Anoop
+- Anoop, Dima
+
+
 
 
 ## Agenda
