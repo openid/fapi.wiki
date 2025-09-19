@@ -5,6 +5,9 @@
 ### Attendees
 
 - Anoop
+- Nat, 
+- Mark,
+- Dima
 
 
 ## Agenda
