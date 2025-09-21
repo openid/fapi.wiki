@@ -103,7 +103,7 @@ See the above attendance list.
 
 ## 8. Any Other Business
 
-### 8.1 Google's Agent Payment Protocol (APP2)
+### 8.1 Google's Agent Payment Protocol (AP2)
 
 - Nat shared information about Google's new Agent Payment Protocol announcement
 - Protocol appears to be OAuth-based and payment method agnostic
