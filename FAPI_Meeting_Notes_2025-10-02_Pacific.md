@@ -4,8 +4,10 @@
 
 ### Attendees
 
-- Anoop
- 
+- Anoop, Nat
+
+
+**Short Meeting due to attendance. ** 
 
 
 ## Agenda
