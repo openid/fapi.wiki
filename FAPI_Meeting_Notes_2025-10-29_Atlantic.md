@@ -168,7 +168,7 @@ Dave Tonge led the issues discussion.
 ### Issue #790 - FAPI1 ISO/IEC 25791-1 Review Comments
 
 -    **Link:** https://bitbucket.org/openid/fapi/issues/790
--    **Background:** This is a two-part comment from Germany regarding the ISO review
+-    **Background:** This is a two-part comment from ISO. 
 
 #### Part 1: Algorithm Listing
 
