@@ -1,7 +1,7 @@
 # FAPI Working Group Call (Atlantic) - Meeting Notes
 
-**Date:** Not specified in transcript  
-**Duration:** Approximately 14 minutes  
+**Date:** 2025-10-01
+**Location:** Zoom 
 **Chair:** Nat Sakimura
 
 ---
