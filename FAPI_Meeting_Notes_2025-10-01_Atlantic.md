@@ -1,14 +1,15 @@
 # FAPI Working Group Call (Atlantic) - Meeting Notes
 
-**Date:** 2025-10-01
-**Location:** Zoom 
-**Chair:** Nat Sakimura
+- **Date:** 2025-10-01
+- **Location:** Zoom 
+- **Chair:** Nat Sakimura
 
 ---
 
 ## Attendees
 
 **Present:**
+
 - Nat Sakimura (Chair)
 - Filip
 - Lukas
