@@ -73,7 +73,97 @@ Update on the ITU submission:
 
 ### 5. Issues Discussion 
 
+### Issue: Cryptographic Algorithms and Key Lengths
 
+**Background:**
+
+-   FAPI 1 has specific requirements for key lengths:
+    -   RSA: 2048 bits
+    -   Elliptic Curve: 160 bits
+-   These values are becoming inadequate and will be insufficient in a few years
+
+**ISO Feedback:**
+
+-   Suggested referencing a living document that gets timely updates rather than hard-coding values in the spec itself
+-   FAPI already does this for algorithms but not for key lengths
+
+**Current Recommendations (FIPS 186-5):**
+
+-   RSA: 3072 bits (vs. FAPI 1's 2048)
+-   Elliptic Curve: 256 bits (vs. FAPI 1's 160)
+
+**Considerations:**
+
+-   Changes would impact existing ecosystems using FAPI 1
+-   Open Banking UK has indicated they will continue using FAPI 1 for 5–6 more years
+-   Other ecosystems are planning to move to FAPI 2
+-   BCP 195 is referenced for algorithms but doesn't provide key length guidance
+-   FAPI 2 comments from ISO haven't come back yet
+-   With FAPI 2 being submitted to ITU, key length requirements should be verified
+
+**Action Items:**
+
+-   Nat to proactively reach out to Open Banking UK for their input
+-   Working group members to provide feedback on the issue
+-   Verify FAPI 2 key length requirements before ITU submission
+
+### Issue: Browser Swapping Attack
+
+**Background:**
+
+-   Discussed at the working group meeting on November 3rd/4th
+-   Introduced as a novel attack, but was actually discussed 2–3 years ago
+-   Dave has linked the full discussion thread in the issue
+
+**Technical Details:**
+
+-   Involves a scenario where the user agent is taken over by an attacker
+-   Not much can be done in this attack scenario
+-   During formal analysis, the attacker's capabilities were weakened slightly to prove security
+
+**Resolution:**
+
+-   May add to security considerations section
+-   Issue to remain open until the OAuth thread discussion is complete
+
+### Issue: Non-Standard TLS Port for Conformance Testing
+
+**Background:**
+
+-   Issue about whether conformance testing should allow non-standard TLS ports
+
+**Discussion:**
+
+-   Understandable that developers might use non-standard ports for development servers
+-   For public-facing servers, using non-standard ports doesn't make sense
+-   Since FAPI certification is about real deployment testing, standard port should be required
+
+**Consensus Direction:**
+
+-   Require port 443 for TLS for certification
+-   Open question: Should this be mandated in the spec itself?
+
+**Action:** Working group members to provide opinions on the issue; will revisit next week
+
+### Issue: RFC 9207 – IdP Mix-Up Attack
+
+**Background:**
+
+-   Comment asking for use of RFC 9207 for IdP mix-up attack protection
+
+**Technical Context:**
+
+-   RFC 9207 defines AS (Authorization Server) identifier
+-   The IDP mix-up attack primarily affects OAuth 2.0 servers that don't have issuer identifier
+-   FAPI 1 uses OpenID Connect, which already has issuer identifier
+-   OpenID Connect is not subject to this attack when using hybrid flow
+-   The issuer identifier goes into the authorization server metadata
+
+**Discussion:**
+
+-   Could potentially add to security considerations
+-   May be relevant to FAPI 2 if not already addressed
+-   Formal analysis was done by the team that discovered the IdP mix-up attack, so should catch any issues
 
 ### 7. PR Discussion 
 
