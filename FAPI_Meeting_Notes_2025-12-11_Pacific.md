@@ -73,12 +73,12 @@ Update on the ITU submission:
 
 ### 5. Issues Discussion 
 
-### PR #552 – ISO Editorial Comments
-
 
 
 ### 7. PR Discussion 
 
+### PR #552 – ISO Editorial Comments
+* THis PR has conflicts and recommendation is to create separate new PR for remaining minor fixes (hyphen leftovers, capitalization).
 
  
 ### 8. Any Other Business
