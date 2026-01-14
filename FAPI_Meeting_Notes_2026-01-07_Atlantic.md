@@ -1,220 +1,353 @@
 # FAPI Working Group Meeting Notes
 
-* **Date**: 2026-01-07 14:00 UTC
+**Date:** January 7, 2026  
+**Time:** 14:00 UTC  
+**Meeting:** First FAPI Atlantic Call of 2026
+
+---
+
+## Attendees
+
+- Nat Sakimura (Chair)
+- Dave Tonge (Co-Chair)
+- Matthew Murphy (Mastercard)
+- Kosuke Koiwai
+- Dima Postnikov
+- George Fletcher
+- Imran Ulghar (OBL)
+- Filip Skokan
+- Robert Gallagher (Mastercard)
+- Hideki Ikeda
+- Peter Stanley (OBL)
+- Bjorn Hjelm
+- Brian Campbell
+- Christopher Robbertse (Open Banking) - partial attendance
+
+---
+
+## Agenda
+
+1. Roll Call (Dave/Nat)
+2. Adoption of Agenda (Dave/Nat)
+3. Events (Mike L.)
+4. External Orgs & Liaisons (Mike L.)
+5. PRs (Dave)
+6. Issues (Dave)
+7. AOB (Nat)
 
 ---
 
 ## 1. Roll Call
 
-### Participants 
-
-* Nat Sakimura
-* Dave Tonge
-* Matthew Murphy (Mastercard)
-* Kosuke Koiwai
-* Dima Postnikov
-* George Fletcher
-* Imran Ulghar (OBL)
-* Filip Skokan
-* Robert Gallagher (Mastercard)
-* Hideki Ikeda
-* Peter Stanley (OBL)
-* Björn Hjelm
-* Christopher Robbertse (Open Banking)
+Nat welcomed attendees to the first FAPI Atlantic call of 2026. Attendees provided their names via chat.
 
 ---
 
 ## 2. Adoption of Agenda
 
-* The proposed agenda was presented by the chairs.
-* **No objections raised**.
-* **Agenda adopted as presented**.
-
-### Agenda Items
-
-1. Roll Call
-2. Adoption of Agenda
-3. Events
-4. External Organizations & Liaisons
-5. Pull Requests
-6. Issues
-7. Any Other Business (AOB)
+No additions were proposed. The agenda was adopted as presented.
 
 ---
 
 ## 3. Events
 
-### Upcoming Meetings and Conferences (Q1 2026)
+Mike Leszcz was unable to attend but provided updates via email. Nat shared the following Q1 2026 events:
 
-* **ISO/IEC JTC 1/SC 27 WG Meetings**
+- **March 9-13:** ISO/IEC JTC 1/SC 27 WG Meeting - Nürnberg, Germany
+- **March 14-20:** IETF 125 - Shenzhen, China
+- **March 16-17:** ISO/IEC JTC 1/SC 27 Plenary - Nürnberg, Germany
 
-  * March 9–13, 2026
-  * Nürnberg, Germany
-
-* **ISO/IEC JTC 1/SC 27 Plenary**
-
-  * March 16–17, 2026
-  * Nürnberg, Germany
-
-* **IETF 125**
-
-  * March 14–20, 2026
-  * Shenzhen, China
-
-### Planning Notes
-
-* Q1 2026 internal meetings and industry events have been added to all WG calendars.
-* Q2–Q4 2026 meetings will be added once confirmed.
-* WG members were requested to send relevant 2026 events to **[mike.leszcz@oidf.org](mailto:mike.leszcz@oidf.org)**.
+Q2-Q4 2026 meetings and events will be added to calendars and the website once confirmed. Members are encouraged to send any 2026 events to mike.leszcz@oidf.org for inclusion.
 
 ---
 
 ## 4. External Organizations & Liaisons
 
-### Ecosystem Coordination
+End-of-year coordination calls with ecosystem partners are underway for 2026 planning and budgeting:
 
-* End-of-year coordination calls with ecosystem partners are ongoing to support **2026 planning and budgeting**.
+### Chile/CMF
+- Plan to have regulation in place by August 2026
+- Anticipate a few FAPI2 certifications in 2026
+- Ecosystem going live in earnest in early 2027
+- Minstait (CMF's implementation partner) may join the Foundation in place of CMF to provide directed funding
 
-### Jurisdictional Updates
+### SAMA (Saudi Arabia)
+- Anticipate directed funding early 2026 to support new KSA FAPI2 Profile
+- Ecosystem will then certify to the new profile
 
-#### Chile (CMF)
+### UAE
+- Follow-up call scheduled for mid-January
+- Discussion will focus on transition from FAPI2 ID to FAPI2 Final
 
-* Target: **Regulation in place by August 2026**.
-* Expectation:
+### Open Finance Brazil (OFB) & OPIN
+- 2026 certification confirmed
 
-  * Limited number of **FAPI 2 certifications in 2026**.
-  * Ecosystem expected to go live in earnest in **early 2027**.
-* **Minstait** identified as CMF’s implementation partner.
-
-  * Potentially joining OIDF in place of CMF to provide directed funding.
-
-#### Saudi Arabia (SAMA)
-
-* Anticipated **directed funding in early 2026**.
-* Purpose:
-
-  * Support development of a **new KSA-specific FAPI 2 Profile**.
-* Certification to follow against the new profile.
-
-#### United Arab Emirates (UAE)
-
-* Follow-up call planned for **mid-January**.
-* Topic:
-
-  * Transition from **FAPI 2 ID** to **FAPI 2 Final**.
-
-#### Open Finance Brazil (OFB) & OPIN
-
-* **2026 certification confirmed**.
-
-#### Peru
-
-* Introductory call scheduled for **January**.
-* Domingos facilitated introductions to:
-
-  * Open Finance Brazil (OFB)
-  * Chile CMF
+### Peru
+- Introduction call scheduled for January
+- Domingos has made introductions to OFB and CMF
 
 ---
 
-## 5. Member and Foundation Reminders
+## 5. Member Reminders
 
-### Specifications
+### Authorization API 1.0 Final Specification
+- Notice of Vote to Approve was approved yesterday (January 6, 2026)
+- Announcement to be published today
 
-* **Authorization API 1.0 Final Specification**
-
-  * Approved via vote **the previous day**.
-  * Public announcement scheduled for publication the same day.
-
-### Elections
-
-* **2026 OIDF Board Elections**
-
-  * Voting open until **Monday, January 13, 2026**.
-  * Community representative election link shared.
-* **Corporate Representative Election**
-
-  * Running in parallel.
-  * Notifications sent to all corporate members in good standing.
+### 2026 OpenID Foundation Board Elections
+- Voting is open until Monday, January 13, 2026
+- Link: https://openid.net/announcing-the-2026-openid-foundation-community-representatives-election/
+- Dima and George are running for the board
+- Corporate Representative election is happening in parallel via email to corporate members in good standing
 
 ---
 
-## 6. Pull Requests (PRs)
+## 6. Pull Requests
 
-The following PRs were highlighted for WG awareness and discussion:
+### PR #558 - Editorial Spacing Fixes
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/558
+- Status: Ready for review and merge
+- Contains spacing fixes including BCP212 reference formatting
+- Kosuke identified the BCP212 issue; Nat has applied the fix
+- **Action:** Awaiting approvals to merge
 
-* PR #558
-* PR #559
+### PR #559 - Editorial Fixes
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/559
+- Status: Has merge conflicts that need resolution
+- Contains similar editorial fixes (missing spaces between RFC/BCP references)
+- **Action:** Nat to resolve merge conflicts
 
-(Discussion focused on status and relation to existing issues; no formal resolutions recorded during this meeting.)
-
----
-
-## 7. Issues Review
-
-Dave Tonge led a structured walkthrough of open and notable issues.
-
-### Security and Protocol Issues
-
-* **#833** – Use of non-standard port numbers for HTTPS
-* **#843** – Browser swapping attacks
-* **#293** – PKCE nonce security considerations
-
-### Interoperability / Validation
-
-* **#404** – Interoperability validation
-* **#755** – FAPI 2 SP clause clarifications
-
-### Specification Quality / Editorial
-
-* **#790** – ISO/IEC 25791-1 review comments (key issues)
-* **#846** – Abstract should not be present for FAPI 1
-* **#599** – Clarification of the FAPI acronym
-* **#614** – Pandoc publishing and internal link names
-
-### Resource Server / Architecture
-
-* **#487** – RS validation of `x-fapi-interaction-id`
-* **#607** – Resource Server profile layered on FAPI
-* **#606** – JWT-related concerns
-
-### Registration and Management
-
-* **#327** – Dynamic client registration management
-* **#469** – Protocol version and variant identification
-* **#457** – JSON Schema for grant management
-
-### Implementation Tracking
-
-* **#555** – Tracking implementers of FAPI 1.0 and FAPI 2.0
-
-No formal resolutions were recorded; issues remain open pending further discussion or PR updates.
+### Other PRs
+- Dave noted with some embarrassment that some PRs he opened date back to April 2025
+- **Action:** Dave will work to complete outstanding PRs
+- Request for volunteers to help with implementation guidelines
 
 ---
 
-## 8. Attendance Changes
+## 7. Issues Discussion
 
-* Christopher Robbertse (Open Banking) left early due to another commitment.
-* Imran Ulghar (OBL) also dropped due to a scheduling conflict.
+### Issue #833 - Use of Non-Standard Port Numbers for HTTPS
+- **Link:** https://bitbucket.org/openid/fapi/issues/833
+- Status: **CLOSED**
+- Dima provided a reply that resolved the issue
+- Nat confirmed agreement to close
+
+### Issue #404 - Interoperability Validation
+- **Link:** https://bitbucket.org/openid/fapi/issues/404
+- Status: Remains open
+- Action on Lucas to contact Ralph
+- Lucas was not on the call to provide an update
+
+### Issue #790 - FAPI1 ISO/IEC 25791-1 Review Comments (Key Length)
+- **Link:** https://bitbucket.org/openid/fapi/issues/790
+- Status: Under discussion
+- Previous call (December 17, 2025) had substantive discussion
+- Current direction: Likely not making normative changes; may add a note about ecosystems considering longer key lengths for algorithm agility
+
+#### UK Open Banking Feedback (Peter Stanley)
+- Peter took an action to raise this with TDA (UK Technical Design Authority)
+- Raised today; will receive final input in two weeks
+- Concerns raised about exponential increase in processing times with larger key lengths
+- Mixed feedback from UK ecosystem:
+    - One implementer moved to larger key lengths without substantial issues
+    - Another implementer doubled key lengths (to 4096) and experienced significant performance impact
+- Key questions being addressed:
+    - If current key lengths are removed from spec and reference to FIPS is added, how would changes be introduced (errata vs. FAPI 1.1)?
+    - NIST currently says 2048-bit RSA is acceptable; likely review around 2030
+    - Is NIST the appropriate reference for UK ecosystem?
+    - BCP195 would be an easier reference point for UK ecosystem
+- **Action:** Peter to return in two weeks with consolidated UK ecosystem position
+
+#### Related Considerations
+- Post-quantum cryptography will add another dimension to this discussion
+- Imran noted a request regarding DHE deprecation as part of post-quantum considerations; awaiting IANA feedback
+- BCP195 is currently silent on specific key lengths but references "at least 2048" for TLS
+- Discussion about benefits of referencing BCPs that will be updated over time vs. static NIST documents
+
+### Issue #846 - Abstract Should Not Be There for FAPI1 (ISO Submission)
+- **Link:** https://bitbucket.org/openid/fapi/issues/846
+- Status: Editorial fix needed
+- Abstract needs to be removed for ISO submission (interesting as it was required for OIDF submission)
+- **Action:** Proceed with fix
+
+### Issue #843 - Browser Swapping Attacks
+- **Link:** https://bitbucket.org/openid/fapi/issues/843
+- Status: Remains open, awaiting OAuth WG conclusion
+- Raised by Joseph regarding attacks discussed at IETF 114
+- Question: Should this attacker scenario be covered in FAPI attacker model?
+- OAuth WG discussion moving toward "S1" solution: enforce PKCE plus nonce token request without code verifier
+- FAPI already enforces PKCE, so likely no action needed
+- Filip Skokan: Cautioned against rushing FAPI changes until this lands in OAuth; avoid diverging recommendations (similar to audience injection issue)
+- **Action:** Dave added a note; will wait for Joseph to provide update
+
+### Issue #755 - FAPI2SP Clauses About Authorization
+- **Link:** https://bitbucket.org/openid/fapi/issues/755
+- Status: Assigned to Dima, awaiting PR
+- **Action:** Dima to review and create PR
+
+### Issue #295 - Possible Support for Embedded SCA Mode
+- **Link:** https://bitbucket.org/openid/fapi/issues/295
+- Status: **CLOSED** (Won't Fix)
+- Raised in 2020; Dave suggested closing in 2023
+- Finally closed as no longer relevant
+
+### Issue #599 - FAPI Acronym
+- **Link:** https://bitbucket.org/openid/fapi/issues/599
+- Status: **CLOSED**
+- Decision confirmed: FAPI is pronounced "Fappy"
+
+### Issue #487 - RS Must Check x-fapi-interaction-id is a UUID
+- **Link:** https://bitbucket.org/openid/fapi/issues/487
+- Status: Remains open for implementation advice documents
+- Originally raised after Log4Shell vulnerability
+- Mark (Australia) was keen on adding this as errata
+- Decision: Leave open for implementation advice; may not be appropriate for errata
+
+### Issue #607 - Create a Resource Server Profile on Top of FAPI
+- **Link:** https://bitbucket.org/openid/fapi/issues/607
+- Status: Remains open
+- Raised by Mark about having a resource server profile
+- Topics include: headers, interaction IDs, idempotency patterns, data sharing patterns, event notifications, fraud/risk metadata
+- Nat noted potential relationship to HTTP message signing work
+- Working group likely lacks capacity to develop this comprehensively
+- **Action:** Dima to contact Mark to see if he's still interested (may have changed jobs)
+
+### Issue #614 - Pandoc Publishing Internal Link Names Changed
+- **Link:** https://bitbucket.org/openid/fapi/issues/614
+- Status: Needs analysis
+- Raised by Joseph
+- May need review but late to change
+- **Action:** Requires further investigation
+
+### Issue #606 - Address Concerns Related to JWT (Hacker News)
+- **Link:** https://bitbucket.org/openid/fapi/issues/606
+- Status: Under consideration for implementation advice
+- Originated from Hacker News discussion about JWTs
+- Nat suggested having a paragraph in implementation advice document or FAQ
+- Relates to guidance like "don't use alg:none"
+- **Action:** Consider adding to implementation advice with BCP references
+
+### Issue #293 - PKCE/Nonce Security Considerations
+- **Link:** https://bitbucket.org/openid/fapi/issues/293
+- Status: Remains open
+- Nat noted FAPI-1 should encourage using PAR in deployment advice
+- Decision: Leave open for now
+
+### Issue #327 - Dynamic Client Registration Management
+- **Link:** https://bitbucket.org/openid/fapi/issues/327
+- Status: Under discussion
+- Another candidate for implementation deployment advice
+- Document may become quite lengthy with all additions
+
+### Issue #469 - Add Protocol Version and Variant (DCR/DCM Spec)
+- **Link:** https://bitbucket.org/openid/fapi/issues/469
+- Status: Discussion about closure
+- Originally about creating DCR/DCM specifications
+- Joseph noted in July 2023 that ecosystems looking at OIDC Federation instead
+- No draft spec was created
+- Dima: Need for this reduced significantly; many new ecosystems adopting automatic-style registrations and federation
+- Discussion about whether to close this vs. the federation issue
+
+#### Federation Discussion
+- Separate issue exists about using Federation or creating a federation profile
+- Dima was one of the people pushing for this originally
+- Brian Campbell: Cautioned against calling federation a "best practice" - it's not that yet
+- Dima clarified: The move was more about moving away from dynamic client registration model, which puts burden on relying parties and creates long-term ecosystem maintenance issues
+- The standardization effort is happening within the federation space
+- **Action:** Dima to add nuanced comment and get feedback from the group
+- **Action:** Dave to leave issue #469 with Dima; group currently lacks capacity for DCR/DCM spec development
+
+### Issue #457 - Create JSON Schema for Grant Management
+- **Link:** https://bitbucket.org/openid/fapi/issues/457
+- Status: Assigned to Stuart
+- **Action:** Dima volunteered to take on this issue
+
+### Issue #555 - Tracking Implementers of FAPI 1.0 and FAPI 2.0
+- **Link:** https://bitbucket.org/openid/fapi/issues/555
+- Status: Under consideration for handover
+- Question: Is a Bitbucket issue the best place for tracking ecosystem adoption?
+- Mike and others now handling ecosystem engagement
+- Dima: Agrees issue tracker is not the right place; suggests handing over to OpenID Foundation staff
+- Could be part of the working group assistance requests for 2026
+- Relevant for FAPI WG, DCP WG, and Ecosystems Community Group
+- **Action:** Dima to respond to Elizabeth's request for working group assistance items
+- **Action:** Dave to email Mike Leszcz to discuss best approach
 
 ---
 
-## 9. Any Other Business (AOB)
+## 8. IANA Registrations
 
-* No additional topics were raised.
-* Meeting concluded after completion of issue review.
+Dave needs to chase up IANA registrations. He submitted them but hasn't received a reply.
 
----
-
-## 10. Action Items Summary
-
-* **WG Members**
-
-  * Review open PRs (#558, #559).
-  * Continue discussion and comments on listed issues.
-  * Submit 2026 event information to OIDF staff.
-
+**Action:** Dave to follow up on IANA registration submissions
 
 ---
 
-*End of Meeting Notes*
+## 9. Any Other Business
+
+No other business was raised.
+
+---
+
+## Action Items Summary
+
+| Owner | Action | Issue/PR |
+|-------|--------|----------|
+| Nat | Resolve merge conflicts in PR #559 | PR #559 |
+| Dave | Work on outstanding PRs from April 2025 | Various |
+| Dave | Follow up on IANA registration submissions | - |
+| Dave | Email Mike Leszcz about issue #555 tracking approach | #555 |
+| Dave | Wait for Joseph's input on browser swapping attacks | #843 |
+| Peter Stanley | Return in 2 weeks with UK ecosystem position on key lengths | #790 |
+| Dima | Create PR for issue #755 | #755 |
+| Dima | Contact Mark about resource server profile interest | #607 |
+| Dima | Add nuanced comment on federation issue | #469 |
+| Dima | Take on JSON Schema for Grant Management issue | #457 |
+| Dima | Respond to Elizabeth's request re: ecosystem tracking | #555 |
+| All | Consider adding JWT concerns to implementation advice | #606 |
+| All | Volunteers needed for implementation guidelines | - |
+
+---
+
+## Issues Closed This Meeting
+
+- **#833** - Use of non-standard port numbers (resolved)
+- **#295** - Embedded SCA mode (won't fix)
+- **#599** - FAPI acronym (decided: "Fappy")
+
+---
+
+## Next Meeting
+
+Next week (January 14, 2026)
+
+---
+
+## Reference Links
+
+**Presentation:** https://docs.google.com/presentation/d/11XcAkVY5ZahDjeGhRaK1l0VRDlUDKPsr/edit?usp=sharing&ouid=109638882098300721101&rtpof=true&sd=true
+
+**Board Elections:** https://openid.net/announcing-the-2026-openid-foundation-community-representatives-election/
+
+**PRs Discussed:**
+- PR #558: https://bitbucket.org/openid/fapi/pull-requests/558
+- PR #559: https://bitbucket.org/openid/fapi/pull-requests/559
+
+**Issues Discussed:**
+- #833: https://bitbucket.org/openid/fapi/issues/833
+- #404: https://bitbucket.org/openid/fapi/issues/404
+- #790: https://bitbucket.org/openid/fapi/issues/790
+- #846: https://bitbucket.org/openid/fapi/issues/846
+- #843: https://bitbucket.org/openid/fapi/issues/843
+- #755: https://bitbucket.org/openid/fapi/issues/755
+- #295: https://bitbucket.org/openid/fapi/issues/295
+- #599: https://bitbucket.org/openid/fapi/issues/599
+- #487: https://bitbucket.org/openid/fapi/issues/487
+- #607: https://bitbucket.org/openid/fapi/issues/607
+- #614: https://bitbucket.org/openid/fapi/issues/614
+- #606: https://bitbucket.org/openid/fapi/issues/606
+- #293: https://bitbucket.org/openid/fapi/issues/293
+- #327: https://bitbucket.org/openid/fapi/issues/327
+- #469: https://bitbucket.org/openid/fapi/issues/469
+- #457: https://bitbucket.org/openid/fapi/issues/457
+- #555: https://bitbucket.org/openid/fapi/issues/555
