@@ -334,6 +334,7 @@ Next week (January 14, 2026)
 - PR #559: https://bitbucket.org/openid/fapi/pull-requests/559
 
 **Issues Discussed:**
+
 - #833: https://bitbucket.org/openid/fapi/issues/833
 - #404: https://bitbucket.org/openid/fapi/issues/404
 - #790: https://bitbucket.org/openid/fapi/issues/790
