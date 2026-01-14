@@ -1,6 +1,6 @@
 # FAPI Working Group Meeting Notes
 
-**Date:** January 7, 2026  
+**Date:** 2026-01-07  
 **Time:** 14:00 UTC  
 **Meeting:** First FAPI Atlantic Call of 2026
 
@@ -10,14 +10,14 @@
 
 - Nat Sakimura (Chair)
 - Dave Tonge (Co-Chair)
+- Dima Postnikov (Co-Chair)
 - Matthew Murphy (Mastercard)
 - Kosuke Koiwai
-- Dima Postnikov
 - George Fletcher
 - Imran Ulghar (OBL)
 - Filip Skokan
 - Robert Gallagher (Mastercard)
-- Hideki Ikeda
+- Hideki Ikeda (Authlete)
 - Peter Stanley (OBL)
 - Bjorn Hjelm
 - Brian Campbell
@@ -325,7 +325,7 @@ Next week (January 14, 2026)
 
 ## Reference Links
 
-**Presentation:** https://docs.google.com/presentation/d/11XcAkVY5ZahDjeGhRaK1l0VRDlUDKPsr/edit?usp=sharing&ouid=109638882098300721101&rtpof=true&sd=true
+**Note Well:** https://docs.google.com/presentation/d/11XcAkVY5ZahDjeGhRaK1l0VRDlUDKPsr/edit?usp=sharing&ouid=109638882098300721101&rtpof=true&sd=true
 
 **Board Elections:** https://openid.net/announcing-the-2026-openid-foundation-community-representatives-election/
 
