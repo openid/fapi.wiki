@@ -330,6 +330,7 @@ Next week (January 14, 2026)
 **Board Elections:** https://openid.net/announcing-the-2026-openid-foundation-community-representatives-election/
 
 **PRs Discussed:**
+
 - PR #558: https://bitbucket.org/openid/fapi/pull-requests/558
 - PR #559: https://bitbucket.org/openid/fapi/pull-requests/559
 
