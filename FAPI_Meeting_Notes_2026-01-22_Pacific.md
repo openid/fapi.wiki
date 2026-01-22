@@ -23,6 +23,10 @@
 
 ### 1. Roll Call & Agenda Adoption
 
+- Anoop 
+- Nat
+- Dima
+- Mark
 
 
 ### 2. Events Update
@@ -92,104 +96,169 @@ Chris Robbertse noted that while supportive, Open Banking Limited representative
 ---
 
 
-### 5. Issues Discussion 
+## 5. Pull Requests
 
-### Issue: Cryptographic Algorithms and Key Lengths
+### PR #560 – Implementation Advice (Private Key Handling)
 
-**Background:**
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/560/diff
+- **Related Issue:** #746
+- Already has one approval from Joseph
+- Additional reviews requested
 
--   FAPI 1 has specific requirements for key lengths:
-    -   RSA: 2048 bits
-    -   Elliptic Curve: 160 bits
--   These values are becoming inadequate and will be insufficient in a few years
+### PR #541 – Add Clause on AS Rejecting Non-Source Data
 
-**ISO Feedback:**
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/541
+- Discussed last week
+- Reviews requested
 
--   Suggested referencing a living document that gets timely updates rather than hard-coding values in the spec itself
--   FAPI already does this for algorithms but not for key lengths
+### PR #540 – Advice on DPoP versus MTLS
 
-**Current Recommendations (FIPS 186-5):**
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/540
+- Reviews requested
 
--   RSA: 3072 bits (vs. FAPI 1's 2048)
--   Elliptic Curve: 256 bits (vs. FAPI 1's 160)
+### PR #542 – FAPI JARM Updates
 
-**Considerations:**
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/542/diff
+- Has 3 approvals already
+- Ready for merge
 
--   Changes would impact existing ecosystems using FAPI 1
--   Open Banking UK has indicated they will continue using FAPI 1 for 5–6 more years
--   Other ecosystems are planning to move to FAPI 2
--   BCP 195 is referenced for algorithms but doesn't provide key length guidance
--   FAPI 2 comments from ISO haven't come back yet
--   With FAPI 2 being submitted to ITU, key length requirements should be verified
+### PR #545 – Security Considerations (JARM Downgrade Attack)
 
-**Action Items:**
+- **Link:** https://bitbucket.org/openid/fapi/pull-requests/545
+- One-liner about the JARM downgrade attack
+- Nat has approved; additional approvals requested to proceed
 
--   Nat to proactively reach out to Open Banking UK for their input
--   Working group members to provide feedback on the issue
--   Verify FAPI 2 key length requirements before ITU submission
+---
+## 6. Issues
 
-### Issue: Browser Swapping Attack
+### 6.1 Issue #847 – TLS Cipher Suite / ChaCha20-Poly1305
 
-**Background:**
+**Link:** https://bitbucket.org/openid/fapi/issues/847/52-network-layer-protections-are
 
--   Discussed at the working group meeting on November 3rd/4th
--   Introduced as a novel attack, but was actually discussed 2–3 years ago
--   Dave has linked the full discussion thread in the issue
+**Background:** Current FAPI specification's allow-list approach to TLS cipher suites is causing false negatives with newer AEAD algorithms including ChaCha20-Poly1305.
 
-**Technical Details:**
+**Discussion:**
 
--   Involves a scenario where the user agent is taken over by an attacker
--   Not much can be done in this attack scenario
--   During formal analysis, the attacker's capabilities were weakened slightly to prove security
+Nat proposed leveraging the IANA TLS Cipher Suite Registry which includes "Recommended" and "Deprecated" flags:
+
+- **Registry:** https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml#tls-parameters-4
+
+Filip Skokan supported this approach and reiterated his earlier suggestion to change from an allow-list to an explicit block-list approach:
+
+- The spec cannot keep up with new algorithm recommendations
+- A deny-list would prevent false negatives in the future
+- He has also encountered false negatives involving ChaCha in the past
+
+**IANA Registry Guidance:**
+
+- **Recommended:** TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (and ECDHE variants)
+- **Deprecated:** DHE_RSA, DHE_PSK, and RSA_PSK versions of ChaCha20-Poly1305
+
+Matthew Murphy (Mastercard) confirmed this approach would work for their use case and aligns with their maintained cipher list.
+
+**Concerns Raised:** Nat expressed concern that a pure block-list approach might allow completely new, unverified algorithms to pass. Filip clarified that the conformance suite uses the latest Java Cryptography suite, so any supported algorithms are already vetted.
 
 **Resolution:**
 
--   May add to security considerations section
--   Issue to remain open until the OAuth thread discussion is complete
+- Proposed approach: Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
+- Nat will communicate this to Joseph Heenan for certification suite implementation
+- Issue will be tracked through the certification suite issue list
 
-### Issue: Non-Standard TLS Port for Conformance Testing
+**Action Items:**
 
-**Background:**
+- [ ] Nat to communicate proposed solution to Joseph Heenan
+- [ ] Track implementation in certification suite issue list
 
--   Issue about whether conformance testing should allow non-standard TLS ports
+### 6.2 Issue #790 – Key Length Updates (ISO Review Comments)
 
-**Discussion:**
+**Link:** https://bitbucket.org/openid/fapi/issues/790/fapi1-iso-iec-25791-1-review-comments-key
 
--   Understandable that developers might use non-standard ports for development servers
--   For public-facing servers, using non-standard ports doesn't make sense
--   Since FAPI certification is about real deployment testing, standard port should be required
+**Background:** ISO/IEC JTC 1 review comments requesting an update to the keylength by refering more up-to-date external document such as NIST one.
 
-**Consensus Direction:**
+**UK Ecosystem Feedback (from TDA meeting ~1 hour prior):**
 
--   Require port 443 for TLS for certification
--   Open question: Should this be mandated in the spec itself?
+Chris Robbertse (Open Banking) reported fresh feedback from the Technical Design Authority meeting with CMA9 banks and TPPs:
 
-**Action:** Working group members to provide opinions on the issue; will revisit next week
+1. **Higher key length is supportable** across CMA9 and engaged TPPs
 
-### Issue: RFC 9207 – IdP Mix-Up Attack
+2. **Preference for BCP-195 reference:** The UK ecosystem would prefer FAPI specification reference BCP-195 rather than directly referencing NIST:
 
-**Background:**
+    - BCP-195 already references NIST internally
+    - Provides a singular reference point with established update processes
+    - Aligns with the proposed approach for algorithms
 
--   Comment asking for use of RFC 9207 for IdP mix-up attack protection
+3. **Processing time impact acknowledged:** Higher key lengths will impact processing times, but this is not raised as a blocking issue – just flagged for awareness. No hard metrics available at this time.
 
-**Technical Context:**
+4. **Current UK focus:** RSA algorithms only (2048 to 3072 transition). ECC is not an immediate concern.
 
--   RFC 9207 defines AS (Authorization Server) identifier
--   The IDP mix-up attack primarily affects OAuth 2.0 servers that don't have issuer identifier
--   FAPI 1 uses OpenID Connect, which already has issuer identifier
--   OpenID Connect is not subject to this attack when using hybrid flow
--   The issuer identifier goes into the authorization server metadata
+5. **Deprecation timeline:** UK ecosystem has been primed to expect 2048-bit deprecation within approximately 4 years.
 
-**Discussion:**
+**ECC Discussion:**
 
--   Could potentially add to security considerations
--   May be relevant to FAPI 2 if not already addressed
--   Formal analysis was done by the team that discovered the IdP mix-up attack, so should catch any issues
+Nat noted that BCP-195 currently states ECC less than 224 bits must not be used. The current FAPI text just requires ECC over 160 bits, so it would be a change that might impact implementations. Chris confirmed this ECC change does not affect UK (RSA-only ecosystem).
 
-### 7. PR Discussion 
+**Resolution:**
 
-### PR #552 – ISO Editorial Comments
-* THis PR has conflicts and recommendation is to create separate new PR for remaining minor fixes (hyphen leftovers, capitalization).
+- This was the last outstanding ISO comment
+- Nat and Hodari will draft updated text reflecting BCP-195 reference approach
+- Text to be shared with working group before submission to ISO
 
- 
-### 8. Any Other Business
+**Action Items:**
+
+- [ ] Nat and Hodari to draft updated key length text referencing BCP-195
+- [ ] Share draft with working group for review
+- [ ] Submit to ISO after approval
+
+### 6.3 Issue #746 – Private Key Handling Recommendations
+
+**Link:** https://bitbucket.org/openid/fapi/issues/746/recommendations-around-handling-of-private
+
+Related to PR #560. Members asked to review and approve the PR or provide suggestions.
+
+### 6.4 Issue #606 – JWT/JWK Concerns
+
+**Link:** https://bitbucket.org/openid/fapi/issues/606/address-concerns-related-to-jwt
+
+Brian and Dave have been discussing. Also related to the IETF draft:
+
+- **Draft:** https://datatracker.ietf.org/doc/draft-ietf-jose-deprecate-none-rsa15/
+- Publication expected soon
+- Implementation advice should reflect these updates
+
+### 6.5 Issue #607 – Resource Server Profile
+
+**Link:** https://bitbucket.org/openid/fapi/issues/607/create-a-resource-server-profile-on-top-of
+
+Dave pinged Mark on January 7th but no response yet. Nat will follow up with Mark offline.
+
+### 6.6 Issue #595 – Using OIDC Federation and FAPI Together
+
+**Link:** https://bitbucket.org/openid/fapi/issues/595/using-oidc-federation-and-fapi-together
+
+Being discussed between Joseph, Dave, and Diemer. All three absent today; deferred to next call.
+
+### 6.7 Issue #660 – OpenAPI/FAPI Requirements
+
+**Link:** https://bitbucket.org/openid/fapi/issues/660/define-requirements-for-openapi-fapi
+
+**Discussion:** Chris Robbertse raised the proposal to add FAPI support to OpenAPI specification. Previous discussions noted that OpenAPI has limitations in expressing all FAPI requirements, though basic OAuth support was added through previous engagement.
+
+**Current Status:** Issue has been dormant since 2024. 
+
+**Proposal:** Chris requested bringing this to next week's meeting for a decision:
+
+- Either identify someone to lead engagement with OpenAPI specification organization
+- Or close the issue as no action
+
+**Resolution:** Item to be added to next week's agenda for decision on continuation or closure.
+
+**Action Items:**
+
+- [ ] Add to next week's agenda
+- [ ] Members to have internal conversations about available resources to lead this effort
+
+---
+
+## 7. Any Other Business
+
+No additional items raised.
