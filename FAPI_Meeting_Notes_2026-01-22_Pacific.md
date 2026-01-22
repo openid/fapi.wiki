@@ -225,40 +225,6 @@ Brian and Dave have been discussing. Also related to the IETF draft:
 - Publication expected soon
 - Implementation advice should reflect these updates
 
-### 6.5 Issue #607 – Resource Server Profile
-
-**Link:** https://bitbucket.org/openid/fapi/issues/607/create-a-resource-server-profile-on-top-of
-
-Dave pinged Mark on January 7th but no response yet. Nat will follow up with Mark offline.
-
-### 6.6 Issue #595 – Using OIDC Federation and FAPI Together
-
-**Link:** https://bitbucket.org/openid/fapi/issues/595/using-oidc-federation-and-fapi-together
-
-Being discussed between Joseph, Dave, and Diemer. All three absent today; deferred to next call.
-
-### 6.7 Issue #660 – OpenAPI/FAPI Requirements
-
-**Link:** https://bitbucket.org/openid/fapi/issues/660/define-requirements-for-openapi-fapi
-
-**Discussion:** Chris Robbertse raised the proposal to add FAPI support to OpenAPI specification. Previous discussions noted that OpenAPI has limitations in expressing all FAPI requirements, though basic OAuth support was added through previous engagement.
-
-**Current Status:** Issue has been dormant since 2024. 
-
-**Proposal:** Chris requested bringing this to next week's meeting for a decision:
-
-- Either identify someone to lead engagement with OpenAPI specification organization
-- Or close the issue as no action
-
-**Resolution:** Item to be added to next week's agenda for decision on continuation or closure.
-
-**Action Items:**
-
-- [ ] Add to next week's agenda
-- [ ] Members to have internal conversations about available resources to lead this effort
-
----
-
 ## 7. Any Other Business
 
 No additional items raised.
