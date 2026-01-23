@@ -1,13 +1,5 @@
 # FAPI WG Agenda & Meeting Notes (2025-01-22)  
 ## Date & Time: 2025-01-22 17:00 PST 
-
-
-### Attendees
-
-- Anoop 
-- Mark
-- Dima
-- Nat
  
 
 
@@ -81,6 +73,16 @@ The UK FCA has published a feedback request on open banking/open finance. Gail H
 **Link:** https://www.fca.org.uk/news/news-stories/fca-publishes-feedback-call-input-open-finance
 
 Chris Robbertse noted that while supportive, Open Banking Limited representatives will need to recuse themselves from some elements of the response drafting to avoid undue influence, but remain available for clarifications as needed.
+
+3.3 ISO Feedback and review comments (Mark).
+- Submitted FAPI 2 Both security profile and attacker to ISO
+    - Under review for comment and approval
+- Both security profile and attacker is approved. 
+- Received comment for both - Editorial in nature. No technical challenge. Fairly easy to do .
+- Question 
+    - What is process for next steps. Will follow similar to what we done for FAPI 1 IS feedback.
+- Message signing will go thru submission - Mark will follow on this 
+- Mark to create 2  issue one for each. So this can be reviewed at Atlantic call. If we need to split any individual one we can take case by case basis
 
 ---
 
