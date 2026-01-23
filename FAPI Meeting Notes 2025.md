@@ -54,3 +54,7 @@
 * [[FAPI_Meeting_Notes_2025-11-05_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-11-19_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-11-26_Atlantic]]
+* [[FAPI_Meeting_Notes_2025-12-11_Atlantic]]
+* [[FAPI_Meeting_Notes_2025-12-17_Atlantic]]
+
+END
