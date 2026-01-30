@@ -1,6 +1,8 @@
 # FAPI Working Group Meeting Notes
-## Date: 2026-01-28
-## Time: 14:00 UTC
+
+* Date: 2026-01-28
+* Time: 14:00 UTC
+* Location: Zoom
 
 ### Attendees
 
