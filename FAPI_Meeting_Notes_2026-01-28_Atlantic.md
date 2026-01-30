@@ -13,14 +13,14 @@
 - Mike Leszcz (OIDF)
 - Imran Ulghar (Open Banking Limited)
 - Christopher Robbertse (Open Banking Limited)
-- Hideki Ikeda
-- Kosuke Koiwai
+- Hideki Ikeda (Authlete)
+- Kosuke Koiwai (KDDI) 
 - Matthew Murphy (Mastercard)
-- George Fletcher
+- George Fletcher (Practical Identity)
 - Annette Foster (Open Banking Limited)
 - Lukasz Jaromin (Raidiam)
-- Peter Stanley (Open Banking Limited) - joined late
-- Robert Gallagher (Mastercard) - joined late via phone
+- Peter Stanley (Open Banking Limited) 
+- Robert Gallagher (Mastercard) 
 
 ### Administrative Items
 
@@ -31,17 +31,17 @@
 
 #### Agenda Adoption
 
-- Draft agenda circulated 70 minutes before the meeting
+- Draft agenda re-circulated 70 minutes before the meeting
 - Agenda adopted as presented with no additions
 
 ### Agenda
 
-1. Roll Call (Dave/Nat)
-2. Adoption of Agenda (Dave/Nat)
+1. Roll Call (Nat)
+2. Adoption of Agenda (Nat)
 3. Events (Mike L.)
 4. External Orgs & Liaisons (Mike L.)
-5. PRs (Dave)
-6. Issues (Dave)
+5. PRs (Nat)
+6. Issues (Nat)
     - 6.1 #660 Define requirements for OpenAPI FAPI securityScheme type
 7. AOB (Nat)
 
