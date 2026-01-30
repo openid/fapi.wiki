@@ -158,8 +158,6 @@ The following pull requests were reviewed:
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/529
 - Discussion and review conducted
 
-**Note:** Detailed technical discussion of PR content not captured in available transcript.
-
 ### Issues Discussion
 
 #### Issue #660: Define requirements for OpenAPI FAPI securityScheme type
