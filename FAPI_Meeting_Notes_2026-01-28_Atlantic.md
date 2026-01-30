@@ -128,32 +128,42 @@
 
 The following pull requests were reviewed:
 
-#### PR #560
+#### PR #560 add key management section (Implementation Advice)
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/560
-- Discussion and review conducted
+- The PR adds a key management section that refers to NIST etc. 
+- If needed, a change can be made with a new issue and PR. 
+- Merged
 
-#### PR #540
+#### PR #540 advice on dpop vs mtls (Implementation Advice)
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/540
-- Discussion and review conducted
+- The PR adds: 
+    - DPoP vs MTLS section
+    - Oversized header consideration
+- Has one approval. Good to have another. Please review. 
 
-#### PR #541
+#### PR #541 add clause on the AS rejecting nonce or state
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/541
-- Discussion and review conducted
+- Another approval or change request needed. 
 
-#### PR #561
+#### PR #561 FAPI 1 Part 2: issue 848
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/561
-- Discussion and review conducted
+- Editorial change to correct a misplaced Note. 
+- Several approval came in during the call. 
+- To be merged. 
 
-#### PR #545
+#### PR #545 security consideration added (to account for JARM Downgrade Attack)(Implementation Advice)
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/545
-- Discussion and review conducted
+- Extensive discussion conducted. 
+- It was pointed out by several people that "SHOULD reject the response" is inappropriate as it is a MUST in the underlying spec. 
+- At the same time, it was also pointed out that a normative requirement (=MUST and MUST NOT) is not appropriate in the advice document, and it was argued that it should not be added to the document. 
+- Tending to take the latter view. 
 
-#### PR #529
+#### PR #529 Note strict validation of audience (as per ciba)
 
 - **Link:** https://bitbucket.org/openid/fapi/pull-requests/529
 - Discussion and review conducted
@@ -162,7 +172,11 @@ The following pull requests were reviewed:
 
 #### Issue #660: Define requirements for OpenAPI FAPI securityScheme type
 - **Link:** https://bitbucket.org/openid/fapi/issues/660/define-requirements-for-openapi-fapi
-- Substantial discussion conducted (specific technical details not fully captured in transcript)
+- Substantial discussion conducted. 
+- It was pointed out that as it stands, it is not possible to express FAPI in OpenAPI 3.2. 
+- Some participant argued that it is not in the scope of the FAPI WG and the WG lacks the expertise, while about the equal number of participant argued that it is often needed and FAPI WG is the most appropriate body to advocate for the extension of the OpenAPI. 
+- Since it would involve the toolings, it was agreed that it should get into the core, if it was to be done. 
+- The topic is to be discussed in the subsequent calls. 
 
 #### Issue #849: FAPI2 Security Profile - ISO/IEC 26083-1
 
