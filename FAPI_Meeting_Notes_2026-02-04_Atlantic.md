@@ -3,6 +3,7 @@
 ## Date & Time
 - **Date:** 2026-02-04
 - **Time:** 14:00 UTC
+- **Location:** Zoom
 
 ## Attendees
 - Nat Sakimura (Chair)
@@ -19,9 +20,10 @@
 - Luiky Vasconcelos (Individual)
 - Brian Campbell (Ping) 
 
-**Note:** Dave Tonge was unable to attend this meeting.
+**Note:** Dave Tonge and Mike Leszcz was unable to attend this meeting.
 
 ## Agenda
+0.    Note Well
 1.    Roll Call
 2.    Adoption of Agenda
 3.    Events
@@ -32,19 +34,23 @@
 
 ---
 
-## 1. Roll Call & Adoption of Agenda
+## 1. Roll Call 
 
-Roll call conducted via chat. Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda item to provide updates to ISO/IEC JTC 1.
+Roll call conducted via chat. 
+
+## 2. Adoption of Agenda
+
+Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda item to provide updates to ISO/IEC JTC 1.
 
 ---
 
-## 2. Events
+## 3. Events
 
 **No material updates.** The long list of events that Mike circulated in the previous week remains current.
 
 ---
 
-## 3. External Organizations & Liaisons
+## 4. External Organizations & Liaisons
 
 ### Peru Open Banking Initiative
 
@@ -88,7 +94,7 @@ Roll call conducted via chat. Gail Hodges requested adding FAPI 1.0 and FAPI 2.0
 
 ---
 
-## 4. Pull Requests
+## 5. Pull Requests
 
 **Link:** https://bitbucket.org/openid/fapi/pull-requests/
 
@@ -100,7 +106,7 @@ Nat noted there are open pull requests that need review.
 
 ---
 
-## 5. Issues
+## 6. Issues
 
 ### Issue #850 - FAPI2 Attacker Model (ISO/IEC 26083-2)
 
@@ -144,7 +150,7 @@ The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 
 ---
 
-## 6. Any Other Business
+## 7. Any Other Business
 
 ### OpenAPI Integration Initiative
 
