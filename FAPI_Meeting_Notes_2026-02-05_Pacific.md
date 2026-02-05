@@ -25,7 +25,6 @@
 
 ### 2. Events Update
 
-Q1 2026 internal meetings and industry events have been added to all calendars:
 
 - **February 2** – FIDO Paris Seminar (Paris)
 - **February 3** – FIDO Alliance Member Plenary (Paris)
@@ -42,14 +41,42 @@ Q1 2026 internal meetings and industry events have been added to all calendars:
 - **June 2** – FIDO Authenticate APAC 2026 (Singapore)
 - **June 15-18** – Identiverse (Las Vegas)
 - **June 22-24** – Dice 2026 (Copenhagen)
+- **September 1-3** - Global Digital Collaboration Conference 2026 - Geneva
+- **September 14-17** - ISO/IEC JTC1/SC 17 Plenary - Chengdu, China
+
+Note: Please send any 2026 events to be added to the calendar to mike.leszcz@oidf.org
+
 
 ## 3. External Organizations & Liaisons
 
 ### 3.1 Ecosystem Partner Updates
 
+####**Peru**
+
+* Peru continues to welcome partnership with the OpenID Foundation as they kick off their Open Banking roadmap, expected this spring
+* Peru sent questions on reference FAPI profiles for their internal review to help inform their vendor selection process
+* Additional clarifying questions received on topics like directed funding coverage
+* Peru has requested OIDF support for a workshop event. Expected in coming months
+
+####**Colombia**
+* Still seeking updates on the Q1 2026 Colombia event
+* Resources available to support and fund the event
+* Event setup depends on coordination between Authlete, Capgemini, and the Colombian government
+* Joseph and Gail will follow up with Ali and other contacts
+
+#### ISO/IEC JTC 1/SC 27 Liaison
+
+* ISO/IEC JTC 1/SC 27 meeting is coming up in 4 weeks
+* Need to provide the liaison letter
+* Category A liaison status application was sent in January and is expected to be taken up in the SC27 plenary
+* Anyone else interested in participating in SC27 liaison work should contact OIDF
+* Action Item: Anyone wanting to contribute to the SC27 liaison letter should contact Nat
+
 ## 4. Member Reminders
 
 ## 5. Pull Requests
+
+* All to provide evaluation on pending PR approvals
 
 ## 6. Issues
 
