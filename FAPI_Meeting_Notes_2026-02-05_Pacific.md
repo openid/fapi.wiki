@@ -73,12 +73,30 @@ Note: Please send any 2026 events to be added to the calendar to mike.leszcz@oid
 * Action Item: Anyone wanting to contribute to the SC27 liaison letter should contact Nat
 
 ## 4. Member Reminders
+### Vote Announcements
+* Authorization API 1.0 Final Specification: Vote announcement published at https://openid.net/authorization-api-1-0-final-specification-approved/
+* OpenID Federation 1.0 Final Specification: Vote announcement at https://openid.net/notice-of-vote-to-approve-proposed-openid-federation-1-0-final-specification/
+* Member Action Required: Members encouraged to vote when polls go live
+
+### Public Review Period
+* Specification: Proposed OpenID Connect Relying Party Metadata Choices 1.0 Final Specification
+* Review Started: Friday, January 9, 2026
+* Voting Start: Scheduled for Wednesday, March 11, 2026
+
 
 ## 5. Pull Requests
+### PR #529 Note strict validation of audience (as per ciba)
+Link: https://bitbucket.org/openid/fapi/pull-requests/529
+Discussion and review conducted
 
+### Ask on PR 
 * All to provide evaluation on pending PR approvals
-
 ## 6. Issues
+
+
+
+###  All to provide evaluation on pending PR approvals
+
 
 ## 7. Any Other Business
 
