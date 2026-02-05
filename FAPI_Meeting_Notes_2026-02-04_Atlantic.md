@@ -52,7 +52,7 @@ Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda 
 
 ## 4. External Organizations & Liaisons
 
-### Peru Open Banking Initiative
+### 4.1 Peru Open Banking Initiative
 
 **Gail Hodges provided an update on Peru:**
 
@@ -66,7 +66,7 @@ Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda 
 
 **Action Item:** Gail to follow up on Peru workshop planning
 
-### Colombia Open Banking Event
+### 4.2 Colombia Open Banking Event
 
 **Gail Hodges provided an update on Colombia:**
 
@@ -80,7 +80,7 @@ Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda 
 - Gail to send latest email to Joseph with copy
 - Nat to follow up with Ali on Friday about Colombia event status
 
-### ISO SC27 Liaison
+### 4.3 ISO/IEC JTC 1/SC 27 Liaison
 
 **Nat Sakimura provided an update:**
 
@@ -98,8 +98,6 @@ Gail Hodges requested adding FAPI 1.0 and FAPI 2.0 errata progress as an agenda 
 
 **Link:** https://bitbucket.org/openid/fapi/pull-requests/
 
-### PR Discussion
-
 Nat noted there are open pull requests that need review.
 
 **Action Item:** All to provide evaluation on pending PR approvals
@@ -108,7 +106,7 @@ Nat noted there are open pull requests that need review.
 
 ## 6. Issues
 
-### Issue #850 - FAPI2 Attacker Model (ISO/IEC 26083-2)
+### 6.1 Issue #850 - FAPI2 Attacker Model (ISO/IEC 26083-2)
 
 **Link:** https://bitbucket.org/openid/fapi/issues/850/fapi2-attacker-model-iso-iec-26083-2
 
@@ -116,7 +114,7 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Attacker Mode
 
 **Status:** Under discussion. If no objections are raised by the Pacific call Friday, Mark V. will go ahead with the current proposal. 
 
-### Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
+### 6.2 Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
 
 **Link:** https://bitbucket.org/openid/fapi/issues/849/fapi2-security-profile-iso-iec-26083-1
 
@@ -124,7 +122,7 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Security Prof
 
 **Status:** Under discussion. Same as #850. 
 
-### Issue #852 - Upcoming requirement to implement TLS 1.3
+### 6.3 Issue #852 - Upcoming requirement to implement TLS 1.3
 
 **Link:** https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
 
@@ -132,7 +130,7 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Security Prof
 - When this happens, as it is written in FAPI 2.0 Security profile, FAPI2 implementors need to update their implementation to support TLS 1.3 within 12 months. 
 - Banks should start preparing it and this should be communicated to ecosystems through blog post etc. 
 
-### Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
+### 6.4 Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
 
 The 2026-01-21 Atlantic meeting resolved to 
 
@@ -152,7 +150,7 @@ The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 
 ## 7. Any Other Business
 
-### OpenAPI Integration Initiative
+### 7.1 OpenAPI Integration Initiative
 
 **Chris Robbertse provided an update:**
 
