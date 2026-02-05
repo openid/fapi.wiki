@@ -15,7 +15,7 @@
 - Robert Gallagher (Mastercard)
 - George Fletcher (Practical Identity) 
 - Filip Skokan (Okta) 
-- Dima Postnikov
+- Dima Postnikov (Co-chair)
 - Kosuke Koiwai (KDDI) 
 - Luiky Vasconcelos (Individual)
 - Brian Campbell (Ping) 
