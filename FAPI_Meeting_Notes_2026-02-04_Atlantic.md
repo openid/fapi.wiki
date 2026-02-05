@@ -1,5 +1,3 @@
-# (Still Editing)
-
 # FAPI WG Meeting Notes - Atlantic (2026-02-04)
 
 ## Date & Time
@@ -86,8 +84,6 @@ Roll call conducted via chat. Gail Hodges requested adding FAPI 1.0 and FAPI 2.0
 - Mark Hain has been named as one of the liaisons
 - Anyone else interested in participating in SC27 liaison work should contact OIDF
 
-**Gail Hodges noted:** Hoping the Category A status progresses well.
-
 **Action Item:** Anyone wanting to contribute to the SC27 liaison letter should contact Nat
 
 ---
@@ -126,7 +122,7 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Security Prof
 
 **Link:** https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
 
-This was the main technical discussion of the meeting, focused on TLS cipher suite requirements and certification testing.
+This was the main technical discussion of the meeting, focused on TLS cipher suite requirements and certification testing. The discussion was combined with Issue #847 - Network Layer Protections.
 
 #### Background Context
 
@@ -135,7 +131,7 @@ The issue stems from questions about:
 - What TLS cipher suites should be allowed in FAPI certification testing
 - How to handle ChaCha20-Poly1305 cipher suite specifically
 - How to align with BCP 195 (Best Current Practice for TLS)
-- How to handle RSA key length requirements (2048-bit vs 3072-bit)
+- How to handle key length requirements 
 - How to maintain backward compatibility with existing ecosystems
 
 #### Key Technical Discussion Points
@@ -146,6 +142,9 @@ Robert Gallagher shared input from Rich Salz (relayed via chat):
 
 - BCP 195 Section 4.3 points to RFC 8446 (TLS 1.3 specification)
 - Any crypto algorithm specified in RFC 8446 is acceptable, including ChaCha20-Poly1305
+
+NOTE: In RFC 8446, TLS_CHACHA20_POLY1305_SHA256 is mandatory to implement. 
+
 - BCP 195 is getting a new RFC that will change requirements to "MUST TLS 1.3" and "MAY TLS 1.2"
 
 **On ECDH Key Requirements:**
@@ -163,58 +162,15 @@ Nat Sakimura referenced existing specification text:
 The working group previously agreed to:
 - Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
 
-#### Current Meeting Discussion
+The certification team lead asked for the guidance to be in FAPI 2.0 errata. 
 
-**Approach to Deprecated Ciphers:**
-
-1. When specific ciphers are deprecated, the certification team should issue warnings on those ciphers
-2. When TLS 1.2 is deprecated in its entirety, a 12-month timeline starts for transition to TLS 1.3 per 5.2.3 of FAPI 2.0 Security Profile. 
-3. During the interim period, warnings continue to be issued
-4. A blog post should be published giving OIDF notice to the community of this approach so ecosystem partners can be informed of roadmap implications
-5. The certification team should utilize the Allow list for new ciphers to ensure new allowed ciphers are not rejected
-
-**Working Group Guidance vs Certification Approach:**
-
-- Working Group guidance: MUST follow BCP 195
-- From a certification point of view: "Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry"
-- This guidance should be added to both FAPI 1.0 Errata and FAPI 2.0 Errata now underway
-
-#### Ecosystem Considerations
-
-**Discussion about Open Banking UK compatibility:**
-
-The group discussed the need to maintain backward compatibility with existing ecosystems, particularly Open Banking UK, which has specific cipher suite requirements. The approach allows for ecosystem-specific test profiles while maintaining core specification integrity.
-
-**Filip Skokan** and others participated in the technical discussion about implementation implications.
-
-#### Resolutions & Action Items
-
-**Consensus reached:**
-
-The working group agreed to the cipher suite approach as outlined by Gail Hodges, which balances:
-- Following BCP 195 as normative guidance
-- Allowing certification flexibility for cipher suites supported by Java Crypto Library and not deprecated by IANA
-- Providing transition timelines when deprecations occur
-- Communicating clearly to ecosystems about the roadmap
+The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well. 
 
 **Action Items:**
 
-1. **Gail Hodges:** Identify or create issue/PR numbers for FAPI 2.0 Errata and FAPI 1.0 Errata to document this cipher suite approach
-2. **Volunteer needed:** Blog post copy to inform ecosystems proactively about this change for FAPI 1.0 and FAPI 2.0 to support their roadmaps
-3. **Robert Gallagher:** Create a PR for the cipher suite changes (Nat will assist if needed, as Robert hasn't created a PR before)
-4. **Leverage existing issue #852** for tracking this work
+1. **Robert:** Create a PR for the cipher suite changes with the assistance of Nat
+2. Leverage existing issue #852 for tracking this work
 
-**Voting:**
-- No opposition was raised to the proposed approach
-- Resolution adopted by consensus
-
-### Issue #847 - Network Layer Protections
-
-**Link:** https://bitbucket.org/openid/fapi/issues/847/52-network-layer-protections-are
-
-Brief mention during the meeting but not discussed in detail.
-
-**Status:** Remains open for future discussion
 
 ---
 
@@ -233,23 +189,16 @@ Brief mention during the meeting but not discussed in detail.
 - Chris attached an OpenAPI example using Arazzo to the relevant GitHub issue
 
 **Challenges:**
+
 - Time zone coordination - many OpenAPI participants are in America, making attendance at this call difficult
 - May need to set up a dedicated meeting for this topic
 
-**Historical Context:**
-
-**Gail Hodges added in chat:**
-> "Mark developed some of the original copy for OpenAPI using ARAZZO (sp?), several years ago. Mark is interested in the direction of that work since he contributed to it. Mark H saw the value for progressing this topic, supporting how English language specs like FAPI might be represented in a way that is more deterministic by non-English speakers...and maybe also machines (e.g. AI?)"
-
-**Chris Robbertse reaction:** ❤️ to this comment
-
-**Nat Sakimura responded:**
+**Nat replied:**
 
 - Planning to discuss OpenAPI integration next week as well
 - Also planning to discuss OSCAL (Open Security Controls Assessment Language) profile next week
 - If there's enough interest, could start another call dedicated to the OpenAPI integration topic
-- Nat may not be able to attend US-friendly time zone meetings due to time zone conflicts (would fall in middle of his night)
-- Will ask Anoop and Dave if they can host the meeting
+- Nat may not be able to attend US-friendly time zone meetings due to time zone conflicts (would fall in middle of his night) but will ask Anoop and Dave if they can host the meeting
 
 **Chris Robbertse follow-up:**
 
@@ -260,29 +209,15 @@ Brief mention during the meeting but not discussed in detail.
 **Action Items:**
 
 1. **Chris Robbertse:** Update next week on OpenAPI community attendance plans
-2. **Nat Sakimura:** Discuss OpenAPI and OSCAL topics next week
-3. **Nat Sakimura:** Check with Anup and Dave about participating in potential US time zone meetings
-4. **All:** Review the Arazzo example Chris attached to the GitHub issue
-
-### PR Creation for BCP-195/IANA Issue
-
-**Robert Gallagher asked:** What needs to happen next on the BCP-195 and IANA issue, since he worked on the prior issue? Does he need to do anything?
-
-**Nat Sakimura responded:**
-- If Robert can create a PR, that would be much appreciated
-- If Robert is unable to create the PR, Nat will create it
-- Robert indicated he hasn't created a PR before but will try to make it a learning experience
-- Nat confirmed he will create the PR since Robert hasn't done it before
-
-**Action Item:** Nat Sakimura to create PR for BCP-195/IANA cipher suite changes
+2. **Nat Sakimura:** Check with Anoop and Dave about participating in potential US time zone meetings
 
 ---
 
 ## Summary of Key Decisions
 
-1. **Cipher Suite Approach:** Adopted a phased approach for cipher suite deprecation with warnings, transition timelines, and community communication via blog post
+1. **Cipher Suite Approach:** Adopted a phased approach for cipher suite deprecation with warnings, transition timelines
 
-2. **Certification Testing:** Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
+2. **Certification Testing:** Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Cipher Suite Registry
 
 3. **Errata Updates:** Both FAPI 1.0 and FAPI 2.0 errata will be updated to reflect the cipher suite approach
 
@@ -310,25 +245,6 @@ Brief mention during the meeting but not discussed in detail.
     - OpenAPI and OSCAL profile discussions
     - Continued progress on errata work
     - Follow-up on Peru and Colombia initiatives
-
----
-
-## Action Items Summary
-
-| **Action** | **Owner** | **Due** |
-|------------|-----------|---------|
-| Follow up on Peru workshop planning | Gail Hodges | Ongoing |
-| Send latest Colombia email to Joseph | Gail Hodges | Next week |
-| Follow up with Ali on Colombia event | Nat Sakimura | Friday |
-| Anyone wanting to contribute to SC27 liaison letter should contact Nat | All interested | Before SC27 meeting (4 weeks) |
-| Continue coordination with Tony Nadalin on pending PR approvals | Nat Sakimura | Ongoing |
-| Identify/create issue/PR numbers for FAPI 1.0 and FAPI 2.0 Errata (cipher suite changes) | Gail Hodges | Next week |
-| Volunteer for blog post copy about cipher suite changes | **VOLUNTEER NEEDED** | TBD |
-| Create PR for BCP-195/IANA cipher suite changes | Nat Sakimura | Next week |
-| Update on OpenAPI community attendance plans | Chris Robbertse | Next week |
-| Discuss OpenAPI and OSCAL topics | Nat Sakimura | Next meeting |
-| Check with Anup and Dave about US time zone meeting participation | Nat Sakimura | Next week |
-| Review Arazzo example on GitHub | All | Next meeting |
 
 ---
 
