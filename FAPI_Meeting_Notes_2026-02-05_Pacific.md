@@ -101,7 +101,7 @@ Link: https://bitbucket.org/openid/fapi/issues/850/fapi2-attacker-model-iso-iec-
 This issue relates to ISO submission requirements for the FAPI 2.0 Attacker Model specification.
 Status: Under discussion. If no objections are raised by the Pacific call Friday, Mark V. will go ahead with the current proposal.
 
-###Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
+### Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
 
 **Link**: https://bitbucket.org/openid/fapi/issues/849/fapi2-security-profile-iso-iec-26083-1
 
@@ -117,7 +117,7 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Security Prof
 * When this happens, as it is written in FAPI 2.0 Security profile, FAPI2 implementors need to update their implementation to support TLS 1.3 within 12 months.
 * Banks should start preparing it and this should be communicated to ecosystems through blog post etc.
 
-###Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
+### Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
 
 The 2026-01-21 Atlantic meeting resolved to
 Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
@@ -133,4 +133,4 @@ Robert: Create a PR for the cipher suite changes with the assistance of Nat
 
 ## 7. Any Other Business
 
-No additional items raised.
+* OpenAPI/Arazzo engagement (Anoop ?)
