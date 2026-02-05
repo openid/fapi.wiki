@@ -102,22 +102,31 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Attacker Mode
 Status: Under discussion. If no objections are raised by the Pacific call Friday, Mark V. will go ahead with the current proposal.
 
 ###Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
+
 **Link**: https://bitbucket.org/openid/fapi/issues/849/fapi2-security-profile-iso-iec-26083-1
+
 This issue relates to ISO submission requirements for the FAPI 2.0 Security Profile specification.
+
 **Status:** Under discussion. Same as #850.
 
 ### Issue #852 - Upcoming requirement to implement TLS 1.3
+
 **Link:** https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
-Joseph informed the group that there is an intel that BCP 195 is getting a new RFC added to it, that will change things to “MUST TLS 1.3” and “MAY TLS 1.2”. However, there is no openly accessible documentation about it.
-When this happens, as it is written in FAPI 2.0 Security profile, FAPI2 implementors need to update their implementation to support TLS 1.3 within 12 months.
-Banks should start preparing it and this should be communicated to ecosystems through blog post etc.
+
+* Joseph informed the group that there is an intel that BCP 195 is getting a new RFC added to it, that will change things to “MUST TLS 1.3” and “MAY TLS 1.2”. However, there is no openly accessible documentation about it.
+* When this happens, as it is written in FAPI 2.0 Security profile, FAPI2 implementors need to update their implementation to support TLS 1.3 within 12 months.
+* Banks should start preparing it and this should be communicated to ecosystems through blog post etc.
 
 ###Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
+
 The 2026-01-21 Atlantic meeting resolved to
 Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
+
 **Link:** https://bitbucket.org/openid/fapi/wiki/FAPI_Meeting_Notes_2026-01-21_Atlantic
-The certification team lead asked for the guidance to be in FAPI 2.0 errata.
-The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
+
+* The certification team lead asked for the guidance to be in FAPI 2.0 errata.
+* The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
+
 **Action Items:**
 Robert: Create a PR for the cipher suite changes with the assistance of Nat
 
