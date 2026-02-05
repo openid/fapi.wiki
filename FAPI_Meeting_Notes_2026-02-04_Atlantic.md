@@ -118,49 +118,20 @@ This issue relates to ISO submission requirements for the FAPI 2.0 Security Prof
 
 **Status:** Under discussion. Same as #850. 
 
-### Issue #852 - TLS 1.3 and Cipher Suite Requirements (Primary Discussion)
+### Issue #852 - Upcoming requirement to implement TLS 1.3
 
 **Link:** https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
 
-This was the main technical discussion of the meeting, focused on TLS cipher suite requirements and certification testing. The discussion was combined with Issue #847 - Network Layer Protections.
+- Joseph informed the group that there is an intel that BCP 195 is getting a new RFC added to it, that will change things to “MUST TLS 1.3” and “MAY TLS 1.2”. However, there is no openly accessible documentation about it. 
+- When this happens, as it is written in FAPI 2.0 Security profile, FAPI2 implementors need to update their implementation to support TLS 1.3 within 12 months. 
+- Banks should start preparing it and this should be communicated to ecosystems through blog post etc. 
 
-#### Background Context
+### Issue #847 - Network Layer Protections. (CHACHA20_POLY1305_SHA256 support for TLS 1.2)
 
-The issue stems from questions about:
+The 2026-01-21 Atlantic meeting resolved to 
 
-- What TLS cipher suites should be allowed in FAPI certification testing
-- How to handle ChaCha20-Poly1305 cipher suite specifically
-- How to align with BCP 195 (Best Current Practice for TLS)
-- How to handle key length requirements 
-- How to maintain backward compatibility with existing ecosystems
-
-#### Key Technical Discussion Points
-
-**On ChaCha20-Poly1305 Cipher Support:**
-
-Robert Gallagher shared input from Rich Salz (relayed via chat):
-
-- BCP 195 Section 4.3 points to RFC 8446 (TLS 1.3 specification)
-- Any crypto algorithm specified in RFC 8446 is acceptable, including ChaCha20-Poly1305
-
-NOTE: In RFC 8446, TLS_CHACHA20_POLY1305_SHA256 is mandatory to implement. 
-
-- BCP 195 is getting a new RFC that will change requirements to "MUST TLS 1.3" and "MAY TLS 1.2"
-
-**On ECDH Key Requirements:**
-
-Nat Sakimura referenced existing specification text:
-
-> "With regard to ECDH keys, implementers are referred to the IANA 'TLS Supported Groups' registry (formerly known as the 'EC Named Curve Registry') within the 'Transport Layer Security (TLS) Parameters' registry [IANA_TLS] and in particular to the 'recommended' groups. Curves of less than 224 bits MUST NOT be used. This recommendation is in line with the latest revision of [NIST.SP.800-56A]."
-
-**Nat Sakimura also noted the IANA registry link:** https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml
-
-#### Previous Meeting Resolution
-
-**From the 2026-01-21 Atlantic meeting:**
-
-The working group previously agreed to:
 - Allow any cipher supported by Java Crypto Library that is not deprecated by IANA Registry
+- Link: https://bitbucket.org/openid/fapi/wiki/FAPI_Meeting_Notes_2026-01-21_Atlantic
 
 The certification team lead asked for the guidance to be in FAPI 2.0 errata. 
 
@@ -169,7 +140,6 @@ The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 **Action Items:**
 
 1. **Robert:** Create a PR for the cipher suite changes with the assistance of Nat
-2. Leverage existing issue #852 for tracking this work
 
 
 ---
@@ -186,7 +156,7 @@ The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 - There was a conversation on Monday that Gail participated in with Mark Hain from the open banking community
 - Mark discussed the use of FAPI and OpenAPI, mentioning that the Arazzo spec was intended as a use case for solving integration problems
 - Conversations are flowing with lots of interest from the OpenAPI side to make progress
-- Chris attached an OpenAPI example using Arazzo to the relevant GitHub issue
+- Chris attached an OpenAPI example using Arazzo to issue #660 (https://bitbucket.org/openid/fapi/issues/660/define-requirements-for-openapi-fapi) 
 
 **Challenges:**
 
@@ -232,6 +202,7 @@ The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 - Issue #849: https://bitbucket.org/openid/fapi/issues/849/fapi2-security-profile-iso-iec-26083-1
 - Issue #852: https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
 - Issue #847: https://bitbucket.org/openid/fapi/issues/847/52-network-layer-protections-are
+- Issue #660: https://bitbucket.org/openid/fapi/issues/660/define-requirements-for-openapi-fapi
 - IANA TLS Parameters Registry: https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml
 - Previous meeting notes: https://bitbucket.org/openid/fapi/wiki/FAPI_Meeting_Notes_2026-01-21_Atlantic
 
