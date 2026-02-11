@@ -18,7 +18,9 @@
 
 ### 1. Roll Call & Agenda Adoption
 - Anoop
-
+- Nat
+- Gail
+- Mark
 
 
 
@@ -98,14 +100,20 @@ Discussion and review conducted
 
 ### Issue #850 - FAPI2 Attacker Model (ISO/IEC 26083-2)
 Link: https://bitbucket.org/openid/fapi/issues/850/fapi2-attacker-model-iso-iec-26083-2
+
 This issue relates to ISO submission requirements for the FAPI 2.0 Attacker Model specification.
+
 Status: Under discussion. If no objections are raised by the Pacific call Friday, Mark V. will go ahead with the current proposal.
+
+Action: Mark to Update the PASS submissions and circulate to the internal group.
 
 ### Issue #849 - FAPI2 Security Profile (ISO/IEC 26083-1)
 
 **Link**: https://bitbucket.org/openid/fapi/issues/849/fapi2-security-profile-iso-iec-26083-1
 
 This issue relates to ISO submission requirements for the FAPI 2.0 Security Profile specification.
+
+Action: Mark to Update the PASS submissions and circulate to the internal group.
 
 **Status:** Under discussion. Same as #850.
 
@@ -127,10 +135,11 @@ Allow any cipher supported by Java Crypto Library that is not deprecated by IANA
 * The certification team lead asked for the guidance to be in FAPI 2.0 errata.
 * The WG agreed to include it in FAPI 2.0 errata, and FAPI 1.0 errata as well.
 
-**Action Items:**
-Robert: Create a PR for the cipher suite changes with the assistance of Nat
+Action: 
+Robert (MasterCard): Draft and publish a blog post on the upcoming TLS 1.3 requirements and algorithm deprecations, with support/examples from Gail. Certification Team: Begin deprecating old ciphers and adding new ciphers in the certification suite, providing warnings during the 12-month transition period, and eventually blocking non-compliant implementations as per new requirements.
 
 
 ## 7. Any Other Business
 
 * OpenAPI/Arazzo engagement (Anoop ?)
+Chris Roberts (Open Banking UK): Report back to the group next week on progress with OpenAPI core team regarding FAPI support.
