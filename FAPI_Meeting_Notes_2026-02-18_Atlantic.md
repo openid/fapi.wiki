@@ -1,4 +1,4 @@
-# FAPI Working Group — Atlantic Call
+# FAPI Atlantic Call Notes
 
 **Date:** 2026-02-18 14:00 UTC
 
