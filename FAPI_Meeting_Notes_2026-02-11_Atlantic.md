@@ -1,6 +1,5 @@
 # FAPI Working Group — Atlantic Call
-- **Date:** Wednesday, February 11, 2026
-- **Time:** 14:00 UTC
+- **Date&Time:** 2026-02-11 14:00 UTC
 - **Chair:** Dima Postnikov (standing in for Nat Sakimura, who was unavailable)
 
 ---
