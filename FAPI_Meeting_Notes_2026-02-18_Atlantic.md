@@ -1,6 +1,7 @@
 # FAPI Working Group — Atlantic Call
 
 **Date:** 2026-02-18 14:00 UTC
+
 **Attendees:** Nat Sakimura (chair), Mike Leszcz (OIDF), Hideki Ikeda, Joseph Heenan (OIDF & Authlete), Chris Wood (Ozone / OpenAPI Initiative), Christopher Robbertse, George Fletcher, Filip Skokan, Matthew Murphy (Mastercard), Robert Gallagher (Mastercard), Domingos Creado, Imran Ulghar (OBL), Mark Boyd (OpenAPI Initiative), Mark Haine
 
 ---
