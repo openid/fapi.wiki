@@ -87,7 +87,7 @@ To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike
 -   Peru is reviewing the Ecosystem Support CG Participation Agreement and a contribution agreement to participate in the FAPI WG and other OIDF working groups. They are also looking at OIDF membership.
 -   OIDF has offered an ecosystem outreach workshop to introduce OIDF, OpenID specifications, and the value of conformance and certification, as has been done in other markets. Coordination of this workshop will begin in coming weeks.
 
-**OpenAPI & FAPI Collaboration**
+**OpenAPI & FAPI Collaboration :**
 
 Chris Robbertse (FAPI WG) arranged for guests from the OpenAPI Initiative (OAI) to present and explore potential collaboration. The following guests introduced themselves:
 
