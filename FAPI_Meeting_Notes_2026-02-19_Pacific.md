@@ -91,3 +91,34 @@ To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike
 -   **OpenID Federation 1.0 Final Specification** — Vote is open until next Tuesday. Quorum must be reached; an abstain vote counts toward quorum. [Vote link](https://openid.net/notice-of-vote-to-approve-proposed-openid-federation-1-0-final-specification/)
 -   **Authorization API 1.0 Final Specification** — Approved. [Announcement](https://openid.net/authorization-api-1-0-final-specification-approved/)
 -   **OpenID Connect Relying Party Metadata Choices 1.0 Final Specification** — Public review period started January 9, 2026. Voting scheduled to start March 11, 2026.
+
+
+## 5. Pull Requests
+
+[PR #529](https://bitbucket.org/openid/fapi/pull-requests/529)
+* Strict validation / security consideration edit 
+*  
+
+[PR #545](https://bitbucket.org/openid/fapi/pull-requests/545) 
+* AS rejecting non-state items 
+* A few approvals received; good for Dave to address 
+
+[PR #541](https://bitbucket.org/openid/fapi/pull-requests/541)
+* Synchronization / editorial fix 
+* Mostly editorial 
+ 
+## 6. Issues
+
+
+OSCAL Integration with FAPI (Issue #851)
+
+**Link:** [bitbucket.org/openid/fapi/issues/851](https://bitbucket.org/openid/fapi/issues/851/fapi20-oscal-profile)
+
+### Background
+
+Damian Hickey introduced Issue #851, which he raised on Bitbucket and was invited by Nat to discuss with the group.
+
+-   Duende's identity server can be configured to be FAPI 2.0 conformant. Damian explored the next stage: automated compliance reporting for auditors.
+-   Auditors need to understand if a system is fully or partially compliant, what remediations exist, and whether configuration drift has caused non-compliance over time.
+-   Duende is building an HTML/PDF report for auditors that gives a configuration breakdown of the identity server. Looking further ahead, Damian explored **OSCAL** (Open Security Controls Assessment Language) — a NIST-driven standard for machine-readable schema defining how a system conforms to a set of controls.
+-   The core question: can an OSCAL profile be defined for FAPI 2.0 that maps FAPI controls to machine-readable, auditable representations consumable by GRC systems (such as Drata, Vanta, etc.)?
