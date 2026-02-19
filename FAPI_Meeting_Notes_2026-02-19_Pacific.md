@@ -96,14 +96,17 @@ To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike
 ## 5. Pull Requests
 
 [PR #529](https://bitbucket.org/openid/fapi/pull-requests/529)
+
 * Strict validation / security consideration edit 
-*  
+
 
 [PR #545](https://bitbucket.org/openid/fapi/pull-requests/545) 
+
 * AS rejecting non-state items 
 * A few approvals received; good for Dave to address 
 
 [PR #541](https://bitbucket.org/openid/fapi/pull-requests/541)
+
 * Synchronization / editorial fix 
 * Mostly editorial 
  
