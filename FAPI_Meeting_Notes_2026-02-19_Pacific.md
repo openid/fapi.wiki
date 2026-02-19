@@ -48,6 +48,9 @@ All 2026 internal meetings and industry events have been added to all OIDF calen
 -   **November 14–20** — IETF 127, San Francisco
 -   **December 7–9** — Gartner IAM US, Las Vegas
 
+
+> **Note:** Nat flagged a newly announced OECD Working Party on Digital Security on 14 April. One of the agenda item is security on artificial intelligence, and quantum computing. Mike will add the date to the OIDF calendar.
+
 To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike.leszcz@oidf.org)
 
 
@@ -84,6 +87,36 @@ To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike
 -   Peru is reviewing the Ecosystem Support CG Participation Agreement and a contribution agreement to participate in the FAPI WG and other OIDF working groups. They are also looking at OIDF membership.
 -   OIDF has offered an ecosystem outreach workshop to introduce OIDF, OpenID specifications, and the value of conformance and certification, as has been done in other markets. Coordination of this workshop will begin in coming weeks.
 
+**OpenAPI & FAPI Collaboration (Agenda Item 4.X) **
+
+Chris Robbertse (FAPI WG) arranged for guests from the OpenAPI Initiative (OAI) to present and explore potential collaboration. The following guests introduced themselves:
+
+-   **Mark Boyd** — Co-chair of the OAI Industry Standards Special Interest Group, currently focused on financial services.
+-   **Chris Wood** — Content Director at OAI; also works for Ozone and has a keen interest in open banking API standards. He is involved in the OAI Industry Standards SIG.
+
+Chris Wood conducted a screen-share presentation covering two related opportunities for FAPI-OpenAPI alignment, using the UAE Open Banking ecosystem API descriptions (published as OpenAPI 3.0 / Redoc) as a live example.
+
+* **Opportunity 1** — Canonical OpenAPI descriptions for FAPI endpoints
+
+Chris demonstrated UAE's OpenAPI description of the Pushed Authorization Request (PAR) endpoint and token endpoint, covering:
+
+* *  Representation of client assertion properties and request payload (acknowledging that in practice these are JWTs, and that OpenAPI 3.1+ / 2020-12 JSON Schema brings improved support for serialized vs. payload separation).
+* * Authorization details (RAR), showing ecosystem-specific consent payload variants (AIS, PIS, insurance data sharing) as open objects within the canonical framework.
+* * Token endpoint responses including the lifecycle representation of rich authorization requests.
+
+The goal is to produce a FAPI-endorsed framework that ecosystems can take, and then apply local overlays (using the OpenAPI Overlay mechanism) to produce jurisdiction-specific descriptions — e.g., UAE-specific consent payloads on top of the common security framework. Chris noted that FDX is currently at risk of developing its own parallel representation, so an authoritative canonical source would benefit multiple ecosystems.
+
+*  **Opportunity 2** — Extending OpenAPI security schemes to better represent FAPI/OIDC requirements
+
+The current OpenAPI security scheme object is a thin representation (token endpoint URL + scopes), which does not meaningfully capture the security requirements of a real FAPI operation. Chris proposed:
+
+* * Strengthening the relationship between the OpenAPI security scheme and OpenID Connect / OAuth Server Metadata discovery documents.
+* * Publishing enough in the API description (profiles supported, permitted response types, scope taxonomy, environment URLs — production vs. sandbox) that a developer or AI agent has sufficient context without having to separately parse the discovery endpoint.
+* * Discovery would remain the master record; OpenAPI would carry a meaningful subset.
+
+Chris shared a related GitHub issue at [OAI/OpenAPI-Specification #4106](https://github.com/OAI/OpenAPI-Specification/issues/4106#issuecomment-2901927894) where he had posted exploratory notes.
+
+
 
 ## 4. Member Updates & Reminders
 ### Vote Announcements
@@ -112,16 +145,27 @@ To add a 2026 event to the calendar, contact: [mike.leszcz@oidf.org](mailto:mike
  
 ## 6. Issues
 
+### Issue #850 — FAPI 2.0 Attacker Model: ISO/IEC 26083-2
 
-OSCAL Integration with FAPI (Issue #851)
+**Link:** [bitbucket.org/openid/fapi/issues/852](https://bitbucket.org/openid/fapi/issues/852/upcoming-requirement-to-implement-tls-13
+
+* Most comments are editorial
+* The group has conflicting style conventions across specifications; the approach is to move common goals to a shared section applicable to both the Security Profile and Attacker Model. A draft version of such a document has been created. (review comment from Atlantic call)
+
+
+### OSCAL Integration with FAPI (Issue #851)
 
 **Link:** [bitbucket.org/openid/fapi/issues/851](https://bitbucket.org/openid/fapi/issues/851/fapi20-oscal-profile)
 
-### Background
+**Background**
 
-Damian Hickey introduced Issue #851, which he raised on Bitbucket and was invited by Nat to discuss with the group.
+* Damian Hickey introduced Issue #851, which he raised on Bitbucket and was invited by Nat to discuss with the group.
+* Duende's identity server can be configured to be FAPI 2.0 conformant. Damian explored the next stage: automated compliance reporting for auditors.
+* Auditors need to understand if a system is fully or partially compliant, what remediations exist, and whether configuration drift has caused non-compliance over time.
+* Duende is building an HTML/PDF report for auditors that gives a configuration breakdown of the identity server. Looking further ahead, Damian explored **OSCAL** (Open Security Controls Assessment Language) — a NIST-driven standard for machine-readable schema defining how a system conforms to a set of controls.
+* The core question: can an OSCAL profile be defined for FAPI 2.0 that maps FAPI controls to machine-readable, auditable representations consumable by GRC systems (such as Drata, Vanta, etc.)?
 
--   Duende's identity server can be configured to be FAPI 2.0 conformant. Damian explored the next stage: automated compliance reporting for auditors.
--   Auditors need to understand if a system is fully or partially compliant, what remediations exist, and whether configuration drift has caused non-compliance over time.
--   Duende is building an HTML/PDF report for auditors that gives a configuration breakdown of the identity server. Looking further ahead, Damian explored **OSCAL** (Open Security Controls Assessment Language) — a NIST-driven standard for machine-readable schema defining how a system conforms to a set of controls.
--   The core question: can an OSCAL profile be defined for FAPI 2.0 that maps FAPI controls to machine-readable, auditable representations consumable by GRC systems (such as Drata, Vanta, etc.)?
+**Action Item** 
+
+* Damian Hickey: Develop a few specific OSCAL examples relevant to FAPI 2.0 (focusing on controls that are within FAPI scope), and explore an initial OSCAL profile draft for FAPI. Update Bitbucket Issue #851 with findings.
+* Dima Postnikov: Mention the OSCAL topic in the next Ecosystem Support Community Group call.
