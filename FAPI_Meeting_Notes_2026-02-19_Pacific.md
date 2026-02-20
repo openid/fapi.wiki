@@ -17,6 +17,9 @@
 
 ### 1. Roll Call & Agenda Adoption
 - Anoop
+- Nat
+- Dima
+
 
 
 ### 2. Events Update
