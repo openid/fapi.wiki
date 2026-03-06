@@ -129,7 +129,7 @@ Members were asked to review and approve.
 
 **Link:** <https://bitbucket.org/openid/fapi/pull-requests/564>
 
-In response to a JTC1 ISO comment asking where a specific normative
+In response to a JTC1 comment asking where a specific normative
 requirement originates, a reference to **RFC 6749 §5.2.3** was added inline
 to make it easier for the reader to locate the source. Dave confirmed the
 change is sensible.
@@ -151,7 +151,7 @@ implemented the fix. Dave confirmed it looks good.
 
 **Link:** <https://bitbucket.org/openid/fapi/pull-requests/566>
 
-Another item arising from JTC1 ISO review. A NOTE in the spec contained
+Another item arising from the JTC1 ISO review. A NOTE in the spec contained
 normative-looking language that was actually a quotation from BCP 195. To make
 the origin clear, quotation marks have been added. Dave agreed the change is
 appropriate.
