@@ -1,9 +1,10 @@
 # WARNING: WORK IN PROGRESS
 
 # FAPI Working Group — Atlantic Call
+
 **Date:** Wednesday, 25 February 2026
+
 **Chair:** Nat Sakimura (Dave Tonge absent)
-**Note-taker:** (AI-assisted)
 
 ---
 
