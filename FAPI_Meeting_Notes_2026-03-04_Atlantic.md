@@ -26,7 +26,7 @@
 ## 2. Notes
 
 Nat noted he was attending concurrently with an ISO meeting (JTC1 SC44) in
-Perl and Japan FinTech Week, making the schedule extremely demanding. Robert
+parallel and Japan FinTech Week, making the schedule extremely demanding. Robert
 Gallagher mentioned he had also been on a digital currencies ISO call the
 previous evening and noted that a new AG5 DeFi advisory group is expected to
 form shortly under TC68. The group briefly discussed the proliferation of
