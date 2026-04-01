@@ -15,12 +15,12 @@
 | Dave Tonge (Co-Chair) | Moneyhub |
 | Mike Leszcz | OIDF |
 | Hideki Ikeda | Authlete |
-| Matthew Murphy | — |
+| Matthew Murphy | Mastercard |
 | Robert Gallagher | Mastercard |
 | Peter Stanley | Open Banking Limited (OBL) |
 | Bjorn Hjelm | Yubico |
 | Kosuke Koiwai | KDDI |
-| Dima Postnikov | — |
+| Dima Postnikov | Scytáles |
 | Christopher Robbertse | Open Banking Limited (OBL) |
 | Lukasz Jaromin | Raidiam |
 | George Fletcher | Practical Identity |
