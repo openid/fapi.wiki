@@ -13,12 +13,12 @@
 |---|---|
 | Nat Sakimura | OIDF / Chair |
 | Joseph Heenan | OIDF & Authlete |
-| Filip Skokan | — |
+| Filip Skokan | Okta |
 | Lukasz Jaromin | Raidiam |
 | Robert Gallagher | Mastercard |
 | Matthew Murphy | Mastercard |
-| Kosuke Koiwai | — |
-| George Fletcher | — |
+| Kosuke Koiwai | KDDI |
+| George Fletcher | Practical Identity |
 | Christopher Robbertse | Open Banking Limited |
 | Imran Ulghar | Open Banking Limited (OBL) |
 
