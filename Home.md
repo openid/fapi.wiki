@@ -24,6 +24,7 @@ This page is not always updated, so it is better to go to the above link to find
 * 2023: [[FAPI Meeting Notes 2023]]  
 * 2024: [[FAPI Meeting Notes 2024]]  
 * 2025: [[FAPI Meeting Notes 2025]]  
+* 2026: [[FAPI Meeting Notes 2026]]
 
 The list is very incomplete. 
 Please go to the [auto-generated page](https://bitbucket.org/openid/fapi/wiki/browse/) for a complete list. 
