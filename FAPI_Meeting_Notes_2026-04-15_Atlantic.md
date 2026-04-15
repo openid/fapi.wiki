@@ -215,7 +215,7 @@ Brian Campbell formally objected to the characterization that the working group 
 
 Nat acknowledged Brian's objection and stated it is recorded in the meeting notes.
 
-**NOTE:** The claim "ISO compliance requirements were introduced late" is factually incorrect. The very initial draft https://openid.net/specs/openid-financial-api-part-1-wd-01.html (December, 2016) was already aligned to ISO Directive Part 2. 
+**NOTE:** The claim "ISO compliance requirements were introduced late" is factually incorrect. It was unaniously approved on [2016-06-06 FAPI meeting as recorded in the meeting notes](https://bitbucket.org/openid/fapi/wiki/FAPI_Meeting_Notes_2016-06-06). [The very first published draft](https://openid.net/specs/openid-financial-api-part-1-wd-01.html)  (December, 2016) was already aligned to ISO Directive Part 2. 
 
 ### 8.3 FAPI 2 Client Credentials Grant — Conformance Testing Ready
 
