@@ -7,12 +7,12 @@
 
 | Name | Organisation |
 | --- | --- |
-| Dima Postnikov | (Chair for this call) |
+| Dima Postnikov | Co-Chair |
 | Peter Stanley | OBL (Open Banking Limited) |
 | Kosuke Koiwai | KDDI |
 | Joseph Heenan | OIDF & Authlete |
 | Matthew Murphy | Mastercard |
-| George Fletcher | — |
+| George Fletcher | Practical identity |
 | Robert Gallagher | Mastercard |
 
 
