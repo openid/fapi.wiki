@@ -9,7 +9,7 @@
 | --- | --- |
 | Dima Postnikov | (Chair for this call) |
 | Peter Stanley | OBL (Open Banking Limited) |
-| Kosuke Koiwai | — |
+| Kosuke Koiwai | KDDI |
 | Joseph Heenan | OIDF & Authlete |
 | Matthew Murphy | Mastercard |
 | George Fletcher | — |
