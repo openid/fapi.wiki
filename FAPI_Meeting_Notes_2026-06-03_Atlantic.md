@@ -1,7 +1,8 @@
 # FAPI WG Atlantic Call — Meeting Notes
 
-**Date:** June 3, 2026
-**Chair:** Nat Sakimura
+**Date:** 2026-06-03 14:00 UTC
+
+**Location:** Zoom
 
 ## Attendees
 
