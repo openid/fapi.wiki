@@ -1,6 +1,7 @@
 # FAPI Working Group — Atlantic Call
 
-* Date: 2026-06-24 14:00 - 15:00 UTC
+* Date: 2026-06-24 14:00 UTC
+* Location: Zoom
 
 ---
 
@@ -8,15 +9,15 @@
 
 | Name | Organisation |
 |---|---|
-| Nat Sakimura (Chair) | OIDF |
+| Nat Sakimura (Chair) | NAT.Consulting / Authlete |
 | Mike Leszcz | OIDF |
 | Imran Ulghar | Open Banking Limited (OBL) |
 | Christopher Robbertse | Open Banking Limited (OBL) |
 | George Fletcher | Practical Identity |
 | Robert Gallagher | Mastercard |
 | Kosuke Koiwai | KDDI |
-| Filip Skokan | (independent) |
-| Chris Wood | *affiliation unknown* [editorial: affiliation not confirmed] |
+| Filip Skokan | Okta |
+| Chris Wood | Ozone API |
 
 ---
 
@@ -110,7 +111,7 @@ Joseph Heenan and Domingos met with Brazilian Government (Interior Department) o
 
 #### Brazil — Open Finance Brazil (OFB)
 
-Joseph also travelled to São Paulo to meet with Open Finance Brazil partners, including LCO and Paulo. A key topic was OFB's adoption of **CIBA**, which is anticipated to begin by end of 2026.
+Joseph also travelled to São Paulo to meet with Open Finance Brazil partners, including Elcio Calefi and Paulo. A key topic was OFB's adoption of **CIBA**, which is anticipated to begin by end of 2026.
 
 #### Saudi Arabia / SAMA
 
@@ -194,4 +195,4 @@ Next Atlantic call: **1 July 2026** (subject to confirmation). The group should 
 
 ---
 
-*Notes prepared from transcript and chat log. Affiliation for Chris Wood could not be confirmed from available sources and is flagged for editorial review.*
+*Notes prepared from transcript and chat log.*
