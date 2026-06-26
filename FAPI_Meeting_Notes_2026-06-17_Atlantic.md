@@ -1,7 +1,7 @@
 # FAPI Working Group — Atlantic Call
 **Date:** 2026-06-17  
 **Time:** 14:00 UTC  
-**Chair:** Nat Sakimura (OIDF)  
+**Chair:** Nat Sakimura (NAT.Consulting / Authlete)  
 **Co-Chair:** Dave Tonge (Moneyhub)  
 **Notes prepared by:** Claude / OIDF Secretariat
 
