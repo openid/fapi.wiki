@@ -1,7 +1,8 @@
 # FAPI Working Group — Atlantic Call
-
-* Date: 2026-06-24 14:00 UTC
-* Location: Zoom
+**Date:** 2026-06-24
+**Time:** 14:00 UTC  
+**Location:** Zoom  
+**Chair:** Nat Sakimura (NAT.Consulting / Authlete)
 
 ---
 
