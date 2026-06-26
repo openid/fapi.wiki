@@ -11,14 +11,14 @@
 
 | Name | Affiliation |
 |------|-------------|
-| Nat Sakimura | OIDF (Chair) |
+| Nat Sakimura | NAT.Consulting / Authlete (Chair) |
 | Dave Tonge | Moneyhub (Co-Chair) |
 | Filip Skokan | Independent |
 | Christopher Robbertse | Open Banking Limited (OBL) |
 | Kosuke Koiwai | KDDI |
 | Matthew Murphy | Mastercard |
 | Bjorn Hjelm | Yubico |
-| Hideki Ikeda | *[affiliation unknown — editorial flag]* |
+| Hideki Ikeda | Authlete |
 
 **Apologies / Absent:** Mike Leszcz (conflict), Joseph Heenan (absent), Peter Stanley (absent)
 
@@ -167,7 +167,6 @@ No additional items were raised.
 **FAPI WG Atlantic Call — 2026-06-24, 14:00 UTC**
 
 Expected agenda items:
-
 -   Issue #860: `private_key_jwt` `aud` discussion (with Peter Stanley and Joseph Heenan)
 -   Confirmation of Issue #229 closure
 -   Progress update on stale issue triage
