@@ -7,7 +7,7 @@
 
 | Name | Organisation |
 | --- | --- |
-| Dima Postnikov | Co-Chair |
+| Dima Postnikov (Co-Chair )| Scytáles |
 | Peter Stanley | OBL (Open Banking Limited) |
 | Kosuke Koiwai | KDDI |
 | Joseph Heenan | OIDF & Authlete |
