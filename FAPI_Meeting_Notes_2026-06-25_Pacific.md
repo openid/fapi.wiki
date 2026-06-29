@@ -167,7 +167,7 @@ components:
 
 * Anoop to start a mailing list thread sharing this proposal for broader feedback
 * Dima to reach out to the Ecosystem Community Group for interested participants
-* A small task group (Anoop, Dima, Nat, Joseph) to refine the proposal before July 14
+* A small task group (Anoop, Dima, Nat, Joseph) to refine the proposal (options) before July 14
 * Review conformance testing page for official profile names and URLs to populate schema fields
 * Investigate feasibility of a centralized FAPI discovery endpoint for ecosystem registry
 * Assess whether FAPI Foundation needs to host or template the ecosystem .well-known metadata
