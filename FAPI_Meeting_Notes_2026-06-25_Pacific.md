@@ -97,6 +97,9 @@ components:
 
 **Option1 : Go with FAPI as scheme**
 
+
+```yaml
+
 components:
   securitySchemes:
     FAPI:
@@ -117,9 +120,14 @@ components:
             url: https://examples.openapis.org/dev/.well-known
           - name: Production
             url: https://examples.openapis.org/prod/.well-known
+```
+
 
 
 **Option2: Add under the umbrella of OpenID (OIDCAuth).**
+
+
+```yaml
 
 components:
   securitySchemes:
@@ -143,6 +151,8 @@ components:
             url: https://examples.openapis.org/dev/.well-known
           - name: Production
             url: https://examples.openapis.org/prod/.well-known
+```
+
 
 
 **Discussion on options and feedback**
