@@ -75,12 +75,14 @@ https://github.com/OAI/OpenAPI-Specification/discussions/5304
 **Problem Statement**  
 
 The OpenAPI specification currently supports OpenID Connect as a security scheme type, but lacks a standardized way to express:
+
 * FAPI family profile types and versions
 * Hierarchical relationships between base profiles and ecosystem extensions
 * Ecosystem-specific metadata and discovery endpoints
 * Conformance profile references for tooling integration
  
 **Discussion**
+
 * Hierarchical relationship is needed — FAPI profiles have parent/child relationships (e.g., Brazil FAPI 2.0 extends FAPI 2.0 baseline)
 * Ecosystem metadata should live separately, pointing to an ecosystem-specific discovery endpoint (like a .well-known)
 * FAPI should be the type, not buried under OIDC — though OIDC can coexist as its own scheme
