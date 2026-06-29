@@ -81,7 +81,71 @@ The OpenAPI specification currently supports OpenID Connect as a security scheme
 * Ecosystem-specific metadata and discovery endpoints
 * Conformance profile references for tooling integration
  
-**Discussion**
+Options Discussed/reviewed
+
+Current 
+
+components:
+  securitySchemes:
+    OIDCAuth:
+      type: openIdConnect
+      openIdConnectUrl: https://example.com
+      description: "Log in using our centralized corporate identity provider.”
+
+
+
+
+**Option1 : Go with FAPI as scheme**
+
+components:
+  securitySchemes:
+    FAPI:
+      type: profile
+      profileMetadata:
+        name: fapi-20-security-profile
+        schema: https://examples.openapis.org/fapi20-profile-schema.json
+        servers:
+          - name: Development
+            url: https://examples.openapis.org/dev/.well-known
+          - name: Production
+            url: https://examples.openapis.org/prod/.well-known
+      ecoSystemMetadata:
+        name: brasil-fapi-20-security-profile
+        schema: https://examples.openapis.org/brasil-fapi20-profile-schema.json
+        servers:
+          - name: Development
+            url: https://examples.openapis.org/dev/.well-known
+          - name: Production
+            url: https://examples.openapis.org/prod/.well-known
+
+
+**Option2: Add under the umbrella of OpenID (OIDCAuth).**
+
+components:
+  securitySchemes:
+    OIDCAuth:
+      type: fapi-profile
+      openIdConnectUrl: https://example.com
+      description: "Log in using our centralized corporate identity provider."
+      profileMetadata:
+        name: fapi-20-security-profile
+        schema: https://examples.openapis.org/fapi20-profile-schema.json
+        servers:
+          - name: Development
+            url: https://examples.openapis.org/dev/.well-known
+          - name: Production
+            url: https://examples.openapis.org/prod/.well-known
+      ecoSystemMetadata:
+        name: fapi-20-security-profile
+        schema: https://examples.openapis.org/brasil-fapi20-profile-schema.json
+        servers:
+          - name: Development
+            url: https://examples.openapis.org/dev/.well-known
+          - name: Production
+            url: https://examples.openapis.org/prod/.well-known
+
+
+**Discussion on options and feedback**
 
 * Hierarchical relationship is needed — FAPI profiles have parent/child relationships (e.g., Brazil FAPI 2.0 extends FAPI 2.0 baseline)
 * Ecosystem metadata should live separately, pointing to an ecosystem-specific discovery endpoint (like a .well-known)
