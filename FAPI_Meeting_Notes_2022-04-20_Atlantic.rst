@@ -310,7 +310,7 @@ Issues (Dave)
 In the FAPI1Adv RP tests, we have a test for clause 5.2.3-10 in FAPI1-base:
 
 
-.. code-block:: text
+::
 
         shall verify that the scope received in the token response is either an exact match or contains a subset of the scope sent in the authorization request
     

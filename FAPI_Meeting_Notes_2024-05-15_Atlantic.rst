@@ -156,7 +156,7 @@ Issues (Dave)
 - Restriction are for non-browser endpoints
 - Text from FAPI 1
 
-.. code-block:: text
+::
 
     For the authorization_endpoint, the authorization server MAY allow additional cipher suites that 
     are permitted by the latest version of BCP195, if necessary to allow sufficient interoperability 
