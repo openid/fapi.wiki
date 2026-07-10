@@ -105,7 +105,7 @@ The call adjourned at 14:40
 Chat Transcripts
 ========================
 
-.. sourcecode:: text
+.. code-block:: text
 
     Dave Tonge (Moneyhub) to Everyone	11:05 PM	1.   Roll Call (Dave/Nat)
 2.   Adoption of Agenda (Dave/Nat)
