@@ -1,4 +1,5 @@
 # FAPI Meeting Notes 2019 #
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2019-01-02_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-01-08_Pacific]]
 * [[FAPI_Meeting_Notes_2019-01-16_Atlantic]]
@@ -9,7 +10,7 @@
 * [[FAPI_Meeting_Notes_2019-02-27_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-03-13_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-03-18_Pacific]]
-* [[FAPI_Meeting_Notes_2019-03-20_F2F
+* [[FAPI_Meeting_Notes_2019-03-20_F2F]]
 * [[FAPI_Meeting_Notes_2019-03-27_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-04-03_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-04-10_Atlantic]]
@@ -47,3 +48,4 @@
 * [[FAPI_Meeting_Notes_2019-11-27_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-12-04_Atlantic]]
 * [[FAPI_Meeting_Notes_2019-12-18_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

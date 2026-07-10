@@ -1,5 +1,6 @@
 # FAPI Meeting Notes 2025
 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2025-01-08_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-01-09_Pacific]]
 * [[FAPI_Meeting_Notes_2025-01-15_Atlantic]]
@@ -10,6 +11,7 @@
 * [[FAPI_Meeting_Notes_2025-02-07_Pacific]]
 * [[FAPI_Meeting_Notes_2025-02-12_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-02-19_Atlantic]]
+* [[FAPI_Meeting_Notes_2025-02-20_Pacific]]
 * [[FAPI_Meeting_Notes_2025-02-26_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-03-05_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-03-06_Pacific]]
@@ -39,7 +41,6 @@
 * [[FAPI_Meeting_Notes_2025-08-06_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-08-13_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-08-20_Atlantic]]
-* [[FAPI_Meeting_Notes_2025-08-20_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-08-21_Pacific]]
 * [[FAPI_Meeting_Notes_2025-08-27_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-09-03_Atlantic]]
@@ -54,7 +55,8 @@
 * [[FAPI_Meeting_Notes_2025-11-05_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-11-19_Atlantic]]
 * [[FAPI_Meeting_Notes_2025-11-26_Atlantic]]
-* [[FAPI_Meeting_Notes_2025-12-11_Atlantic]]
+* [[FAPI_Meeting_Notes_2025-12-11_Pacific]]
 * [[FAPI_Meeting_Notes_2025-12-17_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->
 
 END

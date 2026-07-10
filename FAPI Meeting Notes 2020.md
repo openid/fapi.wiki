@@ -1,5 +1,6 @@
 # FAPI Meeting Notes 2020 #
 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2020-01-08_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-01-09_Pacific]]
 * [[FAPI_Meeting_Notes_2020-01-22_Atlantic]]
@@ -19,6 +20,7 @@
 * [[FAPI_Meeting_Notes_2020-04-01_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-04-15_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-04-29_Atlantic]]
+* [[FAPI_Meeting_Notes_2020-05-05_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-05-06_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-05-13_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-05-20_Atlantic]]
@@ -42,6 +44,7 @@
 * [[FAPI_Meeting_Notes_2020-09-02_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-09-03_Pacific]]
 * [[FAPI_Meeting_Notes_2020-09-09_Atlantic]]
+* [[API_Meeting_Notes_2020-09-18_Pacific]]
 * [[FAPI_Meeting_Notes_2020-09-23_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-09-30_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-10-01_Pacific]]
@@ -62,3 +65,4 @@
 * [[FAPI_Meeting_Notes_2020-12-16_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-12-17_Pacific]]
 * [[FAPI_Meeting_Notes_2020-12-23_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

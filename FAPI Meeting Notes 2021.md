@@ -1,11 +1,13 @@
 # FAPI Meeting Notes 2021 #
 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2021-01-06_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-01-13_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-01-14_Pacific]]
 * [[FAPI_Meeting_Notes_2021-01-20_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-01-27_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-02-03_Atlantic]]
+* [[FAPI_Meeting_Notes_2021-02-08_Pacific]]
 * [[FAPI_Meeting_Notes_2021-02-10_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-02-11_Pacific]]
 * [[FAPI_Meeting_Notes_2021-02-17_Atlantic]]
@@ -17,6 +19,7 @@
 * [[FAPI_Meeting_Notes_2021-03-31_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-04-07_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-04-08_Pacific]]
+* [[FAPI_Meeting_Notes_2021-04-21_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-04-22_Pacific]]
 * [[FAPI_Meeting_Notes_2021-04-28_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-05-06_Pacific]]
@@ -60,3 +63,4 @@
 * [[FAPI_Meeting_Notes_2021-12-08_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-12-15_Atlantic]]
 * [[FAPI_Meeting_Notes_2021-12-16_Pacific]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

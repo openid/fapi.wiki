@@ -1,3 +1,4 @@
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2017-01-10]]
 * [[FAPI_Meeting_Notes_2017-01-18]]
 * [[FAPI_Meeting_Notes_2017-01-24]]
@@ -42,3 +43,4 @@
 * [[FAPI_Meeting_Notes_2017-12-06]]
 * [[FAPI_Meeting_Notes_2017-12-12]]
 * [[FAPI_Meeting_Notes_2017-12-20]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

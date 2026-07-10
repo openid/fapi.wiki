@@ -1,3 +1,4 @@
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2023-01-11_Atlantic]]
 * [[FAPI_Meeting_Notes_2023-01-12_Pacific]]
 * [[FAPI_Meeting_Notes_2023-01-18_Atlantic]]
@@ -54,3 +55,4 @@
 * [[FAPI_Meeting_Notes_2023-12-13_Atlantic]]
 * [[FAPI_Meeting_Notes_2023-12-14_Pacific]]
 * [[FAPI_Meeting_Notes_2023-12-20_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

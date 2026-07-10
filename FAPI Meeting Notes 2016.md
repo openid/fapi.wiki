@@ -1,6 +1,8 @@
-* [[FAPI_Meeting_Notes_2016-06-06]] <--- **Inauguration Meeting of the FAPI WG** 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
+* [[FAPI_Meeting_Notes_2016-06-06]]
 * [[FAPI_Informal_Meeting_Notes_2016-08-02]]
 * [[FAPI_Meeting_Notes_2016-08-09]]
+* [[FAPI_Meeting_Notes_2016-08-13]]
 * [[FAPI_Meeting_Notes_2016-08-17]]
 * [[FAPI_Meeting_Notes_2016-08-23]]
 * [[FAPI_Meeting_Notes_2016-08-31]]
@@ -19,3 +21,5 @@
 * [[FAPI_Meeting_Notes_2016-12-14]]
 * [[FAPI_Meeting_Notes_2016-12-21]]
 * [[FAPI_Meeting_Notes_2016-12-27]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->
+<--- **Inauguration Meeting of the FAPI WG**

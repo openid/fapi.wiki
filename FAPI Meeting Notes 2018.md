@@ -1,5 +1,6 @@
 # FAPI Meeting Notes for 2018 #
 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2018-01-09]]
 * [[FAPI_Meeting_Notes_2018-01-17]]
 * [[FAPI_Meeting_Notes_2018-01-23]]
@@ -27,17 +28,19 @@
 * [[FAPI_Meeting_Notes_2018-07-24_F2F]]
 * [[FAPI_Meeting_Notes_2018-08-01]]
 * [[FAPI_Meeting_Notes_2018-08-07]]
-* [FAPI_Meeting_Notes_2018-08-15 (Atlantic)](https://github.com/openid/fapi/wiki/FAPI_Meeting_Notes_2018-08-15%20(Atlantic))
+* [[FAPI_Meeting_Notes_2018-08-15 (Atlantic)]]
 * [[FAPI_Meeting_Notes_2018-08-21]]
-* [FAPI_Meeting_Notes_2018-08-22 (Atlantic)](https://github.com/openid/fapi/wiki/FAPI_Meeting_Notes_2018-08-22%20(Atlantic))
-* [FAPI_Meeting_Notes_2018-08-29 (Atlantic)](https://github.com/openid/fapi/wiki/FAPI_Meeting_Notes_2018-08-29%20(Atlantic))
-* [FAPI_Meeting_Notes_2018-009-18 (Pacific)](https://github.com/openid/fapi/wiki/FAPI_Meeting_Notes_2018-09-18%20Pacific)
+* [[FAPI_Meeting_Notes_2018-08-22 (Atlantic)]]
+* [[FAPI_Meeting_Notes_2018-08-29 (Atlantic)]]
+* [[FAPI_Meeting_Notes_2018-09-12_Atlantic]]
+* [[FAPI_Meeting_Notes_2018-09-18 Pacific]]
 * [[FAPI_Meeting_Notes_2018-09-26_Atlantic]]
 * [[FAPI_Meeting_Notes_2018-10-10_Atlantic]]
 * [[FAPI_Meeting_Notes_2018-10-16_Pacific]]
 * [[FAPI_Meeting_Notes_2018-10-24_Atlantic]]
 * [[FAPI_Meeting_Notes_2018-11-07_Atlantic]]
 * [[FAPI_Meeting_Notes_2018-11-27_Pacific]]
-* [[FAPI_Meeting_Notes_2018-12-05_Atlantic]] 
-* [[FAPI_Meeting_Notes_2018-12-11_Pacific]] 
+* [[FAPI_Meeting_Notes_2018-12-05_Atlantic]]
+* [[FAPI_Meeting_Notes_2018-12-11_Pacific]]
 * [[FAPI_Meeting_Notes_2018-12-19_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->

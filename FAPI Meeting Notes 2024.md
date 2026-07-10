@@ -1,5 +1,6 @@
 # FAPI Meeting Notes 2024
 
+<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2024-01-10_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-01-17_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-01-24_Atlantic]]
@@ -27,6 +28,7 @@
 * [[FAPI_Meeting_Notes_2024-05-15_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-05-16_Pacific]]
 * [[FAPI_Meeting_Notes_2024-05-29_Atlantic]]
+* [[FAPI WG Agenda & Meeting Notes (2024-05-30)]]
 * [[FAPI_Meeting_Notes_2024-06-05_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-06-12_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-06-19_Atlantic]]
@@ -59,3 +61,4 @@
 * [[FAPI_Meeting_Notes_2024-12-04_Atlantic]]
 * [[FAPI_Meeting_Notes_2024-12-12_Pacific]]
 * [[FAPI_Meeting_Notes_2024-12-18_Atlantic]]
+<!-- END GENERATED FAPI MEETING NOTE INDEX -->
