@@ -30,5 +30,6 @@ This list may not be up-to-date. For the complete list, go to the [automatically
 * [[FAPI_Meeting_Notes_2026-06-17_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-06-24_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-06-25_Pacific]]
+* [[FAPI_Meeting_Notes_2026-07-01_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-07-08_Atlantic]]
 <!-- END GENERATED FAPI MEETING NOTE INDEX -->
