@@ -44,7 +44,7 @@
 * [[FAPI_Meeting_Notes_2020-09-02_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-09-03_Pacific]]
 * [[FAPI_Meeting_Notes_2020-09-09_Atlantic]]
-* [[API_Meeting_Notes_2020-09-18_Pacific]]
+* [[FAPI_Meeting_Notes_2020-09-18_Pacific]]
 * [[FAPI_Meeting_Notes_2020-09-23_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-09-30_Atlantic]]
 * [[FAPI_Meeting_Notes_2020-10-01_Pacific]]
