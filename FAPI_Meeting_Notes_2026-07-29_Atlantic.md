@@ -6,7 +6,7 @@
 
 **Location:** Zoom
 
-**Chair:** Dima Postnikov (chairing in the absence of 
+**Chair:** Dima Postnikov  
 
 **Co-Chair:** Dave Tonge (Moneyhub), Nat Sakimura (NAT.Consulting / Authlete) — both not present on this call
 
