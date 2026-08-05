@@ -25,7 +25,7 @@
 | Robert Gallagher | Mastercard | |
 | Ashmita Chakraborty | Individual contributor | Left the call early (~00:36) |
 | Hideki Ikeda | Authlete | |
-| Brian Campbell | Ping Identity | Chat participation only ("Makes sense") |
+| Brian Campbell | Ping Identity |  |
 | Imran Ulghar | Open Banking Limited (OBL) | |
 | George Fletcher | Practical Identity | |
 
