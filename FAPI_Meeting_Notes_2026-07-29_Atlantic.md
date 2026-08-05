@@ -17,8 +17,10 @@ Agenda
 
 7.   AOB
 
+Minutes:
 
-The FAPI Working Group addressed critical updates regarding post-quantum readiness, certification tests for verifiable credentials, and technical alignment for the Australian Consumer Data Right (CDR).
+Events:
+* OIDF conference
 
 Post-Quantum Readiness & JWKS Issues
 
