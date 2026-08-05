@@ -1,4 +1,22 @@
 
+Agenda
+
+------------------
+
+1.   Roll Call
+
+2.   Adoption of Agenda
+
+3.   Events
+
+4.   External Orgs & Liaisons
+
+5.   PRs
+
+6.   Issues
+
+7.   AOB
+
 
 The FAPI Working Group addressed critical updates regarding post-quantum readiness, certification tests for verifiable credentials, and technical alignment for the Australian Consumer Data Right (CDR).
 
