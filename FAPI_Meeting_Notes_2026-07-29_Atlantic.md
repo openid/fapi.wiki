@@ -41,7 +41,12 @@ The standard agenda was posted in chat and via the distribution list. Two additi
 
 ## 3. Events & External Orgs & Liaisons
 
-* OIDF conference
+- **Global Digital Collaboration** — an event taking place in early September in Geneva; may or may not be of interest to the group.
+- **OpenID Foundation Conference** — planned for London, tentatively 2–4 February, with further announcement details still to be published. The event will focus on ecosystems, including open banking ecosystems.
+- No FAPI Working Group-specific items were reported as having come up at IETF this period.
+- **Filip Skokan** reported he had spoken briefly with Justin regarding the JARM registrations that are still outstanding in IANA; he was asked to send a reminder of the unprocessed registration request.
+- **Joseph Heenan** flagged a relevant spec development: Justin recently presented a reactivated draft at OAuth on an OAuth profile of HTTP message signing. There is likely overlap with the FAPI message-signing draft, and this activity may finally generate renewed interest in that FAPI draft. Noted as one to watch rather than an immediate action.
+
 
 ## 4. Certification Update (Joseph Heenan)
 
