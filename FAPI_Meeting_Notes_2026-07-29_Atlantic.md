@@ -15,7 +15,7 @@
 
 | Name | Affiliation | Notes |
 |---|---|---|
-| Dima Postnikov | — | Chaired the call in Nat's absence |
+| Dima Postnikov | — | Chair |
 | Peter Stanley | Open Banking Limited (OBL) | Present for the first 30 minutes only |
 | Kosuke Koiwai | KDDI | |
 | Joseph Heenan | OIDF / Authlete | |
