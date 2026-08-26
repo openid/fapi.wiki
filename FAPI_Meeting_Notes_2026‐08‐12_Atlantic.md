@@ -38,12 +38,12 @@ The chair opened with the standard OpenID Foundation Note Well, covering the ant
 
 The proposed agenda was posted to chat:
 
-1. Roll Call (Dave / Nat)
-2. Adoption of Agenda (Dave / Nat)
-3. Events (Mike L.)
-4. External Orgs & Liaisons (Mike L.)
-5. PRs (Dave)
-6. Issues (Dave)
+1. Roll Call (Nat)
+2. Adoption of Agenda (Nat)
+3. Events (Gail)
+4. External Orgs & Liaisons (Gail)
+5. PRs (Nat)
+6. Issues (Nat)
 7. AOB (Nat)
 
 Gail Hodges asked to bring several strategic items to the meeting in place of the usual events and external-orgs reports. The chair agreed to take them together under item 7 (AOB). The agenda was adopted as amended.
