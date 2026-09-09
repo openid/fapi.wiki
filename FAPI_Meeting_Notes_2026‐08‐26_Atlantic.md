@@ -193,7 +193,7 @@ Dima Postnikov agreed to look at it. Nat assigned the issue to him and noted the
 
 ### 6.2 OpenAPI-ready work
 
-Christopher Robbertse reported no change since the previous discussion. His group expects to meet again in September, after which he should have more to show. The item will be revisited then.
+Christopher Robbertse reported no change since the previous discussion. His group expects to meet again in September, after which he should have more to show. The item will be revisited then. -- Related: [issue #648](https://github.com/openid/fapi/issues/648)
 
 ### 6.3 FAPI 1.0 `private_key_jwt` — 2026-09-09
 
@@ -246,6 +246,7 @@ Joseph Heenan asked whether next week's call had been cancelled for the Global D
 | --- | --- |
 | PR #860 — Bitbucket redirect cleanup | https://github.com/openid/fapi/pull/860 |
 | PR #855 — Bitbucket pipelines cleanup | https://github.com/openid/fapi/pull/855 |
+| Issue #648 — Define requirements for OpenAPI FAPI securityScheme type |
 | Issue #857 — `last_updated` vs `last_updated_at` | https://github.com/openid/fapi/issues/857 |
 | Issue #862 — discovery metadata "and" wording | https://github.com/openid/fapi/issues/862 |
 | Issue #863 — additional conformance test for discovery | https://github.com/openid/fapi/issues/863 |
