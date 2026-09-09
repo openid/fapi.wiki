@@ -197,7 +197,7 @@ Christopher Robbertse reported no change since the previous discussion. His grou
 
 ### 6.3 FAPI 1.0 `private_key_jwt` — 2026-09-09
 
-Nat Sakimura noted he has circulated an intent to progress the FAPI 1.0 `private_key_jwt`-related work on **2026-09-09**, referencing [issue #648](https://github.com/openid/fapi/issues/648). He asked that Peter Stanley be connected on it.
+Nat Sakimura noted he has circulated an intent to progress the FAPI 1.0 `private_key_jwt`-related work on **2026-09-09**, referencing [issue #848](https://github.com/openid/fapi/issues/848). He asked that Peter Stanley be connected on it.
 
 Peter Stanley confirmed he was on the call — he had seen Nat's email that morning — and that he expects to attend the 2026-09-09 session and be up to speed for it. He noted he has been unable to attend as often as he would like due to a work project.
 
@@ -249,7 +249,7 @@ Joseph Heenan asked whether next week's call had been cancelled for the Global D
 | Issue #857 — `last_updated` vs `last_updated_at` | https://github.com/openid/fapi/issues/857 |
 | Issue #862 — discovery metadata "and" wording | https://github.com/openid/fapi/issues/862 |
 | Issue #863 — additional conformance test for discovery | https://github.com/openid/fapi/issues/863 |
-| Issue #648 — FAPI 1.0 `private_key_jwt` | https://github.com/openid/fapi/issues/648 |
+| Issue #848 — FAPI 1.0 `private_key_jwt` | https://github.com/openid/fapi/issues/848 |
 | Issue #849 — FAPI 2.0 in agentic AI flows | https://github.com/openid/fapi/issues/849 |
 | Notice of vote — two OpenID Federation extensions | https://openid.net/notice-of-vote-to-approve-proposed-implementers-drafts-of-two-openid-federation-extensions/ |
 | Notice of vote — OpenID Connect Key Binding | https://openid.net/notice-of-vote-for-proposed-implementers-draft-of-openid-connect-key-binding/ |
