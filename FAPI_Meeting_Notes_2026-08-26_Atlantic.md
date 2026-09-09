@@ -246,7 +246,7 @@ Joseph Heenan asked whether next week's call had been cancelled for the Global D
 | --- | --- |
 | PR #860 — Bitbucket redirect cleanup | https://github.com/openid/fapi/pull/860 |
 | PR #855 — Bitbucket pipelines cleanup | https://github.com/openid/fapi/pull/855 |
-| Issue #648 — Define requirements for OpenAPI FAPI securityScheme type |
+| Issue #648 — Define requirements for OpenAPI FAPI securityScheme type | hhttps://github.com/openid/fapi/issues/648 |
 | Issue #857 — `last_updated` vs `last_updated_at` | https://github.com/openid/fapi/issues/857 |
 | Issue #862 — discovery metadata "and" wording | https://github.com/openid/fapi/issues/862 |
 | Issue #863 — additional conformance test for discovery | https://github.com/openid/fapi/issues/863 |
