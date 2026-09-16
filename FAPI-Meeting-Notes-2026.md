@@ -1,8 +1,5 @@
-#FAPI Meeting Notes 2026
-
 This list may not be up-to-date. For the complete list, go to the [automatically generated page](https://github.com/openid/fapi/wiki). 
 
-<!-- BEGIN GENERATED FAPI MEETING NOTE INDEX -->
 * [[FAPI_Meeting_Notes_2026-01-07_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-01-14_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-01-21_Atlantic]]
@@ -36,4 +33,4 @@ This list may not be up-to-date. For the complete list, go to the [automatically
 * [[FAPI_Meeting_Notes_2026-08-12_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-08-19_Atlantic]]
 * [[FAPI_Meeting_Notes_2026-08-26_Atlantic]]
-<!-- END GENERATED FAPI MEETING NOTE INDEX -->
+* [[FAPI_Meeting_Notes_2026‐09‐09_Atlantic]]
