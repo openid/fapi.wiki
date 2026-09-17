@@ -104,7 +104,7 @@ Phillip Koumides raised the FAPI 2.0 Security Profile clause requiring that the 
 The CDR is currently built on OpenID Connect profiles and mandates the OIDD (`/.well-known/openid-configuration`) endpoint only. Phillip's question: if RFC 8414 metadata discovery is not also mandated, is the ecosystem still FAPI 2.0 compliant, or are both required?
  
 
-**Outcomes:**
+**Outcomes (Review and follow up from Atlantic call:**
 
 - Joseph Heenan opened **[issue #862](https://github.com/openid/fapi/issues/862)** on the "and" wording around discovery in the FAPI 2.0 Security Profile. He noted that, having looked at the text again, he is no longer confident the conformance suite interprets it correctly, so the wording needs to be pinned down before anything else follows.
 - Joseph Heenan opened **[issue #863](https://github.com/openid/fapi/issues/863)** covering the suggested additional conformance test for discovery consistency.
