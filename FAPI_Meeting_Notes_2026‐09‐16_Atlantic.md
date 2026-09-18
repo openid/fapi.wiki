@@ -76,7 +76,7 @@ Notes from the discussion:
 - A call for proposals is open for the 2027 OIDF Global Conference in London. Participants with material to contribute were asked to submit a session.
     - Conference page: <https://openid.net/conference/>
     - Call for proposals: <https://openid.net/oidf2027conference_call-for-proposals/>
-- Any further events should be sent to the Chair for inclusion.
+- Any further events should be sent to Mike L. for inclusion.
 
 ### 3.1 Open Banking Limited participation in the London conference
 
