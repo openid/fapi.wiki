@@ -35,3 +35,4 @@ This list may not be up-to-date. For the complete list, go to the [automatically
 * [[FAPI_Meeting_Notes_2026-08-26_Atlantic]]
 * [[FAPI_Meeting_Notes_2026‐09‐09_Atlantic]]
 * [[FAPI_Meeting_Notes_2026‐09‐16_Atlantic]]
+* [[FAPI_Meeting_Notes_2026-09-23_Atlantic]]
