@@ -47,19 +47,17 @@ The default agenda was adopted:
 
 ### Event calendar as posted
 
-| Dates | Event | Location |
+
+| Date | Event | Location |
 | --- | --- | --- |
-| 2026-08-26 | OIDF-J OpenID Summit 2026 Special Edition | Tokyo |
-| 2026-09-01 to 2026-09-03 | Global Digital Collaboration Conference 2026 | Geneva |
-| 2026-08-31 | DCP and DCHP WG meetings (ahead of GDC) | Geneva |
-| 2026-09-14 to 2026-09-17 | ISO/IEC JTC 1/SC 17 Plenary | Chengdu, China |
-| 2026-10-19 to 2026-10-21 | FIDO Authenticate 2026 | Carlsbad, CA |
-| 2026-11-02 | OIDF Workshop prior to IIW Fall 2026 | Mountain View |
-| 2026-11-03 to 2026-11-05 | IIW Fall 2026 | Mountain View |
-| 2026-11-14 to 2026-11-20 | IETF 127 | San Francisco |
-| 2026-11-17 to 2026-11-18 | Finance of Tomorrow | Rio de Janeiro |
-| 2026-12-07 to 2026-12-09 | Gartner IAM US | Las Vegas |
-| 2027-02-02 to 2027-02-04 | 2027 OIDF Global Conference (save the dates) | London |
+| 2026-09-14 – 2026-09-17 | ISO/IEC JTC 1/SC 17 Plenary | Chengdu, China |
+| 2026-10-19 – 2026-10-21 | FIDO Authenticate 2026 | Carlsbad, CA |
+| 2026-11-02 | OIDF Workshop prior to IIW Fall 2026 (hosted by CrowdStrike) | Sunnyvale, CA |
+| 2026-11-03 – 2026-11-05 | IIW Fall 2026 | Mountain View, CA |
+| 2026-11-14 – 2026-11-20 | IETF 127 | San Francisco, CA |
+| 2026-11-17 – 2026-11-18 | Finance of Tomorrow | Rio de Janeiro, Brazil |
+| 2026-12-07 – 2026-12-09 | Gartner IAM US | Las Vegas, NV |
+| 2027-02-02 – 2027-02-04 | OIDF Global Conference (save the dates) | London, UK |
 
 2027 events for inclusion on the calendar should be sent to `mike.leszcz@oidf.org`.
 
@@ -72,76 +70,60 @@ The default agenda was adopted:
 
 ### Member reminders — open spec votes
 
-Two votes are open and member participation was requested. Abstentions count towards quorum.
+### Member reminder — Ephemeral Subject Identifier vote
 
-| Vote | Closes |
-| --- | --- |
-| Proposed Implementer's Drafts of two OpenID Federation extensions | Friday 2026-09-04, 12:00 PT |
-| Proposed Implementer's Draft of OpenID Connect Key Binding (noticed 2026-08-10) | Monday 2026-09-07, 12:00 PT |
+The vote to approve the proposed **OpenID Connect Ephemeral Subject Identifier 1.0** Final Specification opened on the day of the call and runs through **Wednesday 2026-09-30**.
 
-### News — Technical Director vacancy
+- Poll: <https://openid.net/foundation/members/polls/424>
 
-Mark Haine has stepped down as OIDF Technical Director to focus on another project, and the Foundation is now recruiting a replacement. [Editorial flag 4] Attendees were asked to circulate the job description to anyone who might be interested.
 
----
-
-## 4.1 AU DSB Topics
-
-### 4.1.1 Call for expressions of interest — CDR FAPI 2.0 alignment (CD210)
-
-The background (Phillip/Dima) : the Australian CDR (Open Banking in Australia) is migrating to FAPI 2.0. The DSB has prepared a FAPI 2.0 profile and is seeking help from working group participants to review parts of it.
- 
-The text as posted:
-
-> The Data Standards Body (DSB) is continuing work on proposed changes to the Australian Consumer Data Right (CDR) Standards to support the adoption of FAPI 2.0 (CD210 – FAPI 2.0 Alignment). To support the ongoing development of these standards, the DSB is seeking expressions of interest from participants who would like to contribute to the review. A representative from Treasury will also be attending the FAPI Working Group Atlantic call on 26 August to support engagement on these proposed changes. To register your interest, please contact `contact@dsb.gov.au`.
-
-### 4.1.2 Technical question — discovery metadata in FAPI 2.0
-
-Phillip Koumides raised the FAPI 2.0 Security Profile clause requiring that the authorization server:
-
-> shall distribute discovery metadata (such as the authorization endpoint) via the metadata document as specified in [OIDD] and [RFC8414];
-
-The CDR is currently built on OpenID Connect profiles and mandates the OIDD (`/.well-known/openid-configuration`) endpoint only. Phillip's question: if RFC 8414 metadata discovery is not also mandated, is the ecosystem still FAPI 2.0 compliant, or are both required?
- 
-
-**Outcomes (Review and follow up from Atlantic call:**
-
-- Joseph Heenan opened **[issue #862](https://github.com/openid/fapi/issues/862)** on the "and" wording around discovery in the FAPI 2.0 Security Profile. He noted that, having looked at the text again, he is no longer confident the conformance suite interprets it correctly, so the wording needs to be pinned down before anything else follows.
-- Joseph Heenan opened **[issue #863](https://github.com/openid/fapi/issues/863)** covering the suggested additional conformance test for discovery consistency.
-- Dima's recommendation for the CDR specifically: given a closed OpenID Connect-only ecosystem, mandate that *clients* use the OIDD endpoint outright. Servers may still publish both.
-- Phillip indicated the DSB is comfortable proceeding with OpenID Connect Discovery for now, and will consider mandating an OAuth discovery endpoint if it proves to be required — noting it means additional implementation work for authorization server operators even though the metadata itself would be identical.
 
 ---
 
 ## 5. Pull Requests
 
- 
+###  PR #865 — Signed and unsigned authentication requests in FAPI-CIBA
+
+<https://github.com/openid/fapi/pull/865/changes>
+
+FAPI-CIBA needs to support both FAPI 1 and FAPI 2. The pull request makes explicit that, for FAPI 2, authentication requests are unsigned.
+
+- The requirement that the authorization server support both signed and unsigned requests previously sat in the FAPI 1 part. The change moves a requirement into the main body that the authorization server **shall** support unsigned requests, with FAPI 1 additionally permitting signed requests. Dave expected this part to be uncontroversial.
+- The client-side text currently says the client shall send unsigned authentication requests. Dave questioned whether a client is non-conformant if it sends signed requests where FAPI 2 message signing is in use, and suggested the client-side sentence could be dropped, since the essential point is that authorization servers accept unsigned requests.
 ---
+###  PR #866 — Binding messages and attacker-controlled consumption devices
+
+<https://github.com/openid/fapi/pull/866>
+
+The existing security considerations text described binding messages as useful. Drawing on recent security analysis and the OAuth Working Group cross-device BCP, the pull request adds that binding messages still do not protect against an attacker-controlled consumption device, and reuses the existing reference to the cross-device BCP. Dave characterised the change as editorial, intended to draw out that a binding message alone is not complete protection.
+
+### 5.3 PR #867 — Consolidating TLS and cryptographic algorithm requirements
+
+<https://github.com/openid/fapi/pull/867>
+
+The pull request removes the repeated TLS considerations, algorithm considerations and encryption algorithm considerations from the security considerations section, replacing them with a requirement to follow the TLS and algorithm requirements of FAPI 1 when used with FAPI 1, and of FAPI 2 when used with FAPI 2.  
 
 ## 6. Issues
 
-### 6.1 Issue #857 — `last_updated` vs `last_updated_at` in Grant Management
+### 6.1 Issue #864 — OWASP ASVS 5.0 §10.4.8 versus FAPI 2.0 Security Profile §5.3.2.1-9
 
-[Issue #857](https://github.com/openid/fapi/issues/857), opened by Joseph Heenan, concerns claim-name consistency in Grant Management. The normative text defines a `last_updated` field, while the example uses `last_updated_at`.  
+<https://github.com/openid/fapi/issues/864>
 
- 
+- **ASVS 5.0, V10.4 (OAuth Authorization Server), requirement 10.4.8:** verify that refresh tokens have an absolute expiration, including where sliding refresh token expiration is applied. The Chair read this as requiring an expiry to be set and refresh tokens to be rotated — in effect, that refresh tokens must expire.
+- **FAPI 2.0 Security Profile §5.3.2.1-9:** refresh token rotation shall not be used except in extraordinary circumstances.
 
-### 6.2 OpenAPI-ready work
+### 6.2 Issue #848 — Handling of `aud` values and the conformance suite
 
--- Related: [issue #648](https://github.com/openid/fapi/issues/648)
+<https://github.com/openid/fapi/issues/848>
 
-### 6.3 FAPI 1.0 `private_key_jwt` — 2026-09-09
-
-Nat Sakimura noted he has circulated an intent to progress the FAPI 1.0 `private_key_jwt`-related work on **2026-09-09**, referencing [issue #848](https://github.com/openid/fapi/issues/848). He asked that Peter Stanley be connected on it.
- 
-### 6.4 Issue #849 — FAPI 2.0 in agentic AI flows
-
-[Issue #849](https://github.com/openid/fapi/issues/849) was revisited, having last been discussed two weeks earlier; Nat noted the AI space moves fast enough to warrant frequent refreshes.
+Continuation of the previous week's discussion. Reference: [FAPI meeting notes 2026-09-09, section 5.1](https://github.com/openid/fapi/wiki/FAPI_Meeting_Notes_2026%E2%80%9009%E2%80%9009_Atlantic#51-issue-848--handling-of-fapi1-private_key_jwt-aud-changes-in-certification-tools).
 
 ---
 
 ## 7. AOB
 
+### 7.1 OpenAPI
+* Anoop needs the meeting or Chris contact.
   
 ---
 
