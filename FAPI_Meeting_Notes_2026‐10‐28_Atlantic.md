@@ -17,7 +17,7 @@
 | Name | Affiliation | Notes |
 |---|---|---|
 | Dave Tonge | Moneyhub | Co-Chair; chaired the call |
-| Gail Hodges | OpenID Foundation (OIDF) | Joined for the first part; left around 00:18 |
+| Gail Hodges | OpenID Foundation (OIDF) |  |
 | Domingos Creado | OpenID Foundation (OIDF) | |
 | Peter Stanley | Open Banking Limited | |
 | Christopher Robbertse | Open Banking Limited | |
