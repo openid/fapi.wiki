@@ -6,7 +6,7 @@ Working Group Page is located at [https://openid.net/wg/fapi/](https://openid.ne
 
 ## Current Drafts
 
-Please go to the [Source section](https://github.com/openid/fapi/src)
+Please go to the [Source section](https://github.com/openid/fapi/)
 
 Note: to view old PRs, you need to go to [Bitbucket Source section](https://bitbucket.org/openid/fapi/src)
 
