@@ -89,8 +89,8 @@ Domingos also said that discussions are under way with the Brazilian government 
 
 Alfred Ho (Data Standards Body, Australian Treasury) reported that the DSB is running formal consultations on **FAPI 2.0 Alignment** and **Minimum Baseline Authentication**. Both opened on 2026-10-29. All consultation drafts are on the DSB staging site, and Alfred has emailed the links and details to the WG chairs. He invited OpenID WG members to review the drafts and submit feedback through the formal consultation.
 
-- Formal consultation information: Data Standards Body home page
-- Draft technical standards (staging): https://consumerdatastandardsaustralia.github.io/standards-staging/
+- Formal consultation information: [Home | Data Standards Body](https://dsb.gov.au/)
+- [Draft technical standards (staging): ](https://consumerdatastandardsaustralia.github.io/standards-staging/)
 
 The DSB would especially welcome feedback on changes that relate to the FAPI 2.0 specifications and how they are implemented in the Australian CDR framework.
 
